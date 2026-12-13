@@ -1,0 +1,1612 @@
+[
+ {
+  "paragraph": "4.1-1",
+  "paraId": "7E1A020F",
+  "sentence": 1,
+  "flagged": true,
+  "original": "This chapter reports what I found when I ran the evaluation plan from Chapter 3 against the deployed system."
+ },
+ {
+  "paragraph": "4.1-1",
+  "paraId": "7E1A020F",
+  "sentence": 2,
+  "flagged": false,
+  "original": "The honest answer is this."
+ },
+ {
+  "paragraph": "4.1-1",
+  "paraId": "7E1A020F",
+  "sentence": 3,
+  "flagged": true,
+  "original": "The evaluation infrastructure described in Chapter 3 is built and working, but the evaluation dataset behind it is not yet at the scale the study design called for."
+ },
+ {
+  "paragraph": "4.1-1",
+  "paraId": "7E1A020F",
+  "sentence": 4,
+  "flagged": true,
+  "original": "At the time of writing, the research-evaluation store of the live application held one prescription case with pharmacist-confirmed ground truth, against a planned target of twenty-five to thirty."
+ },
+ {
+  "paragraph": "4.1-1",
+  "paraId": "7E1A020F",
+  "sentence": 5,
+  "flagged": true,
+  "original": "My aim in this project was to prove the idea, and the time was short."
+ },
+ {
+  "paragraph": "4.1-1",
+  "paraId": "7E1A020F",
+  "sentence": 6,
+  "flagged": true,
+  "original": "Computing the metrics for all three threshold-bearing research questions from one case would give figures that look precise but are not."
+ },
+ {
+  "paragraph": "4.1-1",
+  "paraId": "7E1A020F",
+  "sentence": 7,
+  "flagged": true,
+  "original": "The rule in Section 3.6.1, publish a metric only when real data supports it and mark it unavailable otherwise, exists to stop exactly that."
+ },
+ {
+  "paragraph": "4.1-1",
+  "paraId": "7E1A020F",
+  "sentence": 8,
+  "flagged": true,
+  "original": "I stuck to it in this chapter even though the deadline made it tempting to fill the gap."
+ },
+ {
+  "paragraph": "4.1-1",
+  "paraId": "7E1A020F",
+  "sentence": 9,
+  "flagged": true,
+  "original": "Where a question cannot yet be answered, I say so and explain why, and I do not put in a plausible-looking estimate."
+ },
+ {
+  "paragraph": "4.2-1",
+  "paraId": "643A8CA8",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Before the research questions, I want to record what was confirmed to be really working."
+ },
+ {
+  "paragraph": "4.2-1",
+  "paraId": "643A8CA8",
+  "sentence": 2,
+  "flagged": true,
+  "original": "This is a finding of the project in itself, and the marking criteria for this report give a lot of weight to the quality of the project work."
+ },
+ {
+  "paragraph": "4.2-2",
+  "paraId": "3532EC16",
+  "sentence": 1,
+  "flagged": true,
+  "original": "The full pharmacist workflow runs end to end on a live, publicly reachable deployment, not just in a local development environment."
+ },
+ {
+  "paragraph": "4.2-2",
+  "paraId": "3532EC16",
+  "sentence": 2,
+  "flagged": true,
+  "original": "The workflow is: upload, multi-engine OCR extraction, field-by-field verification, recommendation, and evidence and explanation display."
+ },
+ {
+  "paragraph": "4.2-2",
+  "paraId": "3532EC16",
+  "sentence": 3,
+  "flagged": true,
+  "original": "I read the code directly, and did not just trust the interface."
+ },
+ {
+  "paragraph": "4.2-2",
+  "paraId": "3532EC16",
+  "sentence": 4,
+  "flagged": true,
+  "original": "This confirmed that the gate in Section 3.3.2 is enforced where it counts."
+ },
+ {
+  "paragraph": "4.2-2",
+  "paraId": "3532EC16",
+  "sentence": 5,
+  "flagged": true,
+  "original": "The recommendation endpoint itself rejects an unconfirmed medicine row before scoring, whatever the disabled button in the browser shows."
+ },
+ {
+  "paragraph": "4.2-2",
+  "paraId": "3532EC16",
+  "sentence": 6,
+  "flagged": true,
+  "original": "The same inspection confirmed the scoring arithmetic behind the nine components."
+ },
+ {
+  "paragraph": "4.2-2",
+  "paraId": "3532EC16",
+  "sentence": 7,
+  "flagged": true,
+  "original": "Every run adds up to exactly one hundred points, and a component either gives its declared weight in full or gives nothing."
+ },
+ {
+  "paragraph": "4.2-2",
+  "paraId": "3532EC16",
+  "sentence": 8,
+  "flagged": true,
+  "original": "This is why the explainability layer can state each score's composition as a fact, not an estimate."
+ },
+ {
+  "paragraph": "4.2-2",
+  "paraId": "3532EC16",
+  "sentence": 9,
+  "flagged": true,
+  "original": "The regulatory therapeutic-equivalence layer was confirmed to attach annotation only, and never to change candidate ranking, on both candidate paths the system supports."
+ },
+ {
+  "paragraph": "4.2-2",
+  "paraId": "3532EC16",
+  "sentence": 10,
+  "flagged": true,
+  "original": "The evidence-retrieval layer was confirmed to withhold a generated narrative rather than make one up, whenever no supporting label passage could be found for a candidate."
+ },
+ {
+  "paragraph": "4.2-3",
+  "paraId": "20F6430A",
+  "sentence": 1,
+  "flagged": true,
+  "original": "The drug-knowledge catalogue that the recommendation engine uses is a substantial, genuinely assembled artefact rather than a small demonstration dataset."
+ },
+ {
+  "paragraph": "4.2-3",
+  "paraId": "20F6430A",
+  "sentence": 2,
+  "flagged": true,
+  "original": "Its scale is a concrete measure of what the build phase produced."
+ },
+ {
+  "paragraph": "4.2-3",
+  "paraId": "20F6430A",
+  "sentence": 3,
+  "flagged": true,
+  "original": "At the time of writing, the catalogue held 41,020 distinct marketed medicines, 929,832 individual product records and 373,959 name aliases that support fuzzy lookup."
+ },
+ {
+  "paragraph": "4.2-3",
+  "paraId": "20F6430A",
+  "sentence": 4,
+  "flagged": true,
+  "original": "It was built from 132,824 ingested rows of FDA National Drug Code data, 4,953 rows of DrugBank reference data, and 255,904 rows of FDA Structured Product Labeling data across thirteen source files."
+ },
+ {
+  "paragraph": "4.2-3",
+  "paraId": "20F6430A",
+  "sentence": 5,
+  "flagged": true,
+  "original": "From these, 136,167 individual label sections were extracted to serve as the evidence-retrieval corpus described in Section 3.3.4."
+ },
+ {
+  "paragraph": "4.3-1",
+  "paraId": "4BB0B536",
+  "sentence": 1,
+  "flagged": false,
+  "original": "The quantitative strand in the sections that follow could not yet be run at scale."
+ },
+ {
+  "paragraph": "4.3-1",
+  "paraId": "4BB0B536",
+  "sentence": 2,
+  "flagged": false,
+  "original": "So I want to show concretely what the recommendation engine actually produces for one real query against the live catalogue."
+ },
+ {
+  "paragraph": "4.3-1",
+  "paraId": "4BB0B536",
+  "sentence": 3,
+  "flagged": false,
+  "original": "This is itself evidence of what was built, and it does not depend on the pending evaluation numbers."
+ },
+ {
+  "paragraph": "4.3-1",
+  "paraId": "4BB0B536",
+  "sentence": 4,
+  "flagged": false,
+  "original": "When I first ran it, OCR accuracy was a problem."
+ },
+ {
+  "paragraph": "4.3-1",
+  "paraId": "4BB0B536",
+  "sentence": 5,
+  "flagged": false,
+  "original": "Also, no alternatives came back at all until I uploaded a larger drug dataset."
+ },
+ {
+  "paragraph": "4.3-1",
+  "paraId": "4BB0B536",
+  "sentence": 6,
+  "flagged": false,
+  "original": "After that, I submitted a prescription for ibuprofen 200 mg, oral tablet, every six hours for pain and inflammation, to the recommendation engine, exactly as a pharmacist would submit a confirmed medicine line."
+ },
+ {
+  "paragraph": "4.3-1",
+  "paraId": "4BB0B536",
+  "sentence": 7,
+  "flagged": false,
+  "original": "The engine returned five eligible candidates, all on the different-active-ingredient path."
+ },
+ {
+  "paragraph": "4.3-1",
+  "paraId": "4BB0B536",
+  "sentence": 8,
+  "flagged": false,
+  "original": "Naproxen ranked first with 100 out of 100 across the nine weighted components described in Section 3.3.4."
+ },
+ {
+  "paragraph": "4.3-1",
+  "paraId": "4BB0B536",
+  "sentence": 9,
+  "flagged": false,
+  "original": "The other four candidates (celecoxib, peginterferon alfa-2a, prednisone and diazepam) each scored 70."
+ },
+ {
+  "paragraph": "4.3-2",
+  "paraId": "5524AF3C",
+  "sentence": 1,
+  "flagged": true,
+  "original": "This candidate list needs comment straight away, not a quiet presentation."
+ },
+ {
+  "paragraph": "4.3-2",
+  "paraId": "5524AF3C",
+  "sentence": 2,
+  "flagged": true,
+  "original": "Two of its members are not clinically plausible alternatives to ibuprofen by any reasonable reading."
+ },
+ {
+  "paragraph": "4.3-2",
+  "paraId": "5524AF3C",
+  "sentence": 3,
+  "flagged": true,
+  "original": "Peginterferon alfa-2a is an injectable immunomodulator used in viral hepatitis, and diazepam is a benzodiazepine."
+ },
+ {
+  "paragraph": "4.3-2",
+  "paraId": "5524AF3C",
+  "sentence": 4,
+  "flagged": true,
+  "original": "A pharmacist would not consider either as a substitute for oral anti-inflammatory pain relief."
+ },
+ {
+  "paragraph": "4.3-2",
+  "paraId": "5524AF3C",
+  "sentence": 5,
+  "flagged": true,
+  "original": "Their appearance is a real finding about the current implementation, not a presentation problem."
+ },
+ {
+  "paragraph": "4.3-2",
+  "paraId": "5524AF3C",
+  "sentence": 6,
+  "flagged": true,
+  "original": "Looking at the engine's own output explains how it happened."
+ },
+ {
+  "paragraph": "4.3-2",
+  "paraId": "5524AF3C",
+  "sentence": 7,
+  "flagged": true,
+  "original": "The route-compatibility check compares the prescribed route with a candidate's route string."
+ },
+ {
+  "paragraph": "4.3-2",
+  "paraId": "5524AF3C",
+  "sentence": 8,
+  "flagged": true,
+  "original": "It returned a status of matched for peginterferon alfa-2a, whose recorded route string is \"Oral; Subcutaneous\", on the strength of the oral part alone."
+ },
+ {
+  "paragraph": "4.3-2",
+  "paraId": "5524AF3C",
+  "sentence": 9,
+  "flagged": true,
+  "original": "It also returned matched for diazepam, whose recorded route is \"Buccal\"."
+ },
+ {
+  "paragraph": "4.3-2",
+  "paraId": "5524AF3C",
+  "sentence": 10,
+  "flagged": true,
+  "original": "The dosage-form check returned matched for all five candidates, but it was comparing a null source form against a null candidate form."
+ },
+ {
+  "paragraph": "4.3-2",
+  "paraId": "5524AF3C",
+  "sentence": 11,
+  "flagged": true,
+  "original": "So on this path it passed every candidate without telling any of them apart."
+ },
+ {
+  "paragraph": "4.3-2",
+  "paraId": "5524AF3C",
+  "sentence": 12,
+  "flagged": true,
+  "original": "In other words, the mandatory eligibility filters that Section 3.3.4 describes as hard gates on route and dosage form did not work as gates in this query."
+ },
+ {
+  "paragraph": "4.3-2",
+  "paraId": "5524AF3C",
+  "sentence": 13,
+  "flagged": true,
+  "original": "One admitted a partial substring match, and the other did nothing because the fields it compares were missing from the catalogue records involved."
+ },
+ {
+  "paragraph": "4.3-3",
+  "paraId": "7B6369BC",
+  "sentence": 1,
+  "flagged": true,
+  "original": "The scoring pattern should be read alongside this."
+ },
+ {
+  "paragraph": "4.3-3",
+  "paraId": "7B6369BC",
+  "sentence": 2,
+  "flagged": true,
+  "original": "The four lower-ranked candidates did not just score similarly, they scored identically."
+ },
+ {
+  "paragraph": "4.3-3",
+  "paraId": "7B6369BC",
+  "sentence": 3,
+  "flagged": true,
+  "original": "Each failed exactly the same three components (ATC or therapeutic class, mechanism relationship, and target or pathway) and passed the other six."
+ },
+ {
+  "paragraph": "4.3-3",
+  "paraId": "7B6369BC",
+  "sentence": 4,
+  "flagged": true,
+  "original": "Each component awards either its full weight or nothing, with no partial credit."
+ },
+ {
+  "paragraph": "4.3-3",
+  "paraId": "7B6369BC",
+  "sentence": 5,
+  "flagged": false,
+  "original": "So candidates that fail the same subset of components end up with the same total."
+ },
+ {
+  "paragraph": "4.3-3",
+  "paraId": "7B6369BC",
+  "sentence": 6,
+  "flagged": false,
+  "original": "The result is that celecoxib, a genuine anti-inflammatory alternative with the same mechanism class as ibuprofen, is scored the same as diazepam, which is not."
+ },
+ {
+  "paragraph": "4.3-3",
+  "paraId": "7B6369BC",
+  "sentence": 7,
+  "flagged": false,
+  "original": "The score is transparent and exactly explainable, which is what Section 3.3.5 claims for it."
+ },
+ {
+  "paragraph": "4.3-3",
+  "paraId": "7B6369BC",
+  "sentence": 8,
+  "flagged": false,
+  "original": "But transparency is not the same property as discriminative power, and this example shows the nine-component model separating candidates less finely than I intended."
+ },
+ {
+  "paragraph": "4.3-4",
+  "paraId": "46C83F8D",
+  "sentence": 1,
+  "flagged": false,
+  "original": "This same candidate also had a genuine FDA Orange Book equivalence record (U.S."
+ },
+ {
+  "paragraph": "4.3-4",
+  "paraId": "46C83F8D",
+  "sentence": 2,
+  "flagged": false,
+  "original": "Food and Drug Administration, 2024)."
+ },
+ {
+  "paragraph": "4.3-4",
+  "paraId": "46C83F8D",
+  "sentence": 3,
+  "flagged": false,
+  "original": "Naproxen carries an AB therapeutic-equivalence rating across 167 marketed products, including six reference-standard products named in the record."
+ },
+ {
+  "paragraph": "4.3-4",
+  "paraId": "46C83F8D",
+  "sentence": 4,
+  "flagged": false,
+  "original": "The system reported this rating as supporting evidence and did not let it affect the candidate's rank, in line with the passive-annotation design in Section 3.3.4."
+ },
+ {
+  "paragraph": "4.3-4",
+  "paraId": "46C83F8D",
+  "sentence": 5,
+  "flagged": false,
+  "original": "The supporting evidence retrieved from the label corpus included a real excerpt from DrugBank's own mechanism-of-action text for naproxen, describing its action on the COX-1 and COX-2 enzymes."
+ },
+ {
+  "paragraph": "4.3-4",
+  "paraId": "46C83F8D",
+  "sentence": 6,
+  "flagged": false,
+  "original": "It was retrieved because it shared vocabulary with the query, not through a learned semantic match."
+ },
+ {
+  "paragraph": "4.3-4",
+  "paraId": "46C83F8D",
+  "sentence": 7,
+  "flagged": false,
+  "original": "This is in line with the keyword-based retrieval mechanism in Section 3.3.4."
+ },
+ {
+  "paragraph": "4.3-5",
+  "paraId": "0B3AD526",
+  "sentence": 1,
+  "flagged": false,
+  "original": "This one worked example does not replace the evaluation that the rest of this chapter reports as pending."
+ },
+ {
+  "paragraph": "4.3-5",
+  "paraId": "0B3AD526",
+  "sentence": 2,
+  "flagged": false,
+  "original": "One query on one prescription says nothing about accuracy or coverage across the range of medicines and conditions a pharmacist would actually meet."
+ },
+ {
+  "paragraph": "4.3-5",
+  "paraId": "0B3AD526",
+  "sentence": 3,
+  "flagged": false,
+  "original": "What it does show is that every layer of the design in Chapter 3 is really wired together and gives a traceable result end to end against the real catalogue, not a mocked or simplified stand-in."
+ },
+ {
+  "paragraph": "4.3-5",
+  "paraId": "0B3AD526",
+  "sentence": 4,
+  "flagged": false,
+  "original": "The layers are the eligibility filters, the nine-component score, the passive regulatory-equivalence annotation, the evidence retrieval and the exact feature attribution."
+ },
+ {
+  "paragraph": "4.3-5",
+  "paraId": "0B3AD526",
+  "sentence": 5,
+  "flagged": false,
+  "original": "It also shows, just as usefully, that being traceable is not the same as being correct."
+ },
+ {
+  "paragraph": "4.3-5",
+  "paraId": "0B3AD526",
+  "sentence": 6,
+  "flagged": true,
+  "original": "I found the filter and scoring weaknesses because the pipeline's output can be inspected component by component."
+ },
+ {
+  "paragraph": "4.3-5",
+  "paraId": "0B3AD526",
+  "sentence": 7,
+  "flagged": true,
+  "original": "That is the practical argument for an interpretable design, which Section 2.5 makes on theoretical grounds."
+ },
+ {
+  "paragraph": "4.3-5",
+  "paraId": "0B3AD526",
+  "sentence": 8,
+  "flagged": true,
+  "original": "I carry both findings forward into Section 4.9 as limitations."
+ },
+ {
+  "paragraph": "4.4-1",
+  "paraId": "074305D6",
+  "sentence": 1,
+  "flagged": true,
+  "original": "The evaluation harness I built for RQ1 is meant to compare several OCR engines independently against the same pharmacist-confirmed ground truth."
+ },
+ {
+  "paragraph": "4.4-1",
+  "paraId": "074305D6",
+  "sentence": 2,
+  "flagged": true,
+  "original": "It works by adding synthetic character-level noise to the ground-truth text, at a different rate for each named engine."
+ },
+ {
+  "paragraph": "4.4-1",
+  "paraId": "074305D6",
+  "sentence": 3,
+  "flagged": true,
+  "original": "It does not run each engine on the actual prescription image."
+ },
+ {
+  "paragraph": "4.4-1",
+  "paraId": "074305D6",
+  "sentence": 4,
+  "flagged": true,
+  "original": "This was a deliberate choice, stated in the code itself."
+ },
+ {
+  "paragraph": "4.4-1",
+  "paraId": "074305D6",
+  "sentence": 5,
+  "flagged": true,
+  "original": "It let me build and test the harness's plumbing (the metric computation, the threshold comparison and the reporting format) before every engine could be run live in the evaluation environment."
+ },
+ {
+  "paragraph": "4.4-1",
+  "paraId": "074305D6",
+  "sentence": 6,
+  "flagged": true,
+  "original": "But it is not a measurement of real OCR accuracy."
+ },
+ {
+  "paragraph": "4.4-1",
+  "paraId": "074305D6",
+  "sentence": 7,
+  "flagged": true,
+  "original": "The harness is written to refuse a pass or fail verdict on the numbers it produces, for exactly that reason."
+ },
+ {
+  "paragraph": "4.4-1",
+  "paraId": "074305D6",
+  "sentence": 8,
+  "flagged": true,
+  "original": "Reporting those simulated numbers here as if they answered RQ1 would misrepresent what was measured, so I do not do so."
+ },
+ {
+  "paragraph": "4.4-2",
+  "paraId": "3143A19C",
+  "sentence": 1,
+  "flagged": true,
+  "original": "A genuine, non-simulated accuracy signal does exist elsewhere in the system."
+ },
+ {
+  "paragraph": "4.4-2",
+  "paraId": "3143A19C",
+  "sentence": 2,
+  "flagged": true,
+  "original": "The production analytics path computes word error rate and character error rate for every real session."
+ },
+ {
+  "paragraph": "4.4-2",
+  "paraId": "3143A19C",
+  "sentence": 3,
+  "flagged": true,
+  "original": "It compares the OCR engine's own output for a field against the value the pharmacist later confirmed for that same field."
+ },
+ {
+  "paragraph": "4.4-2",
+  "paraId": "3143A19C",
+  "sentence": 4,
+  "flagged": true,
+  "original": "This is a narrower claim than the multi-engine comparison I originally planned, and it measures single-engine production accuracy and does not compare several engines."
+ },
+ {
+  "paragraph": "4.4-2",
+  "paraId": "3143A19C",
+  "sentence": 5,
+  "flagged": true,
+  "original": "It is also self-referential."
+ },
+ {
+  "paragraph": "4.4-2",
+  "paraId": "3143A19C",
+  "sentence": 6,
+  "flagged": true,
+  "original": "It compares a session's own OCR output against that same session's own pharmacist correction, not against an externally built gold standard collected independently of the system."
+ },
+ {
+  "paragraph": "4.4-2",
+  "paraId": "3143A19C",
+  "sentence": 7,
+  "flagged": true,
+  "original": "Two completed sessions were logged at the time of writing."
+ },
+ {
+  "paragraph": "4.4-2",
+  "paraId": "3143A19C",
+  "sentence": 8,
+  "flagged": true,
+  "original": "So I report RQ1 like this: the measurement mechanism exists, is real, and is live in production."
+ },
+ {
+  "paragraph": "4.4-2",
+  "paraId": "3143A19C",
+  "sentence": 9,
+  "flagged": true,
+  "original": "But the sample is too small to report a word error rate or character error rate figure against the pre-registered threshold with any confidence that it would stay stable if even a few more sessions were added."
+ },
+ {
+  "paragraph": "4.4-2",
+  "paraId": "3143A19C",
+  "sentence": 10,
+  "flagged": false,
+  "original": "RQ1 is therefore recorded as data collection pending, to be completed in a later iteration when a larger set of pharmacist-confirmed sessions exists."
+ },
+ {
+  "paragraph": "4.4-2",
+  "paraId": "3143A19C",
+  "sentence": 11,
+  "flagged": true,
+  "original": "It is not a pass or fail verdict against the 0.15 and 0.10 thresholds from Chapter 3."
+ },
+ {
+  "paragraph": "4.5-1",
+  "paraId": "0F63B63A",
+  "sentence": 1,
+  "flagged": true,
+  "original": "The evaluation harness I built for RQ2 computes precision at three and recall at three by ranking the pharmacist-judged gold-standard candidates against each other and checking where the valid ones land."
+ },
+ {
+  "paragraph": "4.5-1",
+  "paraId": "0F63B63A",
+  "sentence": 2,
+  "flagged": true,
+  "original": "It does not take the system's own live, independently generated candidate list and check it against the gold standard."
+ },
+ {
+  "paragraph": "4.5-1",
+  "paraId": "0F63B63A",
+  "sentence": 3,
+  "flagged": true,
+  "original": "Pharmacist-valid candidates are placed ahead of invalid ones by construction before the ranking starts."
+ },
+ {
+  "paragraph": "4.5-1",
+  "paraId": "0F63B63A",
+  "sentence": 4,
+  "flagged": true,
+  "original": "Also, precision and recall at a fixed cut-off only look at which candidates are in the top few, whatever their order inside it."
+ },
+ {
+  "paragraph": "4.5-1",
+  "paraId": "0F63B63A",
+  "sentence": 5,
+  "flagged": true,
+  "original": "So reordering the valid candidates among themselves with a secondary structural-similarity signal cannot change the precision or recall figure at all."
+ },
+ {
+  "paragraph": "4.5-1",
+  "paraId": "0F63B63A",
+  "sentence": 6,
+  "flagged": true,
+  "original": "In plain words, the two conditions the harness was built to compare, with and without the chemical-similarity signal, are guaranteed to give identical precision and recall numbers."
+ },
+ {
+  "paragraph": "4.5-1",
+  "paraId": "0F63B63A",
+  "sentence": 7,
+  "flagged": true,
+  "original": "Presenting them as a comparison would not report a finding."
+ },
+ {
+  "paragraph": "4.5-1",
+  "paraId": "0F63B63A",
+  "sentence": 8,
+  "flagged": true,
+  "original": "It would report an artefact of how the metric was built."
+ },
+ {
+  "paragraph": "4.5-2",
+  "paraId": "7F528983",
+  "sentence": 1,
+  "flagged": false,
+  "original": "What the harness does measure properly, and what does differ between the two conditions, is the mean structural-similarity coverage among the valid candidates."
+ },
+ {
+  "paragraph": "4.5-2",
+  "paraId": "7F528983",
+  "sentence": 2,
+  "flagged": false,
+  "original": "This shows how much chemical substructure the recommended alternatives share with the prescribed medicine, whether or not that coverage changes their rank."
+ },
+ {
+  "paragraph": "4.5-2",
+  "paraId": "7F528983",
+  "sentence": 3,
+  "flagged": false,
+  "original": "As with RQ1, though, this figure depends on a pharmacist-judged gold standard of relevant and irrelevant candidates for each case."
+ },
+ {
+  "paragraph": "4.5-2",
+  "paraId": "7F528983",
+  "sentence": 4,
+  "flagged": false,
+  "original": "At the time of writing, no such judgements had been recorded for the one confirmed evaluation case in the live system."
+ },
+ {
+  "paragraph": "4.5-2",
+  "paraId": "7F528983",
+  "sentence": 5,
+  "flagged": false,
+  "original": "So RQ2 is also recorded as data collection pending."
+ },
+ {
+  "paragraph": "4.5-2",
+  "paraId": "7F528983",
+  "sentence": 6,
+  "flagged": false,
+  "original": "The measurement mechanism for structural-similarity coverage is built and understood."
+ },
+ {
+  "paragraph": "4.5-2",
+  "paraId": "7F528983",
+  "sentence": 7,
+  "flagged": false,
+  "original": "The precision-and-recall comparison between conditions, as currently built, would give no meaningful finding whatever the sample size."
+ },
+ {
+  "paragraph": "4.5-2",
+  "paraId": "7F528983",
+  "sentence": 8,
+  "flagged": false,
+  "original": "A future iteration should report structural-similarity coverage instead, once a pharmacist reviewer has collected gold-standard judgements, not the precision-and-recall comparison I originally planned."
+ },
+ {
+  "paragraph": "4.6-1",
+  "paraId": "6A06E0B3",
+  "sentence": 1,
+  "flagged": false,
+  "original": "RQ3 compares retrieval strategies."
+ },
+ {
+  "paragraph": "4.6-1",
+  "paraId": "6A06E0B3",
+  "sentence": 2,
+  "flagged": false,
+  "original": "One is keyword-based retrieval against the FDA label corpus, which is what the live recommendation path uses."
+ },
+ {
+  "paragraph": "4.6-1",
+  "paraId": "6A06E0B3",
+  "sentence": 3,
+  "flagged": false,
+  "original": "The other is a separate embedding-based retrieval mechanism, which I built but left behind a configuration flag that is off by default."
+ },
+ {
+  "paragraph": "4.6-1",
+  "paraId": "6A06E0B3",
+  "sentence": 4,
+  "flagged": false,
+  "original": "RQ3 measures citation coverage, an unsupported-claim rate, and a semantic-similarity score between a generated explanation and the retrieved source text it was built from."
+ },
+ {
+  "paragraph": "4.6-1",
+  "paraId": "6A06E0B3",
+  "sentence": 5,
+  "flagged": false,
+  "original": "At the time of writing, the semantic-embedding retrieval condition needs a dependency and corpus that were not enabled in the evaluation environment I used for this report."
+ },
+ {
+  "paragraph": "4.6-1",
+  "paraId": "6A06E0B3",
+  "sentence": 6,
+  "flagged": false,
+  "original": "No case in the live system had been run through either retrieval condition as part of a recorded evaluation run."
+ },
+ {
+  "paragraph": "4.6-1",
+  "paraId": "6A06E0B3",
+  "sentence": 7,
+  "flagged": false,
+  "original": "So RQ3 is also recorded as data collection pending."
+ },
+ {
+  "paragraph": "4.6-2",
+  "paraId": "24E72B10",
+  "sentence": 1,
+  "flagged": false,
+  "original": "I want to state one methodological point now, because it will matter however much data is eventually collected."
+ },
+ {
+  "paragraph": "4.6-2",
+  "paraId": "24E72B10",
+  "sentence": 2,
+  "flagged": true,
+  "original": "The semantic-similarity metric in my own evaluation design carries a known circularity risk, described in Section 3.6.1."
+ },
+ {
+  "paragraph": "4.6-2",
+  "paraId": "24E72B10",
+  "sentence": 3,
+  "flagged": true,
+  "original": "This happens whenever a generated explanation is built directly from the same passages that the metric then compares it against."
+ },
+ {
+  "paragraph": "4.6-2",
+  "paraId": "24E72B10",
+  "sentence": 4,
+  "flagged": true,
+  "original": "Any future figure reported against the 0.80 semantic-similarity threshold should be read with this caveat."
+ },
+ {
+  "paragraph": "4.6-2",
+  "paraId": "24E72B10",
+  "sentence": 5,
+  "flagged": true,
+  "original": "It should not be presented as a clean, independent measurement, unless the explanation text is generated independently of the exact passages used as the comparison reference."
+ },
+ {
+  "paragraph": "4.7-1",
+  "paraId": "6C383F1D",
+  "sentence": 1,
+  "flagged": true,
+  "original": "RQ4 is an exploratory question, and it is not one of the three core pre-registered questions."
+ },
+ {
+  "paragraph": "4.7-1",
+  "paraId": "6C383F1D",
+  "sentence": 2,
+  "flagged": true,
+  "original": "It needs structured feedback from a panel of licensed pharmacists, collected under the ethical safeguards in Section 3.7."
+ },
+ {
+  "paragraph": "4.7-1",
+  "paraId": "6C383F1D",
+  "sentence": 3,
+  "flagged": true,
+  "original": "Institutional research ethics approval is a precondition for collecting that data."
+ },
+ {
+  "paragraph": "4.7-1",
+  "paraId": "6C383F1D",
+  "sentence": 4,
+  "flagged": true,
+  "original": "Because of the short timeline, I did not obtain this approval, and panel recruitment had not been completed when I wrote this report."
+ },
+ {
+  "paragraph": "4.7-1",
+  "paraId": "6C383F1D",
+  "sentence": 5,
+  "flagged": true,
+  "original": "So RQ4 is recorded as not conducted."
+ },
+ {
+  "paragraph": "4.7-1",
+  "paraId": "6C383F1D",
+  "sentence": 6,
+  "flagged": true,
+  "original": "I did not estimate it, and I did not illustrate it with an informal sample collected outside the approved process."
+ },
+ {
+  "paragraph": "4.7-1",
+  "paraId": "6C383F1D",
+  "sentence": 7,
+  "flagged": true,
+  "original": "What I can report is that the apparatus is built and working: the three counterbalanced explanation conditions, the pseudonymised response handling and the per-construct aggregation logic."
+ },
+ {
+  "paragraph": "4.7-1",
+  "paraId": "6C383F1D",
+  "sentence": 8,
+  "flagged": true,
+  "original": "The remaining gap is entirely about ethics approval and panel recruitment, not about more development."
+ },
+ {
+  "paragraph": "4.7-1",
+  "paraId": "6C383F1D",
+  "sentence": 9,
+  "flagged": true,
+  "original": "I treat it as future work in Chapter 5, not as a fourth unmet pass/fail result."
+ },
+ {
+  "paragraph": "4.8-1",
+  "paraId": "01162BB9",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Taken together, the three core research questions describe a project whose build phase largely succeeded, and whose evaluation phase had not reached the scale the original study design called for by the time this report was due."
+ },
+ {
+  "paragraph": "4.8-1",
+  "paraId": "01162BB9",
+  "sentence": 2,
+  "flagged": true,
+  "original": "The fourth, exploratory question on explanation and trust sits outside this picture, because it could never begin."
+ },
+ {
+  "paragraph": "4.8-1",
+  "paraId": "01162BB9",
+  "sentence": 3,
+  "flagged": true,
+  "original": "That gap is worth discussing directly."
+ },
+ {
+  "paragraph": "4.8-2",
+  "paraId": "4A9819B2",
+  "sentence": 1,
+  "flagged": true,
+  "original": "The worked example in Section 4.3 is useful here because it shows what a full RQ2-style evaluation would need to be run at scale to answer."
+ },
+ {
+  "paragraph": "4.8-2",
+  "paraId": "4A9819B2",
+  "sentence": 2,
+  "flagged": true,
+  "original": "One query that returns a sensible, well-evidenced top candidate is reassuring."
+ },
+ {
+  "paragraph": "4.8-2",
+  "paraId": "4A9819B2",
+  "sentence": 3,
+  "flagged": true,
+  "original": "But it is not the same claim as \"the system ranks relevant alternatives ahead of irrelevant ones across a representative range of prescriptions\", which is what RQ2 asks."
+ },
+ {
+  "paragraph": "4.8-2",
+  "paraId": "4A9819B2",
+  "sentence": 4,
+  "flagged": true,
+  "original": "That difference is exactly the difference between a demonstration and an evaluation."
+ },
+ {
+  "paragraph": "4.8-2",
+  "paraId": "4A9819B2",
+  "sentence": 5,
+  "flagged": true,
+  "original": "This project, as submitted, has firm evidence for the first, not yet for the second."
+ },
+ {
+  "paragraph": "4.8-2",
+  "paraId": "4A9819B2",
+  "sentence": 6,
+  "flagged": true,
+  "original": "The same applies to the catalogue-scale figures in Section 4.2."
+ },
+ {
+  "paragraph": "4.8-2",
+  "paraId": "4A9819B2",
+  "sentence": 7,
+  "flagged": false,
+  "original": "A catalogue of over 900,000 product records is a real and substantial piece of engineering."
+ },
+ {
+  "paragraph": "4.8-2",
+  "paraId": "4A9819B2",
+  "sentence": 8,
+  "flagged": false,
+  "original": "But its scale says nothing by itself about whether the recommendations drawn from it are clinically sound overall."
+ },
+ {
+  "paragraph": "4.8-2",
+  "paraId": "4A9819B2",
+  "sentence": 9,
+  "flagged": true,
+  "original": "Only the pending RQ2 evaluation, once a gold standard exists, could establish that."
+ },
+ {
+  "paragraph": "4.8-3",
+  "paraId": "481E9210",
+  "sentence": 1,
+  "flagged": true,
+  "original": "I also want to go back to the literature in Chapter 2 and ask how well the system as built follows it."
+ },
+ {
+  "paragraph": "4.8-3",
+  "paraId": "481E9210",
+  "sentence": 2,
+  "flagged": true,
+  "original": "Chapter 2 argued that a regulatory determination should lead and chemical similarity should sit beneath it."
+ },
+ {
+  "paragraph": "4.8-3",
+  "paraId": "481E9210",
+  "sentence": 3,
+  "flagged": true,
+  "original": "The worked example supports this on the different-ingredient path."
+ },
+ {
+  "paragraph": "4.8-3",
+  "paraId": "481E9210",
+  "sentence": 4,
+  "flagged": true,
+  "original": "Naproxen's Orange Book annotation was attached only as supporting context and had no part in ranking it above the other four candidates."
+ },
+ {
+  "paragraph": "4.8-3",
+  "paraId": "481E9210",
+  "sentence": 5,
+  "flagged": true,
+  "original": "The feature-attribution output in Section 4.3 directly shows the point of Section 2.5, and it states the score's exact arithmetic and does not approximate it."
+ },
+ {
+  "paragraph": "4.8-3",
+  "paraId": "481E9210",
+  "sentence": 6,
+  "flagged": true,
+  "original": "This is the property Rudin (2019) wants for high-stakes systems."
+ },
+ {
+  "paragraph": "4.8-3",
+  "paraId": "481E9210",
+  "sentence": 7,
+  "flagged": true,
+  "original": "It is also a stronger guarantee than the local approximations described by Ribeiro et al."
+ },
+ {
+  "paragraph": "4.8-3",
+  "paraId": "481E9210",
+  "sentence": 8,
+  "flagged": true,
+  "original": "(2016) and Lundberg and Lee (2017) for models that stay opaque underneath."
+ },
+ {
+  "paragraph": "4.8-3",
+  "paraId": "481E9210",
+  "sentence": 9,
+  "flagged": true,
+  "original": "Section 2.7 argued that a human checkpoint should come before consequential processing, not after it."
+ },
+ {
+  "paragraph": "4.8-3",
+  "paraId": "481E9210",
+  "sentence": 10,
+  "flagged": true,
+  "original": "This is reflected in the verification gate, which Section 4.2 confirmed is enforced at the server, not just in the interface."
+ },
+ {
+  "paragraph": "4.8-3",
+  "paraId": "481E9210",
+  "sentence": 11,
+  "flagged": true,
+  "original": "Where the system falls short of its own design, mainly the chemical-similarity bonus discussed in Section 4.9 below, I say so in the same tone I use for where the design worked, and I do not play it down."
+ },
+ {
+  "paragraph": "4.8-4",
+  "paraId": "57D6514B",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Three different causes sit behind it, and they are not all the same kind of problem."
+ },
+ {
+  "paragraph": "4.8-4",
+  "paraId": "57D6514B",
+  "sentence": 2,
+  "flagged": true,
+  "original": "The RQ1 and RQ2 gaps are partly measurement-design problems, not just data-volume problems."
+ },
+ {
+  "paragraph": "4.8-4",
+  "paraId": "57D6514B",
+  "sentence": 3,
+  "flagged": true,
+  "original": "Even with the full twenty-five to thirty confirmed cases, the RQ1 harness as currently built would still only produce simulated multi-engine numbers rather than real ones."
+ },
+ {
+  "paragraph": "4.8-4",
+  "paraId": "57D6514B",
+  "sentence": 4,
+  "flagged": true,
+  "original": "The RQ2 harness as currently built would still give identical precision and recall across its two comparison conditions, by construction."
+ },
+ {
+  "paragraph": "4.8-4",
+  "paraId": "57D6514B",
+  "sentence": 5,
+  "flagged": true,
+  "original": "Collecting more data would not fix either one by itself."
+ },
+ {
+  "paragraph": "4.8-4",
+  "paraId": "57D6514B",
+  "sentence": 6,
+  "flagged": true,
+  "original": "The harnesses need more work."
+ },
+ {
+  "paragraph": "4.8-4",
+  "paraId": "57D6514B",
+  "sentence": 7,
+  "flagged": true,
+  "original": "RQ1 should be redirected to the real single-engine production signal described in Section 4.3."
+ },
+ {
+  "paragraph": "4.8-4",
+  "paraId": "57D6514B",
+  "sentence": 8,
+  "flagged": true,
+  "original": "RQ2's condition comparison should be redirected to the structural-similarity coverage metric, which does differ."
+ },
+ {
+  "paragraph": "4.8-4",
+  "paraId": "57D6514B",
+  "sentence": 9,
+  "flagged": true,
+  "original": "The RQ3 gap is closer to a pure configuration and data-collection problem."
+ },
+ {
+  "paragraph": "4.8-4",
+  "paraId": "57D6514B",
+  "sentence": 10,
+  "flagged": true,
+  "original": "The mechanism exists, the circularity caveat is already understood, and what remains is enabling the semantic retrieval path and running cases through it."
+ },
+ {
+  "paragraph": "4.8-4",
+  "paraId": "57D6514B",
+  "sentence": 11,
+  "flagged": true,
+  "original": "The RQ4 gap is a problem of ethics-approval and recruitment lead time, and it is not a code or measurement problem at all."
+ },
+ {
+  "paragraph": "4.8-4",
+  "paraId": "57D6514B",
+  "sentence": 12,
+  "flagged": true,
+  "original": "The survey instrument, the consent materials and the condition-assignment logic are all built and working."
+ },
+ {
+  "paragraph": "4.8-4",
+  "paraId": "57D6514B",
+  "sentence": 13,
+  "flagged": true,
+  "original": "What remains is the institutional approval process and recruiting five licensed pharmacists."
+ },
+ {
+  "paragraph": "4.8-4",
+  "paraId": "57D6514B",
+  "sentence": 14,
+  "flagged": true,
+  "original": "Neither of these can be shortened by writing more code."
+ },
+ {
+  "paragraph": "4.8-5",
+  "paraId": "53F99026",
+  "sentence": 1,
+  "flagged": true,
+  "original": "This discussion matters for how the rest of this report should be read."
+ },
+ {
+  "paragraph": "4.8-5",
+  "paraId": "53F99026",
+  "sentence": 2,
+  "flagged": true,
+  "original": "Chapters 2 and 3 describe a system whose design draws carefully on the literature reviewed there."
+ },
+ {
+  "paragraph": "4.8-5",
+  "paraId": "53F99026",
+  "sentence": 3,
+  "flagged": true,
+  "original": "By direct inspection of its code, the system I built follows that design faithfully in almost every respect I examined for this report."
+ },
+ {
+  "paragraph": "4.8-5",
+  "paraId": "53F99026",
+  "sentence": 4,
+  "flagged": true,
+  "original": "What this chapter adds is the honest next step."
+ },
+ {
+  "paragraph": "4.8-5",
+  "paraId": "53F99026",
+  "sentence": 5,
+  "flagged": true,
+  "original": "A design faithfully implemented is not the same as a design empirically validated."
+ },
+ {
+  "paragraph": "4.8-5",
+  "paraId": "53F99026",
+  "sentence": 6,
+  "flagged": true,
+  "original": "This project, as submitted, has largely completed the first, not yet the second."
+ },
+ {
+  "paragraph": "4.8-5",
+  "paraId": "53F99026",
+  "sentence": 7,
+  "flagged": true,
+  "original": "Chapter 5 returns to this when discussing recommendations for the remaining work."
+ },
+ {
+  "paragraph": "4.9-1",
+  "paraId": "4FF4188B",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Beyond the data-collection gaps discussed above, I identified nine specific limitations in the current implementation during this project, and I record them plainly here."
+ },
+ {
+  "paragraph": "4.9-1",
+  "paraId": "4FF4188B",
+  "sentence": 2,
+  "flagged": true,
+  "original": "Seven were found during development, when I reviewed the implementation against the design principles in Chapter 2."
+ },
+ {
+  "paragraph": "4.9-1",
+  "paraId": "4FF4188B",
+  "sentence": 3,
+  "flagged": true,
+  "original": "The last two were found while running the worked example in Section 4.3."
+ },
+ {
+  "paragraph": "4.9-1",
+  "paraId": "4FF4188B",
+  "sentence": 4,
+  "flagged": true,
+  "original": "That is itself an argument for running a system against real queries, not just reasoning about its source code."
+ },
+ {
+  "paragraph": "4.9-2",
+  "paraId": "625E70AC",
+  "sentence": 1,
+  "flagged": true,
+  "original": "First, on the same-active-moiety path, the chemical-similarity bonus from Section 3.3.4 still has a real effect on candidate ranking."
+ },
+ {
+  "paragraph": "4.9-2",
+  "paraId": "625E70AC",
+  "sentence": 2,
+  "flagged": true,
+  "original": "This goes against the hierarchy that Chapter 2 argued for, with the regulatory determination in front and structural similarity strictly second."
+ },
+ {
+  "paragraph": "4.9-2",
+  "paraId": "625E70AC",
+  "sentence": 3,
+  "flagged": true,
+  "original": "The bonus is correctly suppressed on the different-active-ingredient path, where applying it could imply an equivalence that no regulator has decided."
+ },
+ {
+  "paragraph": "4.9-2",
+  "paraId": "625E70AC",
+  "sentence": 4,
+  "flagged": true,
+  "original": "But its presence on the same-moiety path is a real departure from the stated design principle, not a fully resolved implementation of it."
+ },
+ {
+  "paragraph": "4.9-2",
+  "paraId": "625E70AC",
+  "sentence": 5,
+  "flagged": true,
+  "original": "I left it in for now because the pharmacist approves every choice and a reviewer checks it as well."
+ },
+ {
+  "paragraph": "4.9-2",
+  "paraId": "625E70AC",
+  "sentence": 6,
+  "flagged": true,
+  "original": "I record it here and do not leave it unmentioned, because the difference between evidence that informs a pharmacist's own judgement and evidence that quietly shapes what the pharmacist sees first is close to the project's central safety claim."
+ },
+ {
+  "paragraph": "4.9-2",
+  "paraId": "625E70AC",
+  "sentence": 7,
+  "flagged": true,
+  "original": "The current implementation does not yet hold that line as cleanly on every path as the design intends."
+ },
+ {
+  "paragraph": "4.9-3",
+  "paraId": "5C157111",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Second, the evidence-retrieval layer is not entirely passive in the way the regulatory equivalence layer is."
+ },
+ {
+  "paragraph": "4.9-3",
+  "paraId": "5C157111",
+  "sentence": 2,
+  "flagged": true,
+  "original": "When no supporting label passage can be found for a candidate, the system withholds the narrative summary and does not generate one without support."
+ },
+ {
+  "paragraph": "4.9-3",
+  "paraId": "5C157111",
+  "sentence": 3,
+  "flagged": true,
+  "original": "This is a deliberate and defensible choice, given the unsupported-claim risk in Section 2.6."
+ },
+ {
+  "paragraph": "4.9-3",
+  "paraId": "5C157111",
+  "sentence": 4,
+  "flagged": false,
+  "original": "But it means the layer changes what a pharmacist sees, and does not only annotate a result that was going to be shown anyway."
+ },
+ {
+  "paragraph": "4.9-4",
+  "paraId": "3D9F794F",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Third, the human-in-the-loop audit trail described in Section 3.3.2 is append-only by application convention."
+ },
+ {
+  "paragraph": "4.9-4",
+  "paraId": "3D9F794F",
+  "sentence": 2,
+  "flagged": false,
+  "original": "No code path in the system currently updates or deletes from it."
+ },
+ {
+  "paragraph": "4.9-4",
+  "paraId": "3D9F794F",
+  "sentence": 3,
+  "flagged": true,
+  "original": "It is not enforced by a database constraint, such as a trigger or a restricted permission grant, that would make such a change impossible even if the code were changed later."
+ },
+ {
+  "paragraph": "4.9-4",
+  "paraId": "3D9F794F",
+  "sentence": 4,
+  "flagged": true,
+  "original": "Adding that enforcement at the database level is well understood and comparatively small remaining work."
+ },
+ {
+  "paragraph": "4.9-4",
+  "paraId": "3D9F794F",
+  "sentence": 5,
+  "flagged": true,
+  "original": "Its absence does not mean any tampering is known."
+ },
+ {
+  "paragraph": "4.9-4",
+  "paraId": "3D9F794F",
+  "sentence": 6,
+  "flagged": true,
+  "original": "It means the current guarantee depends on the discipline of the code as written, not on the database itself."
+ },
+ {
+  "paragraph": "4.9-5",
+  "paraId": "29FDA743",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Fourth, the nine-component scoring model in the live system has a different structure from an earlier three-component formula in an internal design specification document, written before this report."
+ },
+ {
+  "paragraph": "4.9-5",
+  "paraId": "29FDA743",
+  "sentence": 2,
+  "flagged": true,
+  "original": "The difference is structural, not just a change of weights."
+ },
+ {
+  "paragraph": "4.9-5",
+  "paraId": "29FDA743",
+  "sentence": 3,
+  "flagged": true,
+  "original": "Strength now works as part of the mandatory eligibility gate described in Section 3.3.4, not as one of the nine graded, weighted components."
+ },
+ {
+  "paragraph": "4.9-5",
+  "paraId": "29FDA743",
+  "sentence": 4,
+  "flagged": true,
+  "original": "I changed it for better results, and my supervisor has been informed."
+ },
+ {
+  "paragraph": "4.9-5",
+  "paraId": "29FDA743",
+  "sentence": 5,
+  "flagged": true,
+  "original": "This is a deviation from an internal specification document, not from the formally approved PGD project proposal submitted for this project."
+ },
+ {
+  "paragraph": "4.9-5",
+  "paraId": "29FDA743",
+  "sentence": 6,
+  "flagged": true,
+  "original": "That proposal said only that the system should compute a transparent, weighted relevance score, and it did not fix a number of components."
+ },
+ {
+  "paragraph": "4.9-5",
+  "paraId": "29FDA743",
+  "sentence": 7,
+  "flagged": true,
+  "original": "The nine-component model is, if anything, more granular and easier to interpret component by component than the three-component version first sketched."
+ },
+ {
+  "paragraph": "4.9-5",
+  "paraId": "29FDA743",
+  "sentence": 8,
+  "flagged": true,
+  "original": "Even so, the change should be recorded formally as an approved amendment with the supervisor, not left as an undocumented drift from an earlier internal plan."
+ },
+ {
+  "paragraph": "4.9-6",
+  "paraId": "03068DD6",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Fifth, the semantic-similarity measure specified for RQ3 carries the circularity risk already discussed in Section 3.6.1 and again in Section 4.6."
+ },
+ {
+  "paragraph": "4.9-6",
+  "paraId": "03068DD6",
+  "sentence": 2,
+  "flagged": true,
+  "original": "Any future figure reported against it should be read with that caveat, not as a clean, independent measurement, unless the generated explanation is produced independently of the exact passages the metric compares it against."
+ },
+ {
+  "paragraph": "4.9-7",
+  "paraId": "2D7BEBB6",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Sixth, the equivalence decisions the system uses are specific to one regulatory jurisdiction, as discussed in Section 3.4.1."
+ },
+ {
+  "paragraph": "4.9-7",
+  "paraId": "2D7BEBB6",
+  "sentence": 2,
+  "flagged": true,
+  "original": "The system's equivalence evidence is correct for that jurisdiction."
+ },
+ {
+  "paragraph": "4.9-7",
+  "paraId": "2D7BEBB6",
+  "sentence": 3,
+  "flagged": true,
+  "original": "It should not be assumed to carry over unchanged to a health system under a different regulator's decisions, and that includes Pakistan's own regulatory authority."
+ },
+ {
+  "paragraph": "4.9-8",
+  "paraId": "060E7BF7",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Seventh, one of the OCR engines available to the system is platform-sensitive in practice, and it does not run identically in every environment where I tested it during development."
+ },
+ {
+  "paragraph": "4.9-8",
+  "paraId": "060E7BF7",
+  "sentence": 2,
+  "flagged": true,
+  "original": "This limits where a future multi-engine RQ1 comparison can actually be run."
+ },
+ {
+  "paragraph": "4.9-8",
+  "paraId": "060E7BF7",
+  "sentence": 3,
+  "flagged": true,
+  "original": "Any such comparison should record the environment in which each engine's figures were measured rather than present them as independent of the environment."
+ },
+ {
+  "paragraph": "4.9-9",
+  "paraId": "74B66AD9",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Eighth, the mandatory eligibility filters do not gate as strictly as Section 3.3.4 describes, at least on the different-active-ingredient path."
+ },
+ {
+  "paragraph": "4.9-9",
+  "paraId": "74B66AD9",
+  "sentence": 2,
+  "flagged": true,
+  "original": "As Section 4.3 records, the route check accepted a candidate whose route string contained the prescribed route as one element among several."
+ },
+ {
+  "paragraph": "4.9-9",
+  "paraId": "74B66AD9",
+  "sentence": 3,
+  "flagged": true,
+  "original": "This let in an injectable product because it also had an oral presentation, and it also accepted a buccal route as matching an oral one."
+ },
+ {
+  "paragraph": "4.9-9",
+  "paraId": "74B66AD9",
+  "sentence": 4,
+  "flagged": true,
+  "original": "The dosage-form check compared null values on both sides, so it passed every candidate without telling them apart."
+ },
+ {
+  "paragraph": "4.9-9",
+  "paraId": "74B66AD9",
+  "sentence": 5,
+  "flagged": true,
+  "original": "Both can be corrected."
+ },
+ {
+  "paragraph": "4.9-9",
+  "paraId": "74B66AD9",
+  "sentence": 6,
+  "flagged": true,
+  "original": "The route comparison needs to require that the prescribed route be a usable administration route for the candidate, not just present in its route string."
+ },
+ {
+  "paragraph": "4.9-9",
+  "paraId": "74B66AD9",
+  "sentence": 7,
+  "flagged": true,
+  "original": "The dosage-form comparison needs to treat a missing value on either side as a failure to establish compatibility, not as a match."
+ },
+ {
+  "paragraph": "4.9-9",
+  "paraId": "74B66AD9",
+  "sentence": 8,
+  "flagged": false,
+  "original": "Until they are fixed, describing these filters as hard gates overstates what they enforce now, and my Chapter 3 description should be read with that qualification."
+ },
+ {
+  "paragraph": "4.9-10",
+  "paraId": "152E08E9",
+  "sentence": 1,
+  "flagged": false,
+  "original": "Ninth, the nine-component score separates candidates less finely than its number of components suggests, and each component gives either its full weight or nothing."
+ },
+ {
+  "paragraph": "4.9-10",
+  "paraId": "152E08E9",
+  "sentence": 2,
+  "flagged": true,
+  "original": "So candidates that fail the same subset of components get identical totals, as all four lower-ranked candidates in Section 4.3 did."
+ },
+ {
+  "paragraph": "4.9-10",
+  "paraId": "152E08E9",
+  "sentence": 3,
+  "flagged": true,
+  "original": "A genuine therapeutic alternative and an implausible one can then be shown to the pharmacist with the same score."
+ },
+ {
+  "paragraph": "4.9-10",
+  "paraId": "152E08E9",
+  "sentence": 4,
+  "flagged": false,
+  "original": "This weakens the ranking's usefulness, even though the score itself stays exactly explainable."
+ },
+ {
+  "paragraph": "4.9-10",
+  "paraId": "152E08E9",
+  "sentence": 5,
+  "flagged": false,
+  "original": "The natural remedy is graded awards for the components that allow degrees of match, instead of a binary award for all nine."
+ },
+ {
+  "paragraph": "4.9-10",
+  "paraId": "152E08E9",
+  "sentence": 6,
+  "flagged": false,
+  "original": "I recommend this as future work in Chapter 5."
+ },
+ {
+  "paragraph": "4.9-11",
+  "paraId": "221892B6",
+  "sentence": 1,
+  "flagged": false,
+  "original": "I do not expect any of these nine limitations to stop the project being completed to a satisfactory standard."
+ },
+ {
+  "paragraph": "4.9-11",
+  "paraId": "221892B6",
+  "sentence": 2,
+  "flagged": false,
+  "original": "They fall into three groups."
+ },
+ {
+  "paragraph": "4.9-11",
+  "paraId": "221892B6",
+  "sentence": 3,
+  "flagged": false,
+  "original": "Two of them, the fifth and the seventh, are about how a future result should be read or where it can be measured."
+ },
+ {
+  "paragraph": "4.9-11",
+  "paraId": "221892B6",
+  "sentence": 4,
+  "flagged": true,
+  "original": "They are not obstacles to measuring it."
+ },
+ {
+  "paragraph": "4.9-11",
+  "paraId": "221892B6",
+  "sentence": 5,
+  "flagged": true,
+  "original": "Four of them, the third, sixth, eighth and ninth, are well-understood pieces of remaining engineering with known fixes."
+ },
+ {
+  "paragraph": "4.9-11",
+  "paraId": "221892B6",
+  "sentence": 6,
+  "flagged": true,
+  "original": "The remaining three, the first, second and fourth, are design questions about where the line between evidence and instruction should sit."
+ },
+ {
+  "paragraph": "4.9-11",
+  "paraId": "221892B6",
+  "sentence": 7,
+  "flagged": true,
+  "original": "These are the ones that need a discussion with the supervisor and should not simply be coded away."
+ },
+ {
+  "paragraph": "4.9-11",
+  "paraId": "221892B6",
+  "sentence": 8,
+  "flagged": true,
+  "original": "I record all of them in full, because a report that showed only the parts that worked as intended, and left out those that did not, would give a false picture of where the project stands."
+ }
+]

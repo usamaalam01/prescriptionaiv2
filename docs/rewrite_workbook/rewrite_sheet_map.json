@@ -1,0 +1,1311 @@
+[
+ {
+  "paragraph": "A1",
+  "paraId": "4D7CAFFC",
+  "sentence": 1,
+  "flagged": true,
+  "original": "I picked this project because of a problem I have seen myself."
+ },
+ {
+  "paragraph": "A1",
+  "paraId": "4D7CAFFC",
+  "sentence": 2,
+  "flagged": true,
+  "original": "Many prescriptions are still handwritten, and my colleague told me the same thing."
+ },
+ {
+  "paragraph": "A1",
+  "paraId": "4D7CAFFC",
+  "sentence": 3,
+  "flagged": true,
+  "original": "A second problem comes up at the pharmacy."
+ },
+ {
+  "paragraph": "A1",
+  "paraId": "4D7CAFFC",
+  "sentence": 4,
+  "flagged": true,
+  "original": "When the medicine is not available, the pharmacist suggests a replacement by their own judgement."
+ },
+ {
+  "paragraph": "A1",
+  "paraId": "4D7CAFFC",
+  "sentence": 5,
+  "flagged": true,
+  "original": "A pharmacist I spoke to agreed that both are real problems, and that nothing formal exists to help with them."
+ },
+ {
+  "paragraph": "A1",
+  "paraId": "4D7CAFFC",
+  "sentence": 6,
+  "flagged": true,
+  "original": "This is a known cause of medication error, especially when handwriting is unclear or two drug names look and sound alike."
+ },
+ {
+  "paragraph": "A2",
+  "paraId": "43783302",
+  "sentence": 1,
+  "flagged": true,
+  "original": "So I built MediScan."
+ },
+ {
+  "paragraph": "A2",
+  "paraId": "43783302",
+  "sentence": 2,
+  "flagged": true,
+  "original": "It is a human-in-the-loop, explainable AI prototype."
+ },
+ {
+  "paragraph": "A2",
+  "paraId": "43783302",
+  "sentence": 3,
+  "flagged": true,
+  "original": "It reads a prescription image, and then it stops."
+ },
+ {
+  "paragraph": "A2",
+  "paraId": "43783302",
+  "sentence": 4,
+  "flagged": true,
+  "original": "The pharmacist must check and confirm every extracted field before the system goes any further."
+ },
+ {
+  "paragraph": "A2",
+  "paraId": "43783302",
+  "sentence": 5,
+  "flagged": true,
+  "original": "I made this a hard rule because it is medicine, and a mistake can cost a life."
+ },
+ {
+  "paragraph": "A2",
+  "paraId": "43783302",
+  "sentence": 6,
+  "flagged": true,
+  "original": "After confirmation, MediScan suggests alternative medicines."
+ },
+ {
+  "paragraph": "A2",
+  "paraId": "43783302",
+  "sentence": 7,
+  "flagged": true,
+  "original": "Each one comes with a nine-component relevance score, FDA Orange Book equivalence evidence, matching drug-label text, and an exact, analytically computed breakdown of how the score was made."
+ },
+ {
+  "paragraph": "A2",
+  "paraId": "43783302",
+  "sentence": 8,
+  "flagged": true,
+  "original": "I discussed the scoring components with a pharmacist."
+ },
+ {
+  "paragraph": "A2",
+  "paraId": "43783302",
+  "sentence": 9,
+  "flagged": true,
+  "original": "For OCR I used Azure AI Document Intelligence as the main engine, because the results were very good and it is free."
+ },
+ {
+  "paragraph": "A3",
+  "paraId": "7549B31B",
+  "sentence": 1,
+  "flagged": true,
+  "original": "I followed Design Science Research."
+ },
+ {
+  "paragraph": "A3",
+  "paraId": "7549B31B",
+  "sentence": 2,
+  "flagged": true,
+  "original": "The hardest part was finalizing the specifications."
+ },
+ {
+  "paragraph": "A3",
+  "paraId": "7549B31B",
+  "sentence": 3,
+  "flagged": true,
+  "original": "I studied a lot and did several rounds of scope validation before I fixed the scope and started development."
+ },
+ {
+  "paragraph": "A3",
+  "paraId": "7549B31B",
+  "sentence": 4,
+  "flagged": true,
+  "original": "The build went well after that."
+ },
+ {
+  "paragraph": "A3",
+  "paraId": "7549B31B",
+  "sentence": 5,
+  "flagged": true,
+  "original": "The application is live on a managed cloud platform and runs the full pharmacist workflow from start to finish."
+ },
+ {
+  "paragraph": "A3",
+  "paraId": "7549B31B",
+  "sentence": 6,
+  "flagged": true,
+  "original": "It searches a catalogue of over nine hundred thousand product records from FDA and DrugBank sources."
+ },
+ {
+  "paragraph": "A3",
+  "paraId": "7549B31B",
+  "sentence": 7,
+  "flagged": true,
+  "original": "I checked the running system directly."
+ },
+ {
+  "paragraph": "A3",
+  "paraId": "7549B31B",
+  "sentence": 8,
+  "flagged": false,
+  "original": "The server-side verification gate, the nine-component scoring model and the passive regulatory-equivalence layer all work as designed."
+ },
+ {
+  "paragraph": "A3",
+  "paraId": "7549B31B",
+  "sentence": 9,
+  "flagged": true,
+  "original": "One full worked example on the live catalogue is included in this report."
+ },
+ {
+  "paragraph": "A4",
+  "paraId": "27691BC8",
+  "sentence": 1,
+  "flagged": true,
+  "original": "The evaluation is the incomplete part."
+ },
+ {
+  "paragraph": "A4",
+  "paraId": "27691BC8",
+  "sentence": 2,
+  "flagged": true,
+  "original": "I set three research questions with pass/fail thresholds in advance."
+ },
+ {
+  "paragraph": "A4",
+  "paraId": "27691BC8",
+  "sentence": 3,
+  "flagged": true,
+  "original": "They cover extraction accuracy, recommendation quality and evidence grounding."
+ },
+ {
+  "paragraph": "A4",
+  "paraId": "27691BC8",
+  "sentence": 4,
+  "flagged": true,
+  "original": "I could not report any of them."
+ },
+ {
+  "paragraph": "A4",
+  "paraId": "27691BC8",
+  "sentence": 5,
+  "flagged": true,
+  "original": "I have only one confirmed case, and the target was twenty-five to thirty."
+ },
+ {
+  "paragraph": "A4",
+  "paraId": "27691BC8",
+  "sentence": 6,
+  "flagged": true,
+  "original": "My aim in this project was to prove the idea, and the time was short."
+ },
+ {
+  "paragraph": "A4",
+  "paraId": "27691BC8",
+  "sentence": 7,
+  "flagged": true,
+  "original": "A fourth question, about pharmacist trust, needed a small panel study."
+ },
+ {
+  "paragraph": "A4",
+  "paraId": "27691BC8",
+  "sentence": 8,
+  "flagged": true,
+  "original": "Because of the timeline, I did not get ethics approval, so the study could not start."
+ },
+ {
+  "paragraph": "A4",
+  "paraId": "27691BC8",
+  "sentence": 9,
+  "flagged": true,
+  "original": "I did not want to write made-up numbers, so these results are marked as data collection still pending."
+ },
+ {
+  "paragraph": "A4",
+  "paraId": "27691BC8",
+  "sentence": 10,
+  "flagged": true,
+  "original": "I also recorded nine implementation limitations."
+ },
+ {
+  "paragraph": "A4",
+  "paraId": "27691BC8",
+  "sentence": 11,
+  "flagged": true,
+  "original": "For example, the chemical-similarity bonus in the ranking does not yet fully follow my own safety principle, and the audit trail is append-only by application convention, not enforced by the database."
+ },
+ {
+  "paragraph": "A5",
+  "paraId": "065B7CA2",
+  "sentence": 1,
+  "flagged": true,
+  "original": "So MediScan can be built, and its parts work together properly."
+ },
+ {
+  "paragraph": "A5",
+  "paraId": "065B7CA2",
+  "sentence": 2,
+  "flagged": true,
+  "original": "But I cannot yet say it works well on real prescriptions at clinical scale, because the evidence is not there."
+ },
+ {
+  "paragraph": "A5",
+  "paraId": "065B7CA2",
+  "sentence": 3,
+  "flagged": true,
+  "original": "The next steps are to complete the evaluation dataset, fix two metrics that were badly designed, and get ethics approval for the pharmacist panel."
+ },
+ {
+  "paragraph": "A5",
+  "paraId": "065B7CA2",
+  "sentence": 4,
+  "flagged": true,
+  "original": "If I started again, I would use spec-driven development."
+ },
+ {
+  "paragraph": "1.1-1",
+  "paraId": "014B1F08",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Giving a medicine to a patient is one of the most common things that happens in healthcare."
+ },
+ {
+  "paragraph": "1.1-1",
+  "paraId": "014B1F08",
+  "sentence": 2,
+  "flagged": true,
+  "original": "The prescription is how the doctor's instruction reaches the pharmacist."
+ },
+ {
+  "paragraph": "1.1-1",
+  "paraId": "014B1F08",
+  "sentence": 3,
+  "flagged": true,
+  "original": "This handover does not always go well."
+ },
+ {
+  "paragraph": "1.1-1",
+  "paraId": "014B1F08",
+  "sentence": 4,
+  "flagged": true,
+  "original": "Handwritten prescriptions are still common in many countries, and unclear ones get misread."
+ },
+ {
+  "paragraph": "1.1-1",
+  "paraId": "014B1F08",
+  "sentence": 5,
+  "flagged": true,
+  "original": "Drug names make it worse."
+ },
+ {
+  "paragraph": "1.1-1",
+  "paraId": "014B1F08",
+  "sentence": 6,
+  "flagged": true,
+  "original": "Many names look alike and sound alike."
+ },
+ {
+  "paragraph": "1.1-1",
+  "paraId": "014B1F08",
+  "sentence": 7,
+  "flagged": true,
+  "original": "One unclear letter can change one medicine into a different one."
+ },
+ {
+  "paragraph": "1.1-2",
+  "paraId": "39F21BAC",
+  "sentence": 1,
+  "flagged": true,
+  "original": "The effects are well documented."
+ },
+ {
+  "paragraph": "1.1-2",
+  "paraId": "39F21BAC",
+  "sentence": 2,
+  "flagged": true,
+  "original": "Medication errors cause a lot of harm that could be avoided."
+ },
+ {
+  "paragraph": "1.1-2",
+  "paraId": "39F21BAC",
+  "sentence": 3,
+  "flagged": true,
+  "original": "In 2017 the World Health Organization started a global patient safety challenge called Medication Without Harm."
+ },
+ {
+  "paragraph": "1.1-2",
+  "paraId": "39F21BAC",
+  "sentence": 4,
+  "flagged": true,
+  "original": "Its aim was to cut severe, avoidable medication-related harm by half in five years (World Health Organization, 2017)."
+ },
+ {
+  "paragraph": "1.1-2",
+  "paraId": "39F21BAC",
+  "sentence": 5,
+  "flagged": true,
+  "original": "A good share of this harm begins when the prescription is written or transcribed."
+ },
+ {
+  "paragraph": "1.1-2",
+  "paraId": "39F21BAC",
+  "sentence": 6,
+  "flagged": true,
+  "original": "The literature names unclear handwriting and look-alike drug names as repeated causes (Aronson, 2009; Lambert et al., 1999)."
+ },
+ {
+  "paragraph": "1.1-2",
+  "paraId": "39F21BAC",
+  "sentence": 7,
+  "flagged": true,
+  "original": "This is not one country's problem."
+ },
+ {
+  "paragraph": "1.1-2",
+  "paraId": "39F21BAC",
+  "sentence": 8,
+  "flagged": true,
+  "original": "Wherever handwritten prescriptions are used every day, the same thing happens."
+ },
+ {
+  "paragraph": "1.1-2",
+  "paraId": "39F21BAC",
+  "sentence": 9,
+  "flagged": true,
+  "original": "The doctor writes in a hurry, and the pharmacist cannot ask what he meant."
+ },
+ {
+  "paragraph": "1.1-3",
+  "paraId": "181C5DF2",
+  "sentence": 1,
+  "flagged": true,
+  "original": "This project is based in Pakistan, and here the problem is easy to see."
+ },
+ {
+  "paragraph": "1.1-3",
+  "paraId": "181C5DF2",
+  "sentence": 2,
+  "flagged": true,
+  "original": "Handwritten prescriptions are still normal in many outpatient clinics."
+ },
+ {
+  "paragraph": "1.1-3",
+  "paraId": "181C5DF2",
+  "sentence": 3,
+  "flagged": true,
+  "original": "There are few pharmacists for the number of prescriptions."
+ },
+ {
+  "paragraph": "1.1-3",
+  "paraId": "181C5DF2",
+  "sentence": 4,
+  "flagged": true,
+  "original": "From what I have seen, one community pharmacist may read several hundred prescriptions in a day."
+ },
+ {
+  "paragraph": "1.1-3",
+  "paraId": "181C5DF2",
+  "sentence": 5,
+  "flagged": true,
+  "original": "With this load, a misread name is not rare."
+ },
+ {
+  "paragraph": "1.1-3",
+  "paraId": "181C5DF2",
+  "sentence": 6,
+  "flagged": true,
+  "original": "It is a regular risk, and the tools available today do nothing about it."
+ },
+ {
+  "paragraph": "1.1-3",
+  "paraId": "181C5DF2",
+  "sentence": 7,
+  "flagged": true,
+  "original": "I have also seen handwritten prescriptions myself, and a colleague told me the same."
+ },
+ {
+  "paragraph": "1.1-4",
+  "paraId": "134CBE4B",
+  "sentence": 1,
+  "flagged": true,
+  "original": "There is a second problem."
+ },
+ {
+  "paragraph": "1.1-4",
+  "paraId": "134CBE4B",
+  "sentence": 2,
+  "flagged": true,
+  "original": "Sometimes the prescribed medicine is not available at the pharmacy."
+ },
+ {
+  "paragraph": "1.1-4",
+  "paraId": "134CBE4B",
+  "sentence": 3,
+  "flagged": true,
+  "original": "It may be out of stock, discontinued, not stocked, or too costly for the patient."
+ },
+ {
+  "paragraph": "1.1-4",
+  "paraId": "134CBE4B",
+  "sentence": 4,
+  "flagged": true,
+  "original": "The pharmacist then has to decide if another product can replace it."
+ },
+ {
+  "paragraph": "1.1-4",
+  "paraId": "134CBE4B",
+  "sentence": 5,
+  "flagged": true,
+  "original": "I have faced this myself at the pharmacy."
+ },
+ {
+  "paragraph": "1.1-4",
+  "paraId": "134CBE4B",
+  "sentence": 6,
+  "flagged": true,
+  "original": "The pharmacist suggests a replacement from their own judgement."
+ },
+ {
+  "paragraph": "1.1-4",
+  "paraId": "134CBE4B",
+  "sentence": 7,
+  "flagged": true,
+  "original": "This decision matters clinically, but most pharmacists make it with no formal tool."
+ },
+ {
+  "paragraph": "1.1-4",
+  "paraId": "134CBE4B",
+  "sentence": 8,
+  "flagged": true,
+  "original": "They use their training, their memory and whatever reference is nearby."
+ },
+ {
+  "paragraph": "1.1-5",
+  "paraId": "022D11A0",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Technology has helped in general, but not here."
+ },
+ {
+  "paragraph": "1.1-5",
+  "paraId": "022D11A0",
+  "sentence": 2,
+  "flagged": true,
+  "original": "OCR has improved a lot in the last ten years, and there are many drug-information websites."
+ },
+ {
+  "paragraph": "1.1-5",
+  "paraId": "022D11A0",
+  "sentence": 3,
+  "flagged": true,
+  "original": "What is missing is one tool that joins both tasks."
+ },
+ {
+  "paragraph": "1.1-5",
+  "paraId": "022D11A0",
+  "sentence": 4,
+  "flagged": true,
+  "original": "Existing platforms do not read prescription images."
+ },
+ {
+  "paragraph": "1.1-5",
+  "paraId": "022D11A0",
+  "sentence": 5,
+  "flagged": true,
+  "original": "They also do not reason about regulated therapeutic equivalence."
+ },
+ {
+  "paragraph": "1.1-5",
+  "paraId": "022D11A0",
+  "sentence": 6,
+  "flagged": true,
+  "original": "Most AI systems that give recommendations are \"black boxes\"."
+ },
+ {
+  "paragraph": "1.1-5",
+  "paraId": "022D11A0",
+  "sentence": 7,
+  "flagged": true,
+  "original": "They give an answer and do not show how they reached it."
+ },
+ {
+  "paragraph": "1.1-5",
+  "paraId": "022D11A0",
+  "sentence": 8,
+  "flagged": true,
+  "original": "In clinical work this is a known barrier to adoption (Rudin, 2019)."
+ },
+ {
+  "paragraph": "1.1-5",
+  "paraId": "022D11A0",
+  "sentence": 9,
+  "flagged": true,
+  "original": "A professional who is responsible for the outcome will not easily act on a recommendation when the reason is hidden."
+ },
+ {
+  "paragraph": "1.1-6",
+  "paraId": "1609DA74",
+  "sentence": 1,
+  "flagged": true,
+  "original": "This project sits in that gap."
+ },
+ {
+  "paragraph": "1.1-6",
+  "paraId": "1609DA74",
+  "sentence": 2,
+  "flagged": true,
+  "original": "I built MediScan, a working prototype decision-support system."
+ },
+ {
+  "paragraph": "1.1-6",
+  "paraId": "1609DA74",
+  "sentence": 3,
+  "flagged": true,
+  "original": "It reads a prescription image and extracts the medicine and dosage."
+ },
+ {
+  "paragraph": "1.1-6",
+  "paraId": "1609DA74",
+  "sentence": 4,
+  "flagged": true,
+  "original": "The pharmacist has to verify and confirm what was extracted."
+ },
+ {
+  "paragraph": "1.1-6",
+  "paraId": "1609DA74",
+  "sentence": 5,
+  "flagged": true,
+  "original": "Then it suggests therapeutically relevant alternatives."
+ },
+ {
+  "paragraph": "1.1-6",
+  "paraId": "1609DA74",
+  "sentence": 6,
+  "flagged": true,
+  "original": "Each one has a transparent score, regulatory equivalence evidence, an explanation based on sources, and an explainable-AI attribution."
+ },
+ {
+  "paragraph": "1.1-6",
+  "paraId": "1609DA74",
+  "sentence": 7,
+  "flagged": true,
+  "original": "I spoke with a pharmacist while planning this work, and they agreed that both problems are real."
+ },
+ {
+  "paragraph": "1.2-1",
+  "paraId": "284E2503",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Pharmacists face two connected difficulties, and current tools do not support either one well."
+ },
+ {
+  "paragraph": "1.2-2",
+  "paraId": "58EEA880",
+  "sentence": 1,
+  "flagged": true,
+  "original": "The first is interpretation."
+ },
+ {
+  "paragraph": "1.2-2",
+  "paraId": "58EEA880",
+  "sentence": 2,
+  "flagged": true,
+  "original": "A prescription must be read correctly before anything else can happen."
+ },
+ {
+  "paragraph": "1.2-2",
+  "paraId": "58EEA880",
+  "sentence": 3,
+  "flagged": true,
+  "original": "An error here spreads."
+ },
+ {
+  "paragraph": "1.2-2",
+  "paraId": "58EEA880",
+  "sentence": 4,
+  "flagged": true,
+  "original": "If a name is misread, the wrong medicine is considered, and every later step carries that mistake."
+ },
+ {
+  "paragraph": "1.2-3",
+  "paraId": "56C30A1E",
+  "sentence": 1,
+  "flagged": true,
+  "original": "The second is substitution."
+ },
+ {
+  "paragraph": "1.2-3",
+  "paraId": "56C30A1E",
+  "sentence": 2,
+  "flagged": true,
+  "original": "When the prescribed medicine cannot be supplied, the pharmacist must find a suitable alternative."
+ },
+ {
+  "paragraph": "1.2-3",
+  "paraId": "56C30A1E",
+  "sentence": 3,
+  "flagged": true,
+  "original": "This means checking active ingredient, strength, dosage form, route of administration, and whether the substitution is allowed by regulators."
+ },
+ {
+  "paragraph": "1.2-3",
+  "paraId": "56C30A1E",
+  "sentence": 4,
+  "flagged": true,
+  "original": "Pharmacists do this informally, with no systematic support."
+ },
+ {
+  "paragraph": "1.2-4",
+  "paraId": "13681604",
+  "sentence": 1,
+  "flagged": true,
+  "original": "A third difficulty affects both."
+ },
+ {
+  "paragraph": "1.2-4",
+  "paraId": "13681604",
+  "sentence": 2,
+  "flagged": true,
+  "original": "Any automated tool added to this workflow must earn the pharmacist's trust."
+ },
+ {
+  "paragraph": "1.2-4",
+  "paraId": "13681604",
+  "sentence": 3,
+  "flagged": true,
+  "original": "A tool that gives an answer without a reason is unlikely to be used."
+ },
+ {
+  "paragraph": "1.2-4",
+  "paraId": "13681604",
+  "sentence": 4,
+  "flagged": true,
+  "original": "Arguably it should not be used, because the pharmacist keeps the legal and ethical responsibility for the outcome."
+ },
+ {
+  "paragraph": "1.2-5",
+  "paraId": "1B214743",
+  "sentence": 1,
+  "flagged": true,
+  "original": "So the problem is this."
+ },
+ {
+  "paragraph": "1.2-5",
+  "paraId": "1B214743",
+  "sentence": 2,
+  "flagged": true,
+  "original": "Pharmacists do not have a decision-support tool that reads prescription images, proposes therapeutically relevant alternatives backed by authoritative regulatory and label evidence, and explains its reasoning clearly enough to be trusted."
+ },
+ {
+  "paragraph": "1.2-5",
+  "paraId": "1B214743",
+  "sentence": 3,
+  "flagged": true,
+  "original": "The pharmacist, not the system, must stay the decision-maker."
+ },
+ {
+  "paragraph": "1.3-1",
+  "paraId": "2961D31A",
+  "sentence": 1,
+  "flagged": true,
+  "original": "My main objective was to design, build and evaluate a working prototype that helps pharmacists make safer and faster decisions in the substitution workflow."
+ },
+ {
+  "paragraph": "1.3-2",
+  "paraId": "28EC4851",
+  "sentence": 1,
+  "flagged": true,
+  "original": "The supporting objectives were:"
+ },
+ {
+  "paragraph": "1.3-3",
+  "paraId": "0B9F03ED",
+  "sentence": 1,
+  "flagged": true,
+  "original": "a. To build a multi-engine OCR pipeline that extracts medicine name, strength, dosage form and route from prescription images."
+ },
+ {
+  "paragraph": "1.3-4",
+  "paraId": "6E664CEC",
+  "sentence": 1,
+  "flagged": true,
+  "original": "b. To give the pharmacist a verification interface where the pharmacist inspects, corrects and confirms every extracted field before any further processing."
+ },
+ {
+  "paragraph": "1.3-5",
+  "paraId": "65A1F1EB",
+  "sentence": 1,
+  "flagged": true,
+  "original": "c. To build a recommendation engine that retrieves candidate medicines from a trusted drug-knowledge catalogue, applies mandatory eligibility filters and calculates a transparent, weighted relevance score."
+ },
+ {
+  "paragraph": "1.3-6",
+  "paraId": "10CAABB3",
+  "sentence": 1,
+  "flagged": true,
+  "original": "d. To add an authoritative regulatory therapeutic-equivalence layer, so that substitution suggestions are based on official equivalence determinations, not on heuristics alone."
+ },
+ {
+  "paragraph": "1.3-7",
+  "paraId": "4A29B803",
+  "sentence": 1,
+  "flagged": true,
+  "original": "e. To base each recommendation on retrieved drug-label evidence, which reduces the risk of unsupported claims."
+ },
+ {
+  "paragraph": "1.3-8",
+  "paraId": "3D851798",
+  "sentence": 1,
+  "flagged": true,
+  "original": "f. To add explainable-AI techniques, so that the pharmacist can see how each recommendation was scored."
+ },
+ {
+  "paragraph": "1.3-9",
+  "paraId": "35E6E727",
+  "sentence": 1,
+  "flagged": true,
+  "original": "One more objective applies to all six: research integrity."
+ },
+ {
+  "paragraph": "1.3-9",
+  "paraId": "35E6E727",
+  "sentence": 2,
+  "flagged": true,
+  "original": "I would not state any performance metric or equivalence claim without real data behind it."
+ },
+ {
+  "paragraph": "1.3-9",
+  "paraId": "35E6E727",
+  "sentence": 3,
+  "flagged": true,
+  "original": "If a source was incomplete, the system would say the metric is unavailable rather than give an estimate."
+ },
+ {
+  "paragraph": "1.3-9",
+  "paraId": "35E6E727",
+  "sentence": 4,
+  "flagged": true,
+  "original": "This rule shaped the design of the system and the way results are written in this report."
+ },
+ {
+  "paragraph": "1.3-9",
+  "paraId": "35E6E727",
+  "sentence": 5,
+  "flagged": true,
+  "original": "It appears in every chapter."
+ },
+ {
+  "paragraph": "1.4-1",
+  "paraId": "5BBB2028",
+  "sentence": 1,
+  "flagged": false,
+  "original": "In scope."
+ },
+ {
+  "paragraph": "1.4-1",
+  "paraId": "5BBB2028",
+  "sentence": 2,
+  "flagged": true,
+  "original": "The project covers image-based extraction of prescription fields; a human-in-the-loop verification workflow; retrieval and ranking of therapeutically relevant alternatives with a transparent score for each component; a regulatory therapeutic-equivalence evidence layer; explanations based on official label text; explainable-AI attributions; role-based access for pharmacist, reviewer and administrator roles, with authentication and audit trails; and a separate evaluation layer to measure technical performance."
+ },
+ {
+  "paragraph": "1.4-1",
+  "paraId": "5BBB2028",
+  "sentence": 3,
+  "flagged": true,
+  "original": "I used only test prescriptions that contain no personal information, together with publicly available drug datasets for development and testing."
+ },
+ {
+  "paragraph": "1.4-2",
+  "paraId": "34CD7779",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Out of scope."
+ },
+ {
+  "paragraph": "1.4-2",
+  "paraId": "34CD7779",
+  "sentence": 2,
+  "flagged": true,
+  "original": "The project does not do autonomous prescribing, dispensing or automatic drug substitution."
+ },
+ {
+  "paragraph": "1.4-2",
+  "paraId": "34CD7779",
+  "sentence": 3,
+  "flagged": true,
+  "original": "It does not process real patient records or any personally identifiable information."
+ },
+ {
+  "paragraph": "1.4-2",
+  "paraId": "34CD7779",
+  "sentence": 4,
+  "flagged": true,
+  "original": "It does not claim to be a clinical source of truth."
+ },
+ {
+  "paragraph": "1.4-2",
+  "paraId": "34CD7779",
+  "sentence": 5,
+  "flagged": true,
+  "original": "Drug-drug interaction checking is a possible future extension, not a core deliverable."
+ },
+ {
+  "paragraph": "1.4-2",
+  "paraId": "34CD7779",
+  "sentence": 6,
+  "flagged": true,
+  "original": "This is a research-grade prototype, not a production clinical system."
+ },
+ {
+  "paragraph": "1.4-3",
+  "paraId": "496D27BC",
+  "sentence": 1,
+  "flagged": true,
+  "original": "I drew this line for safety."
+ },
+ {
+  "paragraph": "1.4-3",
+  "paraId": "496D27BC",
+  "sentence": 2,
+  "flagged": true,
+  "original": "It is medicine, and a mistake can cost a life."
+ },
+ {
+  "paragraph": "1.4-3",
+  "paraId": "496D27BC",
+  "sentence": 3,
+  "flagged": true,
+  "original": "The pharmacist makes the final decision every time, and the system is not allowed to decide instead."
+ },
+ {
+  "paragraph": "1.5-1",
+  "paraId": "66F40B05",
+  "sentence": 1,
+  "flagged": true,
+  "original": "I followed Design Science Research."
+ },
+ {
+  "paragraph": "1.5-1",
+  "paraId": "66F40B05",
+  "sentence": 2,
+  "flagged": true,
+  "original": "This means build, demonstrate and evaluate, and then repeat the cycle."
+ },
+ {
+  "paragraph": "1.5-1",
+  "paraId": "66F40B05",
+  "sentence": 3,
+  "flagged": true,
+  "original": "Chapter 3 explains why I chose it and how each stage was done."
+ },
+ {
+  "paragraph": "1.5-1",
+  "paraId": "66F40B05",
+  "sentence": 4,
+  "flagged": true,
+  "original": "Fixing the scope was the hardest part."
+ },
+ {
+  "paragraph": "1.5-1",
+  "paraId": "66F40B05",
+  "sentence": 5,
+  "flagged": true,
+  "original": "I read a lot and went through several rounds of scope validation before I started development."
+ },
+ {
+  "paragraph": "1.5-1",
+  "paraId": "66F40B05",
+  "sentence": 6,
+  "flagged": true,
+  "original": "I built the system as a modular web application."
+ },
+ {
+  "paragraph": "1.5-1",
+  "paraId": "66F40B05",
+  "sentence": 7,
+  "flagged": true,
+  "original": "Each capability (OCR, verification, recommendation, regulatory equivalence, evidence retrieval and explainability) is behind its own feature flag."
+ },
+ {
+  "paragraph": "1.5-1",
+  "paraId": "66F40B05",
+  "sentence": 8,
+  "flagged": true,
+  "original": "So if an optional capability is not available, the platform degrades gracefully and does not fail."
+ },
+ {
+  "paragraph": "1.5-2",
+  "paraId": "3B57B4D4",
+  "sentence": 1,
+  "flagged": true,
+  "original": "MediScan is a FastAPI backend with a React single-page frontend."
+ },
+ {
+  "paragraph": "1.5-2",
+  "paraId": "3B57B4D4",
+  "sentence": 2,
+  "flagged": true,
+  "original": "It runs as a single Docker container on Hugging Face Spaces, with an external managed Postgres database."
+ },
+ {
+  "paragraph": "1.5-2",
+  "paraId": "3B57B4D4",
+  "sentence": 3,
+  "flagged": true,
+  "original": "The pharmacist signs in and uploads a prescription image."
+ },
+ {
+  "paragraph": "1.5-2",
+  "paraId": "3B57B4D4",
+  "sentence": 4,
+  "flagged": true,
+  "original": "A sequential OCR stack then extracts candidate text."
+ },
+ {
+  "paragraph": "1.5-2",
+  "paraId": "3B57B4D4",
+  "sentence": 5,
+  "flagged": true,
+  "original": "Azure AI Document Intelligence is the main engine, because it gave very good results and costs nothing."
+ },
+ {
+  "paragraph": "1.5-2",
+  "paraId": "3B57B4D4",
+  "sentence": 6,
+  "flagged": true,
+  "original": "Google Vision and Tesseract are fallbacks, and TrOCR is a second check for low-confidence results."
+ },
+ {
+  "paragraph": "1.5-2",
+  "paraId": "3B57B4D4",
+  "sentence": 7,
+  "flagged": true,
+  "original": "Nothing moves forward until the pharmacist goes through every extracted field (drug name, route, strength, dose and frequency) and confirms or corrects each one against a catalogue of marketed medicines."
+ },
+ {
+  "paragraph": "1.5-2",
+  "paraId": "3B57B4D4",
+  "sentence": 8,
+  "flagged": true,
+  "original": "The system does not let a session continue while any required field is unresolved."
+ },
+ {
+  "paragraph": "1.5-2",
+  "paraId": "3B57B4D4",
+  "sentence": 9,
+  "flagged": true,
+  "original": "Only a confirmed field can go to the recommendation engine."
+ },
+ {
+  "paragraph": "1.5-2",
+  "paraId": "3B57B4D4",
+  "sentence": 10,
+  "flagged": true,
+  "original": "The engine first applies mandatory eligibility filters (matching ingredient, route, dosage form and strength)."
+ },
+ {
+  "paragraph": "1.5-2",
+  "paraId": "3B57B4D4",
+  "sentence": 11,
+  "flagged": true,
+  "original": "It then scores the remaining candidates on nine weighted clinical-relevance components, which I discussed with a pharmacist."
+ },
+ {
+  "paragraph": "1.5-2",
+  "paraId": "3B57B4D4",
+  "sentence": 12,
+  "flagged": true,
+  "original": "Where available, each candidate also gets a regulatory therapeutic-equivalence rating from the FDA Orange Book, supporting label evidence from a Structured Product Labeling corpus, and a feature-by-feature explanation of how its score was built."
+ },
+ {
+  "paragraph": "1.5-3",
+  "paraId": "367FDA99",
+  "sentence": 1,
+  "flagged": true,
+  "original": "I also built a separate evaluation layer, for reviewers, next to the pharmacist application."
+ },
+ {
+  "paragraph": "1.5-3",
+  "paraId": "367FDA99",
+  "sentence": 2,
+  "flagged": true,
+  "original": "It was meant to measure the system on three core research questions: extraction accuracy, recommendation quality and evidence grounding."
+ },
+ {
+  "paragraph": "1.5-3",
+  "paraId": "367FDA99",
+  "sentence": 3,
+  "flagged": true,
+  "original": "Each has a metric and an acceptance threshold fixed in advance, so nothing is judged after the fact."
+ },
+ {
+  "paragraph": "1.5-3",
+  "paraId": "367FDA99",
+  "sentence": 4,
+  "flagged": true,
+  "original": "A fourth, exploratory question was planned on how explanation affects pharmacist trust."
+ },
+ {
+  "paragraph": "1.5-3",
+  "paraId": "367FDA99",
+  "sentence": 5,
+  "flagged": true,
+  "original": "It would be evaluated descriptively, not against a pass/fail threshold."
+ },
+ {
+  "paragraph": "1.5-3",
+  "paraId": "367FDA99",
+  "sentence": 6,
+  "flagged": true,
+  "original": "Chapter 4 reports how far I could run this evaluation layer in the time I had."
+ },
+ {
+  "paragraph": "1.6-1",
+  "paraId": "192E8A9A",
+  "sentence": 1,
+  "flagged": true,
+  "original": "The main expected outcome was a working prototype that I could demonstrate."
+ },
+ {
+  "paragraph": "1.6-1",
+  "paraId": "192E8A9A",
+  "sentence": 2,
+  "flagged": true,
+  "original": "It takes a pharmacist from a prescription image to a set of evidenced, explained and therapeutically relevant alternatives."
+ },
+ {
+  "paragraph": "1.6-1",
+  "paraId": "192E8A9A",
+  "sentence": 3,
+  "flagged": true,
+  "original": "A human confirmation gate sits at the centre of its safety model."
+ },
+ {
+  "paragraph": "1.6-2",
+  "paraId": "2987F02B",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Besides the prototype, I expected baseline results on extraction accuracy, recommendation quality and explanation reliability."
+ },
+ {
+  "paragraph": "1.6-2",
+  "paraId": "2987F02B",
+  "sentence": 2,
+  "flagged": true,
+  "original": "I also expected qualitative findings on pharmacist trust and usability."
+ },
+ {
+  "paragraph": "1.6-2",
+  "paraId": "2987F02B",
+  "sentence": 3,
+  "flagged": true,
+  "original": "These were meant to show whether transparent, evidence-grounded AI really helps with the substitution decision."
+ },
+ {
+  "paragraph": "1.6-3",
+  "paraId": "5F155A44",
+  "sentence": 1,
+  "flagged": true,
+  "original": "More broadly, I wanted to show that OCR, trusted-source retrieval, regulatory equivalence reasoning and explainable AI can work together in one human-in-the-loop workflow."
+ },
+ {
+  "paragraph": "1.6-3",
+  "paraId": "5F155A44",
+  "sentence": 2,
+  "flagged": true,
+  "original": "I also expected to find honest limitations, such as dataset coverage, the region-specific nature of equivalence data, and the line between decision support and clinical decision-making."
+ },
+ {
+  "paragraph": "1.6-3",
+  "paraId": "5F155A44",
+  "sentence": 3,
+  "flagged": true,
+  "original": "These point to future work."
+ },
+ {
+  "paragraph": "1.6-3",
+  "paraId": "5F155A44",
+  "sentence": 4,
+  "flagged": true,
+  "original": "Chapter 4 reports which outcomes were reached in the time available and which are still open."
+ },
+ {
+  "paragraph": "1.7-1",
+  "paraId": "71095CF5",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Pharmacists are the direct beneficiaries."
+ },
+ {
+  "paragraph": "1.7-1",
+  "paraId": "71095CF5",
+  "sentence": 2,
+  "flagged": true,
+  "original": "The system is built around their workflow."
+ },
+ {
+  "paragraph": "1.7-1",
+  "paraId": "71095CF5",
+  "sentence": 3,
+  "flagged": true,
+  "original": "It aims to reduce the mental effort of reading prescriptions and finding substitutes, and it leaves their professional judgement as it is."
+ },
+ {
+  "paragraph": "1.7-1",
+  "paraId": "71095CF5",
+  "sentence": 4,
+  "flagged": true,
+  "original": "A pharmacist in a busy dispensing queue gets a second pair of eyes on an unclear name."
+ },
+ {
+  "paragraph": "1.7-1",
+  "paraId": "71095CF5",
+  "sentence": 5,
+  "flagged": true,
+  "original": "They also get a structured starting point for a substitution decision they would otherwise make alone."
+ },
+ {
+  "paragraph": "1.7-1",
+  "paraId": "71095CF5",
+  "sentence": 6,
+  "flagged": true,
+  "original": "The system never takes away their authority to reject what it suggests."
+ },
+ {
+  "paragraph": "1.7-2",
+  "paraId": "0F400B15",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Patients benefit indirectly."
+ },
+ {
+  "paragraph": "1.7-2",
+  "paraId": "0F400B15",
+  "sentence": 2,
+  "flagged": true,
+  "original": "They get fewer dispensing errors and better-informed substitution when their medicine is not available."
+ },
+ {
+  "paragraph": "1.7-2",
+  "paraId": "0F400B15",
+  "sentence": 3,
+  "flagged": true,
+  "original": "They do not even need to know the tool exists."
+ },
+ {
+  "paragraph": "1.7-2",
+  "paraId": "0F400B15",
+  "sentence": 4,
+  "flagged": true,
+  "original": "The safety case depends on the quality of the pharmacist's decision, which the system supports and does not replace."
+ },
+ {
+  "paragraph": "1.7-3",
+  "paraId": "26F5E3A5",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Institutions get an auditable record of what was verified and what was decided."
+ },
+ {
+  "paragraph": "1.7-3",
+  "paraId": "26F5E3A5",
+  "sentence": 2,
+  "flagged": true,
+  "original": "If there is a dispute about what a prescription said or why a substitution was made, a timestamped record of the pharmacist's own confirmation is more defensible than someone's memory."
+ },
+ {
+  "paragraph": "1.7-4",
+  "paraId": "422B0190",
+  "sentence": 1,
+  "flagged": true,
+  "original": "The research community gets a documented account of how regulatory equivalence data, chemical similarity, retrieval-grounded evidence and explainability techniques can be combined in a safety-critical workflow."
+ },
+ {
+  "paragraph": "1.7-4",
+  "paraId": "422B0190",
+  "sentence": 2,
+  "flagged": true,
+  "original": "This includes the places where combining them was hard."
+ },
+ {
+  "paragraph": "1.7-4",
+  "paraId": "422B0190",
+  "sentence": 3,
+  "flagged": true,
+  "original": "As later chapters show, much of the value of this project is in the honest account of what did not go as planned, as much as in what worked."
+ },
+ {
+  "paragraph": "1.8-1",
+  "paraId": "07F8CB5B",
+  "sentence": 1,
+  "flagged": true,
+  "original": "The rest of the report follows the project from earlier work to what I found."
+ },
+ {
+  "paragraph": "1.8-1",
+  "paraId": "07F8CB5B",
+  "sentence": 2,
+  "flagged": true,
+  "original": "Chapter 2 is the literature review."
+ },
+ {
+  "paragraph": "1.8-1",
+  "paraId": "07F8CB5B",
+  "sentence": 3,
+  "flagged": true,
+  "original": "It covers each area the system draws on and points to the gap this project targets."
+ },
+ {
+  "paragraph": "1.8-1",
+  "paraId": "07F8CB5B",
+  "sentence": 4,
+  "flagged": true,
+  "original": "Chapter 3 is the methodology."
+ },
+ {
+  "paragraph": "1.8-1",
+  "paraId": "07F8CB5B",
+  "sentence": 5,
+  "flagged": true,
+  "original": "It explains why Design Science Research suits a project whose output is something built."
+ },
+ {
+  "paragraph": "1.8-1",
+  "paraId": "07F8CB5B",
+  "sentence": 6,
+  "flagged": true,
+  "original": "It also gives the research questions, how I designed the system and the evaluation study, where the data comes from, the metrics and thresholds fixed in advance, and the ethical safeguards for any pharmacist participants."
+ },
+ {
+  "paragraph": "1.8-1",
+  "paraId": "07F8CB5B",
+  "sentence": 7,
+  "flagged": true,
+  "original": "Chapter 4 gives the results and discussion."
+ },
+ {
+  "paragraph": "1.8-1",
+  "paraId": "07F8CB5B",
+  "sentence": 8,
+  "flagged": true,
+  "original": "It says honestly where the evaluation could not be run on a complete dataset and what that means for the findings."
+ },
+ {
+  "paragraph": "1.8-1",
+  "paraId": "07F8CB5B",
+  "sentence": 9,
+  "flagged": true,
+  "original": "Chapter 5 closes with conclusions, limitations and recommendations for next steps."
+ }
+]

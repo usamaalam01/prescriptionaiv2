@@ -1,0 +1,1619 @@
+[
+ {
+  "paragraph": "3.1-1",
+  "paraId": "459A5FE8",
+  "sentence": 1,
+  "flagged": true,
+  "original": "This chapter explains how the project was carried out."
+ },
+ {
+  "paragraph": "3.1-1",
+  "paraId": "459A5FE8",
+  "sentence": 2,
+  "flagged": true,
+  "original": "It states the research paradigm and why I chose it, defines the study aim and the research questions, and describes the system I built and the data it uses."
+ },
+ {
+  "paragraph": "3.1-1",
+  "paraId": "459A5FE8",
+  "sentence": 3,
+  "flagged": false,
+  "original": "It then covers the study design, including the planned evaluation instrument and target participants, and the evaluation plan for assessing the performance and usefulness of the prototype."
+ },
+ {
+  "paragraph": "3.1-1",
+  "paraId": "459A5FE8",
+  "sentence": 4,
+  "flagged": false,
+  "original": "It ends with the ethical considerations for any part of the work that involves pharmacist participants."
+ },
+ {
+  "paragraph": "3.1.1-1",
+  "paraId": "0A800714",
+  "sentence": 1,
+  "flagged": false,
+  "original": "This project uses Design Science Research (DSR), and it fits work whose contribution is something built, not something observed."
+ },
+ {
+  "paragraph": "3.1.1-1",
+  "paraId": "0A800714",
+  "sentence": 2,
+  "flagged": true,
+  "original": "A method, a model or, as here, a working software system is the kind of constructed artefact that DSR is made for."
+ },
+ {
+  "paragraph": "3.1.1-1",
+  "paraId": "0A800714",
+  "sentence": 3,
+  "flagged": true,
+  "original": "The knowledge from this project comes from building the system and checking it against objectives set in advance."
+ },
+ {
+  "paragraph": "3.1.1-1",
+  "paraId": "0A800714",
+  "sentence": 4,
+  "flagged": true,
+  "original": "It does not come from measuring a phenomenon that would have existed anyway."
+ },
+ {
+  "paragraph": "3.1.1-1",
+  "paraId": "0A800714",
+  "sentence": 5,
+  "flagged": true,
+  "original": "I chose DSR after discussing the project with someone from the pharmaceutical industry, who suggested it."
+ },
+ {
+  "paragraph": "3.1.1-2",
+  "paraId": "6C9C3965",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Hevner et al."
+ },
+ {
+  "paragraph": "3.1.1-2",
+  "paraId": "6C9C3965",
+  "sentence": 2,
+  "flagged": true,
+  "original": "(2004) describe the paradigm in its simplest form as a repeating loop: propose a design, build it, evaluate it, and feed what you learned into the next pass."
+ },
+ {
+  "paragraph": "3.1.1-2",
+  "paraId": "6C9C3965",
+  "sentence": 3,
+  "flagged": true,
+  "original": "Peffers et al."
+ },
+ {
+  "paragraph": "3.1.1-2",
+  "paraId": "6C9C3965",
+  "sentence": 4,
+  "flagged": true,
+  "original": "(2007) split that loop into six named activities: identify the problem, define objectives, design and build, demonstrate, evaluate, and communicate."
+ },
+ {
+  "paragraph": "3.1.1-2",
+  "paraId": "6C9C3965",
+  "sentence": 5,
+  "flagged": true,
+  "original": "I followed this finer-grained version."
+ },
+ {
+  "paragraph": "3.1.1-2",
+  "paraId": "6C9C3965",
+  "sentence": 6,
+  "flagged": true,
+  "original": "In practice, a design was proposed and built as working software, run against realistic scenarios rather than toy cases, and evaluated."
+ },
+ {
+  "paragraph": "3.1.1-2",
+  "paraId": "6C9C3965",
+  "sentence": 7,
+  "flagged": true,
+  "original": "What the evaluation found went straight into the next iteration."
+ },
+ {
+  "paragraph": "3.1.1-2",
+  "paraId": "6C9C3965",
+  "sentence": 8,
+  "flagged": true,
+  "original": "DSR differs from hypothesis testing in one important way."
+ },
+ {
+  "paragraph": "3.1.1-2",
+  "paraId": "6C9C3965",
+  "sentence": 9,
+  "flagged": true,
+  "original": "In hypothesis testing, you measure an existing phenomenon."
+ },
+ {
+  "paragraph": "3.1.1-2",
+  "paraId": "6C9C3965",
+  "sentence": 10,
+  "flagged": true,
+  "original": "Here the phenomenon, a working decision-support tool that did not exist before, is created by the research itself and then examined."
+ },
+ {
+  "paragraph": "3.1.2-1",
+  "paraId": "0F095D6B",
+  "sentence": 1,
+  "flagged": true,
+  "original": "DSR fits this project for three reasons."
+ },
+ {
+  "paragraph": "3.1.2-1",
+  "paraId": "0F095D6B",
+  "sentence": 2,
+  "flagged": true,
+  "original": "First, the research question asks whether a certain combination of techniques (OCR, regulatory equivalence, retrieval-grounded evidence and explainability) can support a professional decision."
+ },
+ {
+  "paragraph": "3.1.2-1",
+  "paraId": "0F095D6B",
+  "sentence": 3,
+  "flagged": true,
+  "original": "You cannot answer that without building the combination and watching how it behaves."
+ },
+ {
+  "paragraph": "3.1.2-1",
+  "paraId": "0F095D6B",
+  "sentence": 4,
+  "flagged": true,
+  "original": "Second, the evaluation criteria are of mixed kinds."
+ },
+ {
+  "paragraph": "3.1.2-1",
+  "paraId": "0F095D6B",
+  "sentence": 5,
+  "flagged": true,
+  "original": "Extraction accuracy and ranking quality can be measured with numbers."
+ },
+ {
+  "paragraph": "3.1.2-1",
+  "paraId": "0F095D6B",
+  "sentence": 6,
+  "flagged": true,
+  "original": "A pharmacist's trust and sense of usefulness cannot be measured that way, and they need professional judgement, gathered through structured feedback."
+ },
+ {
+  "paragraph": "3.1.2-1",
+  "paraId": "0F095D6B",
+  "sentence": 7,
+  "flagged": true,
+  "original": "DSR holds both kinds of evidence in one framework, so I did not have to choose between them."
+ },
+ {
+  "paragraph": "3.1.2-1",
+  "paraId": "0F095D6B",
+  "sentence": 8,
+  "flagged": true,
+  "original": "Third, DSR stresses documenting the artefact and its limitations, not just presenting a polished final result."
+ },
+ {
+  "paragraph": "3.1.2-1",
+  "paraId": "0F095D6B",
+  "sentence": 9,
+  "flagged": true,
+  "original": "This matches the integrity commitment in Chapter 1."
+ },
+ {
+  "paragraph": "3.1.2-1",
+  "paraId": "0F095D6B",
+  "sentence": 10,
+  "flagged": true,
+  "original": "I set out to report honestly on what worked and what did not, and DSR is built around that expectation."
+ },
+ {
+  "paragraph": "3.1.2-2",
+  "paraId": "75517D54",
+  "sentence": 1,
+  "flagged": true,
+  "original": "I could have used a purely experimental design that compares MediScan against existing commercial tools."
+ },
+ {
+  "paragraph": "3.1.2-2",
+  "paraId": "75517D54",
+  "sentence": 2,
+  "flagged": true,
+  "original": "I rejected it because no existing tool does the whole workflow I am studying: reading a handwritten prescription and reasoning about regulated therapeutic substitution in one system."
+ },
+ {
+  "paragraph": "3.1.2-2",
+  "paraId": "75517D54",
+  "sentence": 3,
+  "flagged": true,
+  "original": "I looked for one and did not find any."
+ },
+ {
+  "paragraph": "3.1.2-2",
+  "paraId": "75517D54",
+  "sentence": 4,
+  "flagged": true,
+  "original": "So there was nothing directly comparable to measure MediScan against, without building it first."
+ },
+ {
+  "paragraph": "3.2-1",
+  "paraId": "4541B287",
+  "sentence": 1,
+  "flagged": false,
+  "original": "Aim."
+ },
+ {
+  "paragraph": "3.2-1",
+  "paraId": "4541B287",
+  "sentence": 2,
+  "flagged": true,
+  "original": "To design, build and evaluate a human-in-the-loop, explainable decision-support prototype that helps pharmacists read prescriptions and find therapeutically relevant alternatives, and to assess whether transparent, evidence-grounded recommendations support professional decision-making."
+ },
+ {
+  "paragraph": "3.2-2",
+  "paraId": "046AB884",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Four research questions put this aim into practice:"
+ },
+ {
+  "paragraph": "3.2-3",
+  "paraId": "0D3560C5",
+  "sentence": 1,
+  "flagged": true,
+  "original": "RQ1, Extraction accuracy."
+ },
+ {
+  "paragraph": "3.2-3",
+  "paraId": "0D3560C5",
+  "sentence": 2,
+  "flagged": false,
+  "original": "How accurately does the OCR pipeline extract medicine names and dosages from prescription images, compared with pharmacist-confirmed ground truth?"
+ },
+ {
+  "paragraph": "3.2-4",
+  "paraId": "53CE1D9D",
+  "sentence": 1,
+  "flagged": false,
+  "original": "RQ2, Recommendation quality."
+ },
+ {
+  "paragraph": "3.2-4",
+  "paraId": "53CE1D9D",
+  "sentence": 2,
+  "flagged": false,
+  "original": "How effectively does the recommendation engine identify alternatives that pharmacists judge to be relevant, and what does chemical structural similarity contribute as a supporting signal?"
+ },
+ {
+  "paragraph": "3.2-5",
+  "paraId": "2552E4C8",
+  "sentence": 1,
+  "flagged": false,
+  "original": "RQ3, Evidence grounding."
+ },
+ {
+  "paragraph": "3.2-5",
+  "paraId": "2552E4C8",
+  "sentence": 2,
+  "flagged": false,
+  "original": "How does retrieval strategy affect the quality of evidence presented with each recommendation, and to what extent are generated explanations supported by the retrieved source text?"
+ },
+ {
+  "paragraph": "3.2-6",
+  "paraId": "781F90D7",
+  "sentence": 1,
+  "flagged": false,
+  "original": "RQ4 (exploratory), Explainability and trust."
+ },
+ {
+  "paragraph": "3.2-6",
+  "paraId": "781F90D7",
+  "sentence": 2,
+  "flagged": false,
+  "original": "What effect do explanation and source attribution have on pharmacists' perceived transparency, trust and confidence in the recommendations?"
+ },
+ {
+  "paragraph": "3.2-6",
+  "paraId": "781F90D7",
+  "sentence": 3,
+  "flagged": false,
+  "original": "Unlike RQ1–RQ3, this question is evaluated descriptively, not against a pre-registered pass/fail threshold."
+ },
+ {
+  "paragraph": "3.2-6",
+  "paraId": "781F90D7",
+  "sentence": 4,
+  "flagged": false,
+  "original": "It depends on a small pharmacist panel, not on the test prescription dataset."
+ },
+ {
+  "paragraph": "3.3-1",
+  "paraId": "5E68096D",
+  "sentence": 1,
+  "flagged": false,
+  "original": "I built the system as a modular web application, and each capability is an independently replaceable module behind a feature flag."
+ },
+ {
+  "paragraph": "3.3-1",
+  "paraId": "5E68096D",
+  "sentence": 2,
+  "flagged": false,
+  "original": "If an optional capability or dataset is not available, the system degrades gracefully and does not fail outright."
+ },
+ {
+  "paragraph": "3.3-1",
+  "paraId": "5E68096D",
+  "sentence": 3,
+  "flagged": false,
+  "original": "This also helped the research design."
+ },
+ {
+  "paragraph": "3.3-1",
+  "paraId": "5E68096D",
+  "sentence": 4,
+  "flagged": false,
+  "original": "I could switch a capability off and evaluate the system again, which is how I planned to build the comparison conditions for several of the research questions above."
+ },
+ {
+  "paragraph": "3.3.1-1",
+  "paraId": "21BEEA79",
+  "sentence": 1,
+  "flagged": false,
+  "original": "The application is a FastAPI backend that serves a React single-page frontend."
+ },
+ {
+  "paragraph": "3.3.1-1",
+  "paraId": "21BEEA79",
+  "sentence": 2,
+  "flagged": true,
+  "original": "The two are bundled into one Docker container that runs as a single process on Hugging Face Spaces."
+ },
+ {
+  "paragraph": "3.3.1-1",
+  "paraId": "21BEEA79",
+  "sentence": 3,
+  "flagged": true,
+  "original": "One Postgres database, hosted outside the container, holds all application state: user accounts, consent records, prescription sessions, OCR runs, clinical evaluations, the human-in-the-loop audit trail and the research-evaluation evidence store."
+ },
+ {
+  "paragraph": "3.3.1-1",
+  "paraId": "21BEEA79",
+  "sentence": 4,
+  "flagged": true,
+  "original": "The database is split into separate named schemas by domain: auth, admin, consent, prescription, clinical, audit and research."
+ },
+ {
+  "paragraph": "3.3.1-1",
+  "paraId": "21BEEA79",
+  "sentence": 5,
+  "flagged": true,
+  "original": "This is better than one flat set of tables."
+ },
+ {
+  "paragraph": "3.3.1-1",
+  "paraId": "21BEEA79",
+  "sentence": 6,
+  "flagged": true,
+  "original": "Each domain's data can be addressed on its own, and the schema reads like a map of what the system is responsible for."
+ },
+ {
+  "paragraph": "3.3.1-1",
+  "paraId": "21BEEA79",
+  "sentence": 7,
+  "flagged": true,
+  "original": "Figure 3.4 shows these domains and how they are separated."
+ },
+ {
+  "paragraph": "3.3.1-2",
+  "paraId": "7A1EDA46",
+  "sentence": 1,
+  "flagged": true,
+  "original": "I kept two data stores apart on purpose."
+ },
+ {
+  "paragraph": "3.3.1-2",
+  "paraId": "7A1EDA46",
+  "sentence": 2,
+  "flagged": true,
+  "original": "The application database above is written to all the time during normal use."
+ },
+ {
+  "paragraph": "3.3.1-2",
+  "paraId": "7A1EDA46",
+  "sentence": 3,
+  "flagged": true,
+  "original": "The second store is a read-only SQLite file that holds the drug-knowledge catalogue: marketed medicines, chemical structure mappings and regulatory equivalence data, assembled offline from public sources."
+ },
+ {
+  "paragraph": "3.3.1-2",
+  "paraId": "7A1EDA46",
+  "sentence": 4,
+  "flagged": true,
+  "original": "It is opened in a mode that the database driver itself enforces as read-only."
+ },
+ {
+  "paragraph": "3.3.1-2",
+  "paraId": "7A1EDA46",
+  "sentence": 5,
+  "flagged": true,
+  "original": "So nothing the running application does can change the clinical reference data."
+ },
+ {
+  "paragraph": "3.3.1-2",
+  "paraId": "7A1EDA46",
+  "sentence": 6,
+  "flagged": true,
+  "original": "This separation is a safety feature as much as an architecture choice."
+ },
+ {
+  "paragraph": "3.3.1-2",
+  "paraId": "7A1EDA46",
+  "sentence": 7,
+  "flagged": true,
+  "original": "The catalogue that a recommendation comes from cannot drift away from its known, offline-validated state because of a bug, a race condition or a misbehaving request somewhere else in the application."
+ },
+ {
+  "paragraph": "3.3.1-3",
+  "paraId": "0CA8B508",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Access is authenticated and based on three roles."
+ },
+ {
+  "paragraph": "3.3.1-3",
+  "paraId": "0CA8B508",
+  "sentence": 2,
+  "flagged": true,
+  "original": "A pharmacist runs the analyzer workflow described in Section 3.3.2."
+ },
+ {
+  "paragraph": "3.3.1-3",
+  "paraId": "0CA8B508",
+  "sentence": 3,
+  "flagged": true,
+  "original": "A reviewer can use the research-evaluation layer described in Section 3.3.4 and see aggregate operational statistics."
+ },
+ {
+  "paragraph": "3.3.1-3",
+  "paraId": "0CA8B508",
+  "sentence": 4,
+  "flagged": true,
+  "original": "A reviewer can also open any individual pharmacist's prescription session, in a strictly read-only way."
+ },
+ {
+  "paragraph": "3.3.1-3",
+  "paraId": "0CA8B508",
+  "sentence": 5,
+  "flagged": false,
+  "original": "This gives a filtered list across all pharmacists, with the OCR image, the extracted fields and the pharmacist-verified values for one session."
+ },
+ {
+  "paragraph": "3.3.1-3",
+  "paraId": "0CA8B508",
+  "sentence": 6,
+  "flagged": false,
+  "original": "No endpoint is available to the reviewer role that edits, confirms or deletes anything in that session."
+ },
+ {
+  "paragraph": "3.3.1-3",
+  "paraId": "0CA8B508",
+  "sentence": 7,
+  "flagged": false,
+  "original": "I added this review capability after first building the role, when it became clear that aggregate statistics alone gave a reviewer no way to inspect what a specific pharmacist had actually confirmed."
+ },
+ {
+  "paragraph": "3.3.1-3",
+  "paraId": "0CA8B508",
+  "sentence": 8,
+  "flagged": false,
+  "original": "The pharmacist's day-to-day workflow, uploading and verifying a prescription, can only be reached through the pharmacist role."
+ },
+ {
+  "paragraph": "3.3.1-3",
+  "paraId": "0CA8B508",
+  "sentence": 9,
+  "flagged": false,
+  "original": "An administrator approves new pharmacist registrations, can re-designate an approved account as a reviewer, and can use operational dashboards for registrations, the drug catalogue, prescription session volume and production analytics."
+ },
+ {
+  "paragraph": "3.3.1-3",
+  "paraId": "0CA8B508",
+  "sentence": 10,
+  "flagged": true,
+  "original": "New pharmacists register themselves but cannot activate their own account."
+ },
+ {
+  "paragraph": "3.3.1-3",
+  "paraId": "0CA8B508",
+  "sentence": 11,
+  "flagged": true,
+  "original": "A request stays pending until an administrator approves it, and that is the only way an account becomes active."
+ },
+ {
+  "paragraph": "3.3.2-1",
+  "paraId": "2A7EC2BA",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Step three of the pharmacist workflow is the centre of the system's safety model."
+ },
+ {
+  "paragraph": "3.3.2-1",
+  "paraId": "2A7EC2BA",
+  "sentence": 2,
+  "flagged": true,
+  "original": "A pharmacist uploads a prescription image."
+ },
+ {
+  "paragraph": "3.3.2-1",
+  "paraId": "2A7EC2BA",
+  "sentence": 3,
+  "flagged": true,
+  "original": "The OCR stack described in Section 3.3.3 extracts candidate text and structured fields."
+ },
+ {
+  "paragraph": "3.3.2-1",
+  "paraId": "2A7EC2BA",
+  "sentence": 4,
+  "flagged": true,
+  "original": "The pharmacist then goes through the fields in a fixed order: drug name first, then route, strength, dose and frequency."
+ },
+ {
+  "paragraph": "3.3.2-1",
+  "paraId": "2A7EC2BA",
+  "sentence": 5,
+  "flagged": true,
+  "original": "Each one is confirmed or corrected against a set of options limited by the catalogue, not free text."
+ },
+ {
+  "paragraph": "3.3.2-1",
+  "paraId": "2A7EC2BA",
+  "sentence": 6,
+  "flagged": true,
+  "original": "No recommendation is generated until every required field for a medicine line has been explicitly confirmed."
+ },
+ {
+  "paragraph": "3.3.2-1",
+  "paraId": "2A7EC2BA",
+  "sentence": 7,
+  "flagged": true,
+  "original": "This rule lives on the server, not in the interface."
+ },
+ {
+  "paragraph": "3.3.2-1",
+  "paraId": "2A7EC2BA",
+  "sentence": 8,
+  "flagged": true,
+  "original": "The recommendation endpoint itself filters to medicine rows with a confirmed status before any candidate is scored."
+ },
+ {
+  "paragraph": "3.3.2-1",
+  "paraId": "2A7EC2BA",
+  "sentence": 9,
+  "flagged": true,
+  "original": "Disabling the button in the browser is a convenience for the pharmacist, and it is not what actually blocks an unconfirmed field from being recommended against."
+ },
+ {
+  "paragraph": "3.3.2-2",
+  "paraId": "5C012E9D",
+  "sentence": 1,
+  "flagged": true,
+  "original": "The order matters, and it follows the human-in-the-loop literature in Section 2.7, especially the automation-bias risk described by Parasuraman and Manzey (2010)."
+ },
+ {
+  "paragraph": "3.3.2-2",
+  "paraId": "5C012E9D",
+  "sentence": 2,
+  "flagged": true,
+  "original": "If recommendations were generated first and shown next to a confirmation prompt, the pharmacist would be reviewing a system that had already settled on an interpretation of the prescription."
+ },
+ {
+  "paragraph": "3.3.2-2",
+  "paraId": "5C012E9D",
+  "sentence": 3,
+  "flagged": true,
+  "original": "That invites the rubber-stamping effect the literature warns about."
+ },
+ {
+  "paragraph": "3.3.2-2",
+  "paraId": "5C012E9D",
+  "sentence": 4,
+  "flagged": true,
+  "original": "Requiring confirmation first means everything downstream (candidate search, scoring, evidence retrieval) is based on a field value that a human has looked at and approved, not on whatever the OCR engine happened to produce."
+ },
+ {
+  "paragraph": "3.3.2-2",
+  "paraId": "5C012E9D",
+  "sentence": 5,
+  "flagged": true,
+  "original": "This is why I made it a hard rule: with medicine, a wrong choice can be a matter of life and death."
+ },
+ {
+  "paragraph": "3.3.2-3",
+  "paraId": "34661D18",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Every correction the pharmacist makes, and every confirmation, is written to an append-only audit table."
+ },
+ {
+  "paragraph": "3.3.2-3",
+  "paraId": "34661D18",
+  "sentence": 2,
+  "flagged": true,
+  "original": "These records have two uses."
+ },
+ {
+  "paragraph": "3.3.2-3",
+  "paraId": "34661D18",
+  "sentence": 3,
+  "flagged": false,
+  "original": "They are an operational record of what was verified and by whom."
+ },
+ {
+  "paragraph": "3.3.2-3",
+  "paraId": "34661D18",
+  "sentence": 4,
+  "flagged": false,
+  "original": "They are also a source of ground truth for extraction-accuracy evaluation, because a field a pharmacist has confirmed is, by construction, that pharmacist's own judgement of what the prescription said."
+ },
+ {
+  "paragraph": "3.3.2-3",
+  "paraId": "34661D18",
+  "sentence": 5,
+  "flagged": false,
+  "original": "The audit trail is append-only in the sense that no code path in the application ever updates or deletes from it."
+ },
+ {
+  "paragraph": "3.3.2-3",
+  "paraId": "34661D18",
+  "sentence": 6,
+  "flagged": false,
+  "original": "This is a convention enforced by how the application is written, not a constraint enforced by the database itself."
+ },
+ {
+  "paragraph": "3.3.2-3",
+  "paraId": "34661D18",
+  "sentence": 7,
+  "flagged": false,
+  "original": "Chapter 4 records this as a limitation, and I do not describe it as a stronger guarantee than it is."
+ },
+ {
+  "paragraph": "3.3.3-1",
+  "paraId": "0AD437AD",
+  "sentence": 1,
+  "flagged": false,
+  "original": "Prescription images go through a sequential, multi-engine OCR stack."
+ },
+ {
+  "paragraph": "3.3.3-1",
+  "paraId": "0AD437AD",
+  "sentence": 2,
+  "flagged": false,
+  "original": "Azure AI Document Intelligence's prebuilt-read model is the main engine in production."
+ },
+ {
+  "paragraph": "3.3.3-1",
+  "paraId": "0AD437AD",
+  "sentence": 3,
+  "flagged": false,
+  "original": "I chose it because its results are very good and it is free."
+ },
+ {
+  "paragraph": "3.3.3-1",
+  "paraId": "0AD437AD",
+  "sentence": 4,
+  "flagged": false,
+  "original": "Google Vision's document-text-detection API and Tesseract, an open-source OCR engine, are available as configurable fallback engines."
+ },
+ {
+  "paragraph": "3.3.3-1",
+  "paraId": "0AD437AD",
+  "sentence": 5,
+  "flagged": false,
+  "original": "TrOCR, a transformer handwriting model that runs locally, is also used as a secondary re-reader on single low-confidence lines."
+ },
+ {
+  "paragraph": "3.3.3-1",
+  "paraId": "0AD437AD",
+  "sentence": 6,
+  "flagged": false,
+  "original": "It is not part of the main or fallback chain."
+ },
+ {
+  "paragraph": "3.3.3-1",
+  "paraId": "0AD437AD",
+  "sentence": 7,
+  "flagged": false,
+  "original": "A separate line-detection pass can optionally help by finding text regions before recognition runs, and it only detects."
+ },
+ {
+  "paragraph": "3.3.3-1",
+  "paraId": "0AD437AD",
+  "sentence": 8,
+  "flagged": false,
+  "original": "It does not recognise characters."
+ },
+ {
+  "paragraph": "3.3.3-1",
+  "paraId": "0AD437AD",
+  "sentence": 9,
+  "flagged": false,
+  "original": "Before recognition, each image goes through a preprocessing stage: correcting orientation, separating ink from background, adaptive contrast adjustment, sharpening, and deskewing where the image is rotated."
+ },
+ {
+  "paragraph": "3.3.3-1",
+  "paraId": "0AD437AD",
+  "sentence": 10,
+  "flagged": false,
+  "original": "All of this is meant to give each engine the cleanest input the image allows."
+ },
+ {
+  "paragraph": "3.3.3-1",
+  "paraId": "0AD437AD",
+  "sentence": 11,
+  "flagged": false,
+  "original": "Any text the pipeline extracts then goes through a redaction step."
+ },
+ {
+  "paragraph": "3.3.3-1",
+  "paraId": "0AD437AD",
+  "sentence": 12,
+  "flagged": true,
+  "original": "It strips patterns that look like clinic names, patient demographics, addresses and prescriber registration numbers before the transcript is stored or shown."
+ },
+ {
+  "paragraph": "3.3.3-1",
+  "paraId": "0AD437AD",
+  "sentence": 13,
+  "flagged": true,
+  "original": "The system's design assumes that any prescription reaching it could carry identifying information, even though the prescriptions used for testing in this project contain no personal information."
+ },
+ {
+  "paragraph": "3.3.4-1",
+  "paraId": "6D06EF32",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Once a medicine line is confirmed, the recommendation engine searches the drug-knowledge catalogue for candidates."
+ },
+ {
+  "paragraph": "3.3.4-1",
+  "paraId": "6D06EF32",
+  "sentence": 2,
+  "flagged": true,
+  "original": "Before any candidate is scored, it applies a set of mandatory eligibility filters: the same active ingredient or an accepted salt form of it, a compatible route of administration, a compatible dosage form, comparable strength, and trusted provenance for the candidate record."
+ },
+ {
+  "paragraph": "3.3.4-1",
+  "paraId": "6D06EF32",
+  "sentence": 3,
+  "flagged": true,
+  "original": "A candidate that fails any one filter is excluded outright and never reaches scoring."
+ },
+ {
+  "paragraph": "3.3.4-1",
+  "paraId": "6D06EF32",
+  "sentence": 4,
+  "flagged": true,
+  "original": "The surviving candidates are scored on nine separately weighted components: indication relationship, therapeutic classification, mechanism of action, molecular target or pathway, route compatibility, dosage-form compatibility, patient-population compatibility, contraindication and warning assessment, and interaction-assessment coverage."
+ },
+ {
+  "paragraph": "3.3.4-1",
+  "paraId": "6D06EF32",
+  "sentence": 5,
+  "flagged": false,
+  "original": "The scores add up to a total out of one hundred."
+ },
+ {
+  "paragraph": "3.3.4-1",
+  "paraId": "6D06EF32",
+  "sentence": 6,
+  "flagged": true,
+  "original": "I discussed these components with a pharmacist."
+ },
+ {
+  "paragraph": "3.3.4-1",
+  "paraId": "6D06EF32",
+  "sentence": 7,
+  "flagged": true,
+  "original": "Where a fair number of candidates share the prescribed medicine's own active moiety, an additional, separately computed structural-similarity bonus can adjust the ranking among those same-moiety candidates."
+ },
+ {
+  "paragraph": "3.3.4-1",
+  "paraId": "6D06EF32",
+  "sentence": 8,
+  "flagged": true,
+  "original": "It is based on a chemical maximum-common-substructure comparison."
+ },
+ {
+  "paragraph": "3.3.4-1",
+  "paraId": "6D06EF32",
+  "sentence": 9,
+  "flagged": true,
+  "original": "I deliberately withhold this bonus on the alternative path, where a candidate has a different active ingredient from the prescribed one."
+ },
+ {
+  "paragraph": "3.3.4-1",
+  "paraId": "6D06EF32",
+  "sentence": 10,
+  "flagged": true,
+  "original": "Applying it there could imply a degree of clinical interchangeability between different active ingredients that no regulator has decided."
+ },
+ {
+  "paragraph": "3.3.4-2",
+  "paraId": "3E13539D",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Where the data is available, each candidate gets a regulatory therapeutic-equivalence rating from the FDA Orange Book, described in Section 2.4."
+ },
+ {
+  "paragraph": "3.3.4-2",
+  "paraId": "3E13539D",
+  "sentence": 2,
+  "flagged": true,
+  "original": "This annotates the candidate with the regulator's own equivalence code, and it does not feed into the ranking score."
+ },
+ {
+  "paragraph": "3.3.4-2",
+  "paraId": "3E13539D",
+  "sentence": 3,
+  "flagged": true,
+  "original": "I kept this evidence passive on purpose."
+ },
+ {
+  "paragraph": "3.3.4-2",
+  "paraId": "3E13539D",
+  "sentence": 4,
+  "flagged": true,
+  "original": "It informs the pharmacist's own judgement, and does not quietly reorder what the pharmacist sees first."
+ },
+ {
+  "paragraph": "3.3.4-3",
+  "paraId": "067B9105",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Supporting evidence for each candidate is retrieved from a corpus of Structured Product Labeling excerpts, which is the approved label text that the regulator has reviewed for each marketed product."
+ },
+ {
+  "paragraph": "3.3.4-3",
+  "paraId": "067B9105",
+  "sentence": 2,
+  "flagged": true,
+  "original": "In the deployed system, retrieval works by scoring label passages against the query on shared vocabulary, not by a learned semantic embedding."
+ },
+ {
+  "paragraph": "3.3.4-3",
+  "paraId": "067B9105",
+  "sentence": 3,
+  "flagged": true,
+  "original": "A separate embedding-based retriever, using sentence embeddings and a nearest-neighbour index, exists in the codebase."
+ },
+ {
+  "paragraph": "3.3.4-3",
+  "paraId": "067B9105",
+  "sentence": 4,
+  "flagged": true,
+  "original": "I evaluated it in the research-evaluation layer described below, but the live pharmacist-facing recommendation path does not use it by default."
+ },
+ {
+  "paragraph": "3.3.4-3",
+  "paraId": "067B9105",
+  "sentence": 5,
+  "flagged": false,
+  "original": "If no supporting passage can be found for a candidate, the system withholds any generated narrative summary and shows a clear message that evidence was insufficient."
+ },
+ {
+  "paragraph": "3.3.4-3",
+  "paraId": "067B9105",
+  "sentence": 6,
+  "flagged": false,
+  "original": "This is deliberate, and it avoids the unsupported-claim failure discussed in Section 2.6, at the cost of sometimes giving the pharmacist less explanatory text than they might want."
+ },
+ {
+  "paragraph": "3.3.5-1",
+  "paraId": "6DD11268",
+  "sentence": 1,
+  "flagged": false,
+  "original": "The recommendation score is additive."
+ },
+ {
+  "paragraph": "3.3.5-1",
+  "paraId": "6DD11268",
+  "sentence": 2,
+  "flagged": false,
+  "original": "So the exact contribution of each of the nine components to a candidate's total is already known for certain, and no approximation is needed to state it."
+ },
+ {
+  "paragraph": "3.3.5-1",
+  "paraId": "6DD11268",
+  "sentence": 3,
+  "flagged": false,
+  "original": "The system's main explanation mechanism shows exactly this analytical breakdown, ranked by how much each component contributed, as the account of why a candidate scored the way it did."
+ },
+ {
+  "paragraph": "3.3.5-1",
+  "paraId": "6DD11268",
+  "sentence": 4,
+  "flagged": false,
+  "original": "Real implementations of SHAP and LIME are also available as an optional capability, and it is enabled in the deployed system."
+ },
+ {
+  "paragraph": "3.3.5-1",
+  "paraId": "6DD11268",
+  "sentence": 5,
+  "flagged": true,
+  "original": "Their purpose is to reconcile each library's output against the already-known analytical attribution as a correctness check."
+ },
+ {
+  "paragraph": "3.3.5-1",
+  "paraId": "6DD11268",
+  "sentence": 6,
+  "flagged": true,
+  "original": "They are not the only explanation of an otherwise unexplained score."
+ },
+ {
+  "paragraph": "3.3.5-1",
+  "paraId": "6DD11268",
+  "sentence": 7,
+  "flagged": true,
+  "original": "In production use, both libraries' output matches the exact analytical attribution to within floating-point tolerance, with a maximum absolute residual of about 1e-14."
+ },
+ {
+  "paragraph": "3.3.5-1",
+  "paraId": "6DD11268",
+  "sentence": 8,
+  "flagged": true,
+  "original": "So the reconciliation holds in practice, not just in principle."
+ },
+ {
+  "paragraph": "3.4.1-1",
+  "paraId": "5082E1B5",
+  "sentence": 1,
+  "flagged": true,
+  "original": "The knowledge catalogue uses several publicly available reference datasets, each with its own role, as summarised in Table 3.1."
+ },
+ {
+  "paragraph": "3.4.1-1",
+  "paraId": "5082E1B5",
+  "sentence": 2,
+  "flagged": true,
+  "original": "I combined them offline into one read-only catalogue."
+ },
+ {
+  "paragraph": "3.4.1-1",
+  "paraId": "5082E1B5",
+  "sentence": 3,
+  "flagged": true,
+  "original": "I also built derived tables from them for specific functions: a name-to-structure mapping for chemical similarity comparison, an equivalence table, and a salt-form normalisation map."
+ },
+ {
+  "paragraph": "3.4.1-1",
+  "paraId": "5082E1B5",
+  "sentence": 4,
+  "flagged": true,
+  "original": "The salt-form map lets different salt forms of the same active moiety be recognised as related to each other."
+ },
+ {
+  "paragraph": "3.4.1-2",
+  "paraId": "3CB8E7B2",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Using public regulatory data has a consequence I want to state plainly."
+ },
+ {
+  "paragraph": "3.4.1-2",
+  "paraId": "3CB8E7B2",
+  "sentence": 2,
+  "flagged": true,
+  "original": "The equivalence decisions depend on the jurisdiction, and they reflect one regulator's decisions about products sold in one country."
+ },
+ {
+  "paragraph": "3.4.1-2",
+  "paraId": "3CB8E7B2",
+  "sentence": 3,
+  "flagged": true,
+  "original": "So the system's equivalence evidence is correct for that jurisdiction, and it should not be assumed to carry over unchanged elsewhere."
+ },
+ {
+  "paragraph": "3.4.1-2",
+  "paraId": "3CB8E7B2",
+  "sentence": 4,
+  "flagged": true,
+  "original": "Chapter 4 records this limitation again."
+ },
+ {
+  "paragraph": "3.4.2-1",
+  "paraId": "60D5BF7D",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Testing the extraction pipeline needs prescription images with known correct content."
+ },
+ {
+  "paragraph": "3.4.2-1",
+  "paraId": "60D5BF7D",
+  "sentence": 2,
+  "flagged": true,
+  "original": "I used test prescriptions that contain no real patient information."
+ },
+ {
+  "paragraph": "3.4.2-1",
+  "paraId": "60D5BF7D",
+  "sentence": 3,
+  "flagged": true,
+  "original": "A doctor wrote a set of different prescriptions for me, with dummy hospital and patient names."
+ },
+ {
+  "paragraph": "3.4.2-1",
+  "paraId": "60D5BF7D",
+  "sentence": 4,
+  "flagged": true,
+  "original": "I also downloaded some prescription images from the internet, and these contain no personal information."
+ },
+ {
+  "paragraph": "3.4.2-1",
+  "paraId": "60D5BF7D",
+  "sentence": 5,
+  "flagged": true,
+  "original": "Privacy drove this choice."
+ },
+ {
+  "paragraph": "3.4.2-1",
+  "paraId": "60D5BF7D",
+  "sentence": 6,
+  "flagged": true,
+  "original": "A real prescription carries patient identifiers, prescriber identifiers and clinical information."
+ },
+ {
+  "paragraph": "3.4.2-1",
+  "paraId": "60D5BF7D",
+  "sentence": 7,
+  "flagged": true,
+  "original": "Using real material would have needed a data-protection and governance process that is too heavy for a prototype evaluation at this scale."
+ },
+ {
+  "paragraph": "3.4.2-1",
+  "paraId": "60D5BF7D",
+  "sentence": 8,
+  "flagged": false,
+  "original": "These test prescriptions avoid that risk, and they still exercise the same OCR and verification pipeline that a real prescription would."
+ },
+ {
+  "paragraph": "3.4.2-2",
+  "paraId": "03200537",
+  "sentence": 1,
+  "flagged": true,
+  "original": "I planned 25 to 30 evaluation cases, varied by handwriting legibility, medicine classes, dosage forms and the presence of look-alike or sound-alike name pairs."
+ },
+ {
+  "paragraph": "3.4.2-2",
+  "paraId": "03200537",
+  "sentence": 2,
+  "flagged": true,
+  "original": "The ground truth for each case comes from the verification workflow itself."
+ },
+ {
+  "paragraph": "3.4.2-2",
+  "paraId": "03200537",
+  "sentence": 3,
+  "flagged": true,
+  "original": "Whatever fields a pharmacist confirms become the reference that the OCR output is scored against, as described in Section 3.3.2."
+ },
+ {
+  "paragraph": "3.4.2-2",
+  "paraId": "03200537",
+  "sentence": 4,
+  "flagged": true,
+  "original": "Chapter 4 reports how far I reached this target by the time of writing."
+ },
+ {
+  "paragraph": "3.5.1-1",
+  "paraId": "37115F02",
+  "sentence": 1,
+  "flagged": true,
+  "original": "The quantitative strand is a within-system comparative evaluation."
+ },
+ {
+  "paragraph": "3.5.1-1",
+  "paraId": "37115F02",
+  "sentence": 2,
+  "flagged": true,
+  "original": "The same prescription cases are run through the deployed system, and the system's own output on each case is compared with the pharmacist-confirmed ground truth for that case."
+ },
+ {
+  "paragraph": "3.5.1-1",
+  "paraId": "37115F02",
+  "sentence": 3,
+  "flagged": true,
+  "original": "There is no separate control group or comparator system, for the reason given in Section 3.1.2."
+ },
+ {
+  "paragraph": "3.5.1-1",
+  "paraId": "37115F02",
+  "sentence": 4,
+  "flagged": true,
+  "original": "The research question is about this system's own measured performance against thresholds set in advance, and it is not a head-to-head comparison with another tool."
+ },
+ {
+  "paragraph": "3.5.2-1",
+  "paraId": "51966564",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Next to the quantitative strand, I designed a structured feedback instrument, and it is a questionnaire given outside the application, not inside it."
+ },
+ {
+  "paragraph": "3.5.2-1",
+  "paraId": "51966564",
+  "sentence": 2,
+  "flagged": true,
+  "original": "It collects pharmacist answers on five-point Likert scales covering usability, clinical relevance, transparency, trust and the perceived value of the explanations, along with free-text comments."
+ },
+ {
+  "paragraph": "3.5.2-1",
+  "paraId": "51966564",
+  "sentence": 3,
+  "flagged": true,
+  "original": "To support RQ4 in particular, the instrument is built around three explanation conditions shown to participants in counterbalanced order."
+ },
+ {
+  "paragraph": "3.5.2-1",
+  "paraId": "51966564",
+  "sentence": 4,
+  "flagged": true,
+  "original": "The first is a minimal condition that shows only the relevance score."
+ },
+ {
+  "paragraph": "3.5.2-1",
+  "paraId": "51966564",
+  "sentence": 5,
+  "flagged": true,
+  "original": "The second adds the feature-attribution breakdown."
+ },
+ {
+  "paragraph": "3.5.2-1",
+  "paraId": "51966564",
+  "sentence": 6,
+  "flagged": true,
+  "original": "The third adds the retrieved evidence passages and their source."
+ },
+ {
+  "paragraph": "3.5.2-1",
+  "paraId": "51966564",
+  "sentence": 7,
+  "flagged": true,
+  "original": "Comparing answers across these three conditions is meant to isolate whether explanation and source provenance affect a pharmacist's stated trust and perceived transparency, not just ask whether the system in general is trusted."
+ },
+ {
+  "paragraph": "3.5.3-1",
+  "paraId": "0C464402",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Three kinds of data feed the evaluation."
+ },
+ {
+  "paragraph": "3.5.3-1",
+  "paraId": "0C464402",
+  "sentence": 2,
+  "flagged": true,
+  "original": "First, the public regulatory and reference datasets described in Section 3.4.1 supply the drug knowledge the recommendation engine uses."
+ },
+ {
+  "paragraph": "3.5.3-1",
+  "paraId": "0C464402",
+  "sentence": 3,
+  "flagged": true,
+  "original": "Second, the test prescription cases described in Section 3.4.2, together with pharmacist verification done through the live application, supply the ground truth for the extraction-accuracy and recommendation-quality questions."
+ },
+ {
+  "paragraph": "3.5.3-1",
+  "paraId": "0C464402",
+  "sentence": 4,
+  "flagged": true,
+  "original": "Third, the planned pharmacist panel supplies the qualitative trust and usability data for RQ4."
+ },
+ {
+  "paragraph": "3.5.3-1",
+  "paraId": "0C464402",
+  "sentence": 5,
+  "flagged": false,
+  "original": "The panel is five licensed pharmacists working through the application in a simulated environment, and they are the target audience of the survey."
+ },
+ {
+  "paragraph": "3.5.3-1",
+  "paraId": "0C464402",
+  "sentence": 6,
+  "flagged": false,
+  "original": "I kept the planned size at five on purpose, since the evidence is treated as indicative, structured professional feedback, not as a basis for any inferential statistical claim."
+ },
+ {
+  "paragraph": "3.5.4-1",
+  "paraId": "1B60E9BF",
+  "sentence": 1,
+  "flagged": false,
+  "original": "I designed the evaluation around the three core research questions, and each has its own metric and acceptance threshold, set in advance, not chosen after seeing results."
+ },
+ {
+  "paragraph": "3.5.4-1",
+  "paraId": "1B60E9BF",
+  "sentence": 2,
+  "flagged": false,
+  "original": "Doing this brought out two design problems before any data collection began."
+ },
+ {
+  "paragraph": "3.5.4-1",
+  "paraId": "1B60E9BF",
+  "sentence": 3,
+  "flagged": true,
+  "original": "Both are discussed in Chapter 4."
+ },
+ {
+  "paragraph": "3.5.4-1",
+  "paraId": "1B60E9BF",
+  "sentence": 4,
+  "flagged": false,
+  "original": "The first is a metric that can only be computed from genuinely independent OCR runs across several engines, which the evaluation harness as currently built does not yet do."
+ },
+ {
+  "paragraph": "3.5.4-1",
+  "paraId": "1B60E9BF",
+  "sentence": 5,
+  "flagged": false,
+  "original": "The second is a recommendation-quality comparison between two scoring conditions that, by the mathematics of how the comparison is built, cannot differ."
+ },
+ {
+  "paragraph": "3.5.4-1",
+  "paraId": "1B60E9BF",
+  "sentence": 6,
+  "flagged": false,
+  "original": "Precision and recall at 3 only check who is in the top 3, and chemical similarity only reorders the candidates inside it."
+ },
+ {
+  "paragraph": "3.5.4-1",
+  "paraId": "1B60E9BF",
+  "sentence": 7,
+  "flagged": false,
+  "original": "So the results are identical by design."
+ },
+ {
+  "paragraph": "3.5.4-1",
+  "paraId": "1B60E9BF",
+  "sentence": 8,
+  "flagged": false,
+  "original": "Finding these problems at the design stage, not just once results were in, is a finding in itself."
+ },
+ {
+  "paragraph": "3.5.4-1",
+  "paraId": "1B60E9BF",
+  "sentence": 9,
+  "flagged": false,
+  "original": "I report it in the study design chapter, not hidden in the results, where it might look like an afterthought."
+ },
+ {
+  "paragraph": "3.6.1-1",
+  "paraId": "382E07FE",
+  "sentence": 1,
+  "flagged": false,
+  "original": "Each research question maps to a defined metric and an acceptance threshold fixed in advance."
+ },
+ {
+  "paragraph": "3.6.1-1",
+  "paraId": "382E07FE",
+  "sentence": 2,
+  "flagged": false,
+  "original": "This way, results can be reported as pass or fail rather than interpreted after the fact."
+ },
+ {
+  "paragraph": "3.6.1-2",
+  "paraId": "21EE7CCF",
+  "sentence": 1,
+  "flagged": false,
+  "original": "RQ1, extraction accuracy, is measured by word error rate, character error rate and field-level exact match."
+ },
+ {
+  "paragraph": "3.6.1-2",
+  "paraId": "21EE7CCF",
+  "sentence": 2,
+  "flagged": false,
+  "original": "The thresholds are word error rate below 0.15 and character error rate below 0.10."
+ },
+ {
+  "paragraph": "3.6.1-2",
+  "paraId": "21EE7CCF",
+  "sentence": 3,
+  "flagged": false,
+  "original": "RQ2, recommendation quality, is measured by precision at three and recall at three against a pharmacist-judged relevant set."
+ },
+ {
+  "paragraph": "3.6.1-2",
+  "paraId": "21EE7CCF",
+  "sentence": 4,
+  "flagged": false,
+  "original": "The thresholds are precision at three at or above 0.70 and recall at three at or above 0.60."
+ },
+ {
+  "paragraph": "3.6.1-2",
+  "paraId": "21EE7CCF",
+  "sentence": 5,
+  "flagged": false,
+  "original": "A structural-similarity coverage figure is reported separately."
+ },
+ {
+  "paragraph": "3.6.1-2",
+  "paraId": "21EE7CCF",
+  "sentence": 6,
+  "flagged": false,
+  "original": "RQ3, evidence grounding, is measured by citation coverage, an unsupported-claim rate, and a semantic-similarity score between the generated explanation and the retrieved source text."
+ },
+ {
+  "paragraph": "3.6.1-2",
+  "paraId": "21EE7CCF",
+  "sentence": 7,
+  "flagged": false,
+  "original": "The threshold is semantic similarity F1 at or above 0.80."
+ },
+ {
+  "paragraph": "3.6.1-2",
+  "paraId": "21EE7CCF",
+  "sentence": 8,
+  "flagged": false,
+  "original": "RQ4, explainability and trust, is measured descriptively through Likert ratings by explanation condition, with no numeric threshold."
+ },
+ {
+  "paragraph": "3.6.1-2",
+  "paraId": "21EE7CCF",
+  "sentence": 9,
+  "flagged": true,
+  "original": "The evidence here is meant to describe a pattern of professional response, not to pass or fail against a number fixed in advance."
+ },
+ {
+  "paragraph": "3.6.1-3",
+  "paraId": "5536DC0D",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Two rules govern this strand, and both come from the integrity objective in Chapter 1."
+ },
+ {
+  "paragraph": "3.6.1-3",
+  "paraId": "5536DC0D",
+  "sentence": 2,
+  "flagged": false,
+  "original": "First, a metric is published only when it can be computed from real data, not from simulated or incomplete data."
+ },
+ {
+  "paragraph": "3.6.1-3",
+  "paraId": "5536DC0D",
+  "sentence": 3,
+  "flagged": true,
+  "original": "If the data behind it falls short, the metric is labelled unavailable and no pass or fail verdict is given against its threshold."
+ },
+ {
+  "paragraph": "3.6.1-3",
+  "paraId": "5536DC0D",
+  "sentence": 4,
+  "flagged": true,
+  "original": "I do not publish an estimate in its place."
+ },
+ {
+  "paragraph": "3.6.1-3",
+  "paraId": "5536DC0D",
+  "sentence": 5,
+  "flagged": true,
+  "original": "Second, if a measurement has a known weakness, I state the weakness next to the number and do not leave a reader to find it alone."
+ },
+ {
+  "paragraph": "3.6.1-3",
+  "paraId": "5536DC0D",
+  "sentence": 6,
+  "flagged": false,
+  "original": "The semantic-similarity measure for RQ3 is one such case."
+ },
+ {
+  "paragraph": "3.6.1-3",
+  "paraId": "5536DC0D",
+  "sentence": 7,
+  "flagged": false,
+  "original": "If a generated explanation is built from the same passages that are used as the reference text it is compared with, the comparison is circular."
+ },
+ {
+  "paragraph": "3.6.1-3",
+  "paraId": "5536DC0D",
+  "sentence": 8,
+  "flagged": false,
+  "original": "The similarity score then comes out higher than an independently generated explanation would get."
+ },
+ {
+  "paragraph": "3.6.1-3",
+  "paraId": "5536DC0D",
+  "sentence": 9,
+  "flagged": false,
+  "original": "Chapter 4 states this constraint next to the relevant figure wherever it applies, and does not present the number as a clean, independent measurement."
+ },
+ {
+  "paragraph": "3.6.2-1",
+  "paraId": "30ECBF98",
+  "sentence": 1,
+  "flagged": false,
+  "original": "The qualitative strand collects structured feedback, using the instrument in Section 3.5.2, from a small panel of licensed pharmacists who use the test cases in a simulated environment."
+ },
+ {
+  "paragraph": "3.6.2-1",
+  "paraId": "30ECBF98",
+  "sentence": 2,
+  "flagged": false,
+  "original": "A panel of this size supports descriptive reporting of professional judgement, but it does not support inferential statistical claims."
+ },
+ {
+  "paragraph": "3.6.2-1",
+  "paraId": "30ECBF98",
+  "sentence": 3,
+  "flagged": false,
+  "original": "I make none from it in this report."
+ },
+ {
+  "paragraph": "3.6.2-1",
+  "paraId": "30ECBF98",
+  "sentence": 4,
+  "flagged": false,
+  "original": "Where results are collected, they are reported as means and standard deviations by construct and by explanation condition, with representative free-text comments."
+ },
+ {
+  "paragraph": "3.6.2-1",
+  "paraId": "30ECBF98",
+  "sentence": 5,
+  "flagged": true,
+  "original": "They are presented throughout as indicative professional feedback, not as generalisable evidence."
+ },
+ {
+  "paragraph": "3.7-1",
+  "paraId": "1C5851EE",
+  "sentence": 1,
+  "flagged": true,
+  "original": "The quantitative strand raises no human-participant issues on its own."
+ },
+ {
+  "paragraph": "3.7-1",
+  "paraId": "1C5851EE",
+  "sentence": 2,
+  "flagged": true,
+  "original": "Every prescription used contains no personal information, no patient data is processed anywhere in the system, and the drug reference data comes from public regulatory and bibliographic material."
+ },
+ {
+  "paragraph": "3.7-2",
+  "paraId": "034BE9E3",
+  "sentence": 1,
+  "flagged": true,
+  "original": "The pharmacist panel is the one place where this project touches human participants directly."
+ },
+ {
+  "paragraph": "3.7-2",
+  "paraId": "034BE9E3",
+  "sentence": 2,
+  "flagged": true,
+  "original": "That is why this strand cannot start collecting data until institutional research ethics approval is granted."
+ },
+ {
+  "paragraph": "3.7-2",
+  "paraId": "034BE9E3",
+  "sentence": 3,
+  "flagged": true,
+  "original": "Participants are protected by several safeguards that work together."
+ },
+ {
+  "paragraph": "3.7-2",
+  "paraId": "034BE9E3",
+  "sentence": 4,
+  "flagged": true,
+  "original": "Before anyone is asked to consent, they get a written information sheet."
+ },
+ {
+  "paragraph": "3.7-2",
+  "paraId": "034BE9E3",
+  "sentence": 5,
+  "flagged": true,
+  "original": "It covers why the study exists, what taking part involves, roughly how long it takes and how their data will be used."
+ },
+ {
+  "paragraph": "3.7-2",
+  "paraId": "034BE9E3",
+  "sentence": 6,
+  "flagged": true,
+  "original": "Consent is then obtained in writing."
+ },
+ {
+  "paragraph": "3.7-2",
+  "paraId": "034BE9E3",
+  "sentence": 7,
+  "flagged": true,
+  "original": "Until a questionnaire response is submitted, a participant can withdraw for any reason or none, with no consequence."
+ },
+ {
+  "paragraph": "3.7-2",
+  "paraId": "034BE9E3",
+  "sentence": 8,
+  "flagged": true,
+  "original": "Stored data is tied to a pseudonymous code, not a name, so nobody can be identified from the report or from the underlying dataset."
+ },
+ {
+  "paragraph": "3.7-2",
+  "paraId": "034BE9E3",
+  "sentence": 9,
+  "flagged": true,
+  "original": "The only data collected is what RQ4 needs."
+ },
+ {
+  "paragraph": "3.7-2",
+  "paraId": "034BE9E3",
+  "sentence": 10,
+  "flagged": true,
+  "original": "No clinical or patient-level data passes through this strand at any point."
+ },
+ {
+  "paragraph": "3.7-2",
+  "paraId": "034BE9E3",
+  "sentence": 11,
+  "flagged": true,
+  "original": "Storage is restricted to the researcher and supervisor, and kept only as long as the institution's retention policy allows."
+ },
+ {
+  "paragraph": "3.7-3",
+  "paraId": "12585573",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Two more ethical points come from the nature of the artefact itself, not from the study design alone."
+ },
+ {
+  "paragraph": "3.7-3",
+  "paraId": "12585573",
+  "sentence": 2,
+  "flagged": true,
+  "original": "The first is safe framing."
+ },
+ {
+  "paragraph": "3.7-3",
+  "paraId": "12585573",
+  "sentence": 3,
+  "flagged": true,
+  "original": "A system that proposes medicine alternatives could be mistaken for a source of clinical authority rather than a decision-support aid, if it is misrepresented to a user."
+ },
+ {
+  "paragraph": "3.7-3",
+  "paraId": "12585573",
+  "sentence": 4,
+  "flagged": false,
+  "original": "I deal with this in the design, through the mandatory verification gate and the clear refusal to do any automatic substitution."
+ },
+ {
+  "paragraph": "3.7-3",
+  "paraId": "12585573",
+  "sentence": 5,
+  "flagged": false,
+  "original": "I also deal with it in presentation, by stating the decision-support boundary consistently throughout the interface and this report."
+ },
+ {
+  "paragraph": "3.7-3",
+  "paraId": "12585573",
+  "sentence": 6,
+  "flagged": false,
+  "original": "The second is honest reporting."
+ },
+ {
+  "paragraph": "3.7-3",
+  "paraId": "12585573",
+  "sentence": 7,
+  "flagged": false,
+  "original": "Presenting simulated or estimated figures as if they were measured results would misrepresent what the artefact can actually do."
+ },
+ {
+  "paragraph": "3.7-3",
+  "paraId": "12585573",
+  "sentence": 8,
+  "flagged": false,
+  "original": "An overstated accuracy claim could also lead a pharmacist to rely on the system in a way they should not."
+ },
+ {
+  "paragraph": "3.7-3",
+  "paraId": "12585573",
+  "sentence": 9,
+  "flagged": false,
+  "original": "So in this context honest reporting is an ethics question as much as a methods question."
+ },
+ {
+  "paragraph": "3.7-3",
+  "paraId": "12585573",
+  "sentence": 10,
+  "flagged": false,
+  "original": "The integrity rules in Section 3.6.1 exist for that reason."
+ }
+]

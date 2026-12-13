@@ -1,0 +1,86 @@
+[
+ {
+  "id": "1.2-3.4",
+  "text": "Pharmacists do this informally – without systematic support."
+ },
+ {
+  "id": "1.2-4.1",
+  "text": "Both suffer from a third difficulty."
+ },
+ {
+  "id": "1.2-4.2",
+  "text": "Any automation introduced into this workflow must earn the pharmacist’s trust."
+ },
+ {
+  "id": "1.2-4.3",
+  "text": "A tool that gives an answer without a reason is not likely to be used."
+ },
+ {
+  "id": "1.2-4.4",
+  "text": "Perhaps it should not be used, as the legal and ethical responsibility for the outcome remains with the pharmacist."
+ },
+ {
+  "id": "1.2-5.1",
+  "text": "Here’s the problem."
+ },
+ {
+  "id": "1.2-5.2",
+  "text": "Pharmacists don’t have a decision-support tool that can read pictures of prescriptions and suggest therapeutic alternatives with supporting regulatory and label evidence, and explain itself well enough to be trusted."
+ },
+ {
+  "id": "1.2-5.3",
+  "text": "The decision-maker must be the pharmacist, not the system."
+ },
+ {
+  "id": "1.3-1.1",
+  "text": "My main objective was to design, build and test a working prototype that helps pharmacists to make safer and faster choices in the substitution workflow."
+ },
+ {
+  "id": "1.3-2.1",
+  "text": "The supporting objectives were"
+ },
+ {
+  "id": "1.3-3.1",
+  "text": "a. To build a multi-engine OCR pipeline that extracts medicine name, strength, dosage form and route from prescription images."
+ },
+ {
+  "id": "1.3-4.1",
+  "text": "b. Provide the pharmacist with a verification interface where the pharmacist inspects, corrects and confirms each extracted field before any further processing."
+ },
+ {
+  "id": "1.3-5.1",
+  "text": "c. To build a recommendation engine that retrieves candidate medicines from a trusted drug knowledge catalog, applies mandatory eligibility filters and calculates a transparent, weighted relevance score."
+ },
+ {
+  "id": "1.3-6.1",
+  "text": "d. To build an authoritative regulatory therapeutic-equivalence layer, so that substitution suggestions are based on official determinations of equivalence, not just on heuristics."
+ },
+ {
+  "id": "1.3-7.1",
+  "text": "e. To support each recommendation with evidence from retrieved drug-labels, minimizing the risk of unsupported claims."
+ },
+ {
+  "id": "1.3-8.1",
+  "text": "f. To include explainable-AI techniques to allow the pharmacist to see how each recommendation was scored."
+ },
+ {
+  "id": "1.3-9.1",
+  "text": "Research integrity is another shared objective for all six."
+ },
+ {
+  "id": "1.3-9.2",
+  "text": "I wouldn’t make any performance metric or equivalence claim without real data behind it."
+ },
+ {
+  "id": "1.3-9.3",
+  "text": "If a source was incomplete, the system would not estimate but would instead say that the metric is unavailable."
+ },
+ {
+  "id": "1.3-9.4",
+  "text": "This rule has determined the design of the system and the way results are presented in this report."
+ },
+ {
+  "id": "1.3-9.5",
+  "text": "It is present in every chapter."
+ }
+]

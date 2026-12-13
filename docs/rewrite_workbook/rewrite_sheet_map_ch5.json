@@ -1,0 +1,618 @@
+[
+ {
+  "paragraph": "5.1-1",
+  "paraId": "693D9CFF",
+  "sentence": 1,
+  "flagged": true,
+  "original": "I set out to build and evaluate MediScan, a human-in-the-loop, explainable decision-support prototype."
+ },
+ {
+  "paragraph": "5.1-1",
+  "paraId": "693D9CFF",
+  "sentence": 2,
+  "flagged": true,
+  "original": "It is meant to help a pharmacist read a prescription correctly and find a therapeutically relevant alternative when the prescribed medicine cannot be supplied."
+ },
+ {
+  "paragraph": "5.1-1",
+  "paraId": "693D9CFF",
+  "sentence": 3,
+  "flagged": false,
+  "original": "The build part of that aim was largely achieved."
+ },
+ {
+  "paragraph": "5.1-1",
+  "paraId": "693D9CFF",
+  "sentence": 4,
+  "flagged": true,
+  "original": "A working application exists, it is deployed publicly, and it runs the full pharmacist workflow end to end: upload, multi-engine OCR extraction, mandatory field-by-field verification, recommendation, regulatory-equivalence annotation, evidence retrieval and explanation."
+ },
+ {
+  "paragraph": "5.1-1",
+  "paraId": "693D9CFF",
+  "sentence": 5,
+  "flagged": true,
+  "original": "It works against a real drug-knowledge catalogue of over nine hundred thousand product records assembled from FDA and DrugBank sources."
+ },
+ {
+  "paragraph": "5.1-1",
+  "paraId": "693D9CFF",
+  "sentence": 6,
+  "flagged": true,
+  "original": "Two safety claims from Chapter 3 held up under direct code inspection, and did not stay untested assertions."
+ },
+ {
+  "paragraph": "5.1-1",
+  "paraId": "693D9CFF",
+  "sentence": 7,
+  "flagged": true,
+  "original": "The human-verification gate is real enforcement on the server, and it is not a disabled button that a differently built client could simply ignore."
+ },
+ {
+  "paragraph": "5.1-1",
+  "paraId": "693D9CFF",
+  "sentence": 8,
+  "flagged": true,
+  "original": "And the scoring model behaves as specified: nine separately weighted components that always sum to one hundred points."
+ },
+ {
+  "paragraph": "5.1-1",
+  "paraId": "693D9CFF",
+  "sentence": 9,
+  "flagged": true,
+  "original": "Each one gives its declared weight or nothing at all, so the explanation layer can report the exact arithmetic behind a score, not an approximation of it."
+ },
+ {
+  "paragraph": "5.1-2",
+  "paraId": "7BBCCBFC",
+  "sentence": 1,
+  "flagged": true,
+  "original": "The evaluation part of the aim was not completed to the scale the original study design called for."
+ },
+ {
+  "paragraph": "5.1-2",
+  "paraId": "7BBCCBFC",
+  "sentence": 2,
+  "flagged": true,
+  "original": "Of the three core research questions in Chapter 3, none could be answered with a pass or fail verdict against its pre-registered threshold by the time I wrote this report."
+ },
+ {
+  "paragraph": "5.1-2",
+  "paraId": "7BBCCBFC",
+  "sentence": 3,
+  "flagged": true,
+  "original": "The evaluation dataset behind them was planned as twenty-five to thirty pharmacist-confirmed test prescription cases, but it stood at one case at the time of writing."
+ },
+ {
+  "paragraph": "5.1-2",
+  "paraId": "7BBCCBFC",
+  "sentence": 4,
+  "flagged": true,
+  "original": "I wanted to prove the idea, and the time was short."
+ },
+ {
+  "paragraph": "5.1-2",
+  "paraId": "7BBCCBFC",
+  "sentence": 5,
+  "flagged": false,
+  "original": "A fourth, exploratory question on explanation and trust was planned as a separate small panel study, not against a numeric threshold."
+ },
+ {
+  "paragraph": "5.1-2",
+  "paraId": "7BBCCBFC",
+  "sentence": 6,
+  "flagged": true,
+  "original": "It could not begin at all."
+ },
+ {
+  "paragraph": "5.1-2",
+  "paraId": "7BBCCBFC",
+  "sentence": 7,
+  "flagged": true,
+  "original": "The ethics approval and panel recruitment it depends on were not completed, because of the timeline."
+ },
+ {
+  "paragraph": "5.1-2",
+  "paraId": "7BBCCBFC",
+  "sentence": 8,
+  "flagged": true,
+  "original": "I report it as future work, not as a fourth unmet result next to the other three."
+ },
+ {
+  "paragraph": "5.1-2",
+  "paraId": "7BBCCBFC",
+  "sentence": 9,
+  "flagged": true,
+  "original": "Two of the three core research questions also have a measurement-design problem that more data collection alone would not solve."
+ },
+ {
+  "paragraph": "5.1-2",
+  "paraId": "7BBCCBFC",
+  "sentence": 10,
+  "flagged": true,
+  "original": "The RQ1 evaluation harness currently produces simulated rather than real multi-engine OCR comparisons."
+ },
+ {
+  "paragraph": "5.1-2",
+  "paraId": "7BBCCBFC",
+  "sentence": 11,
+  "flagged": false,
+  "original": "The RQ2 harness's two comparison conditions are guaranteed, by the mathematics of how the comparison is built, to give identical precision and recall figures however much data is collected."
+ },
+ {
+  "paragraph": "5.1-3",
+  "paraId": "14EA6B3A",
+  "sentence": 1,
+  "flagged": true,
+  "original": "The clearest finding of this project, from the evidence I have, is a disciplined demonstration that the design in Chapter 3 can be built and does hold together end to end."
+ },
+ {
+  "paragraph": "5.1-3",
+  "paraId": "14EA6B3A",
+  "sentence": 2,
+  "flagged": false,
+  "original": "It is not a validated claim that it works well on real-world prescriptions at the scale a deployed clinical tool would need."
+ },
+ {
+  "paragraph": "5.1-3",
+  "paraId": "14EA6B3A",
+  "sentence": 3,
+  "flagged": true,
+  "original": "This is a narrower conclusion than the one I set out to reach, and I state it as such."
+ },
+ {
+  "paragraph": "5.1-3",
+  "paraId": "14EA6B3A",
+  "sentence": 4,
+  "flagged": true,
+  "original": "I do not dress up a partial result as a complete one."
+ },
+ {
+  "paragraph": "5.1-3",
+  "paraId": "14EA6B3A",
+  "sentence": 5,
+  "flagged": true,
+  "original": "Whether that narrower conclusion is still a worthwhile contribution is for the reader and the examining committee to judge."
+ },
+ {
+  "paragraph": "5.1-3",
+  "paraId": "14EA6B3A",
+  "sentence": 6,
+  "flagged": false,
+  "original": "My responsibility in this report was to state plainly what was found and what was not, and I have tried to do that throughout."
+ },
+ {
+  "paragraph": "5.2-1",
+  "paraId": "6F61F3D3",
+  "sentence": 1,
+  "flagged": false,
+  "original": "Within what was actually achieved, the project shows that the five technical strands reviewed in Chapter 2 can be put into one working system."
+ },
+ {
+  "paragraph": "5.2-1",
+  "paraId": "6F61F3D3",
+  "sentence": 2,
+  "flagged": false,
+  "original": "These are prescription OCR, regulatory therapeutic equivalence, retrieval-grounded evidence, explainable scoring and a structurally enforced human-in-the-loop gate."
+ },
+ {
+  "paragraph": "5.2-1",
+  "paraId": "6F61F3D3",
+  "sentence": 3,
+  "flagged": false,
+  "original": "They no longer stay five separate research threads that happen to appear in nearby papers."
+ },
+ {
+  "paragraph": "5.2-1",
+  "paraId": "6F61F3D3",
+  "sentence": 4,
+  "flagged": false,
+  "original": "The worked example in Section 4.3 shows this integration working end to end on a real query against a real catalogue."
+ },
+ {
+  "paragraph": "5.2-1",
+  "paraId": "6F61F3D3",
+  "sentence": 5,
+  "flagged": false,
+  "original": "An eligibility filter, a nine-component transparent score, a passive regulatory annotation and a retrieved evidence passage all contributed to one traceable, explainable result."
+ },
+ {
+  "paragraph": "5.2-1",
+  "paraId": "6F61F3D3",
+  "sentence": 6,
+  "flagged": false,
+  "original": "This is subject to the candidate-plausibility and filter weaknesses recorded as the eighth and ninth limitations in Section 4.9."
+ },
+ {
+  "paragraph": "5.2-1",
+  "paraId": "6F61F3D3",
+  "sentence": 7,
+  "flagged": false,
+  "original": "The result I am most proud of is the salt-based alternatives."
+ },
+ {
+  "paragraph": "5.2-1",
+  "paraId": "6F61F3D3",
+  "sentence": 8,
+  "flagged": true,
+  "original": "Showing that this combination can be built at all, and recording where parts of it still fall short of the design's own principles, is a real if modest contribution to the research gap identified in Section 2.8."
+ },
+ {
+  "paragraph": "5.2-1",
+  "paraId": "6F61F3D3",
+  "sentence": 9,
+  "flagged": true,
+  "original": "I found those shortfalls by looking at the system's own component-by-component output."
+ },
+ {
+  "paragraph": "5.2-1",
+  "paraId": "6F61F3D3",
+  "sentence": 10,
+  "flagged": true,
+  "original": "That supports the interpretable design I chose."
+ },
+ {
+  "paragraph": "5.2-1",
+  "paraId": "6F61F3D3",
+  "sentence": 11,
+  "flagged": true,
+  "original": "An opaque ranker that returned the same five candidates would have given no comparable way to find out why."
+ },
+ {
+  "paragraph": "5.3-1",
+  "paraId": "28688240",
+  "sentence": 1,
+  "flagged": true,
+  "original": "The most direct next step is to complete the evaluation that I could not finish in this report."
+ },
+ {
+  "paragraph": "5.3-1",
+  "paraId": "28688240",
+  "sentence": 2,
+  "flagged": true,
+  "original": "If I had four more weeks, I would first increase the dataset and do real tests."
+ },
+ {
+  "paragraph": "5.3-1",
+  "paraId": "28688240",
+  "sentence": 3,
+  "flagged": true,
+  "original": "That means building the full twenty-five to thirty case test dataset, getting pharmacist-confirmed ground truth across it, and running RQ1 to RQ3 to a real pass or fail verdict against the thresholds in Chapter 3."
+ },
+ {
+  "paragraph": "5.3-1",
+  "paraId": "28688240",
+  "sentence": 4,
+  "flagged": true,
+  "original": "To do this credibly, two pieces of engineering work are needed alongside the data collection."
+ },
+ {
+  "paragraph": "5.3-1",
+  "paraId": "28688240",
+  "sentence": 5,
+  "flagged": true,
+  "original": "The first is to redirect RQ1 to the real single-engine production accuracy signal already confirmed working in Section 4.2, and away from the simulated multi-engine harness."
+ },
+ {
+  "paragraph": "5.3-1",
+  "paraId": "28688240",
+  "sentence": 6,
+  "flagged": true,
+  "original": "The second is to redirect RQ2 to the structural-similarity coverage metric that actually differs between conditions, and away from the precision and recall comparison that cannot."
+ },
+ {
+  "paragraph": "5.3-1",
+  "paraId": "28688240",
+  "sentence": 7,
+  "flagged": true,
+  "original": "RQ4 depends on a separate, non-technical step: institutional ethics approval and recruiting five licensed pharmacists."
+ },
+ {
+  "paragraph": "5.3-1",
+  "paraId": "28688240",
+  "sentence": 8,
+  "flagged": true,
+  "original": "It should be planned for separately, since more development work on the application cannot shorten either."
+ },
+ {
+  "paragraph": "5.3-2",
+  "paraId": "4C598E8A",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Two corrections are more urgent than the rest, because they affect what a pharmacist is actually shown."
+ },
+ {
+  "paragraph": "5.3-2",
+  "paraId": "4C598E8A",
+  "sentence": 2,
+  "flagged": false,
+  "original": "The eligibility filters need to gate as Section 3.3.4 describes."
+ },
+ {
+  "paragraph": "5.3-2",
+  "paraId": "4C598E8A",
+  "sentence": 3,
+  "flagged": true,
+  "original": "The route comparison should require that the prescribed route be a usable administration route for the candidate, not merely appear somewhere in its route string."
+ },
+ {
+  "paragraph": "5.3-2",
+  "paraId": "4C598E8A",
+  "sentence": 4,
+  "flagged": true,
+  "original": "The dosage-form comparison should treat an absent value on either side as a failure to establish compatibility, not as a match."
+ },
+ {
+  "paragraph": "5.3-2",
+  "paraId": "4C598E8A",
+  "sentence": 5,
+  "flagged": true,
+  "original": "Alongside that, the scoring model should give graded, not binary credit for the components that allow degrees of match."
+ },
+ {
+  "paragraph": "5.3-2",
+  "paraId": "4C598E8A",
+  "sentence": 6,
+  "flagged": true,
+  "original": "Then a genuine therapeutic alternative would not be shown with the same score as an implausible one."
+ },
+ {
+  "paragraph": "5.3-2",
+  "paraId": "4C598E8A",
+  "sentence": 7,
+  "flagged": true,
+  "original": "Together these two changes would have excluded or demoted the implausible candidates in Section 4.3, and neither is a large piece of work."
+ },
+ {
+  "paragraph": "5.3-3",
+  "paraId": "22BE344D",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Beyond completing the evaluation as planned, two more directions follow from the remaining limitations in Section 4.9."
+ },
+ {
+  "paragraph": "5.3-3",
+  "paraId": "22BE344D",
+  "sentence": 2,
+  "flagged": true,
+  "original": "The first is to reconcile the chemical-similarity bonus's effect on same-moiety ranking with the principle that regulatory equivalence should be the primary signal."
+ },
+ {
+  "paragraph": "5.3-3",
+  "paraId": "22BE344D",
+  "sentence": 3,
+  "flagged": true,
+  "original": "This can be done either by removing the bonus from the ranking calculation and showing it only as annotation, or by documenting and justifying its inclusion with the supervisor's sign-off."
+ },
+ {
+  "paragraph": "5.3-3",
+  "paraId": "22BE344D",
+  "sentence": 4,
+  "flagged": true,
+  "original": "This would close the limitation I consider closest to the project's central safety claim."
+ },
+ {
+  "paragraph": "5.3-3",
+  "paraId": "22BE344D",
+  "sentence": 5,
+  "flagged": true,
+  "original": "The second is to enforce the append-only property of the human-in-the-loop audit trail at the database level, with a trigger or a restricted permission grant rather than rely only on the discipline of the application code."
+ },
+ {
+  "paragraph": "5.3-3",
+  "paraId": "22BE344D",
+  "sentence": 6,
+  "flagged": true,
+  "original": "This would turn a procedural guarantee into a structurally enforced one."
+ },
+ {
+  "paragraph": "5.4-1",
+  "paraId": "10F92DCC",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Several lessons from this project are worth recording for their own sake, apart from the technical findings above."
+ },
+ {
+  "paragraph": "5.4-1",
+  "paraId": "10F92DCC",
+  "sentence": 2,
+  "flagged": true,
+  "original": "The hardest part was finalizing the specifications."
+ },
+ {
+  "paragraph": "5.4-1",
+  "paraId": "10F92DCC",
+  "sentence": 3,
+  "flagged": false,
+  "original": "I studied a lot and did several rounds of scope validation before I fixed the scope."
+ },
+ {
+  "paragraph": "5.4-1",
+  "paraId": "10F92DCC",
+  "sentence": 4,
+  "flagged": true,
+  "original": "If I started again, I would use spec-driven development, writing the specifications fully first and then building to match them."
+ },
+ {
+  "paragraph": "5.4-1",
+  "paraId": "10F92DCC",
+  "sentence": 5,
+  "flagged": true,
+  "original": "I also pre-registered the research questions, metrics and acceptance thresholds before running any evaluation, as Chapter 3 describes."
+ },
+ {
+  "paragraph": "5.4-1",
+  "paraId": "10F92DCC",
+  "sentence": 6,
+  "flagged": true,
+  "original": "This brought out two real design problems in the RQ1 and RQ2 harnesses before a single real result had been produced."
+ },
+ {
+  "paragraph": "5.4-1",
+  "paraId": "10F92DCC",
+  "sentence": 7,
+  "flagged": true,
+  "original": "That is much better than finding the same problems after reporting numbers that later had to be withdrawn or re-explained."
+ },
+ {
+  "paragraph": "5.4-1",
+  "paraId": "10F92DCC",
+  "sentence": 8,
+  "flagged": true,
+  "original": "I separated the build phase from the evaluation phase as clearly as the Design Science Research paradigm encourages (Peffers et al., 2007)."
+ },
+ {
+  "paragraph": "5.4-1",
+  "paraId": "10F92DCC",
+  "sentence": 9,
+  "flagged": true,
+  "original": "This let me state clearly in this report which phase the project had completed and which it had not rather than blur them into one vague account of progress."
+ },
+ {
+  "paragraph": "5.4-1",
+  "paraId": "10F92DCC",
+  "sentence": 10,
+  "flagged": true,
+  "original": "I also built the evaluation infrastructure as early and as seriously as the pharmacist-facing application."
+ },
+ {
+  "paragraph": "5.4-1",
+  "paraId": "10F92DCC",
+  "sentence": 11,
+  "flagged": true,
+  "original": "This covers the RQ1 to RQ4 harnesses, the availability-status model that separates a genuinely unmeasured metric from a measured zero, and the audit trail that supplies ground truth."
+ },
+ {
+  "paragraph": "5.4-1",
+  "paraId": "10F92DCC",
+  "sentence": 12,
+  "flagged": false,
+  "original": "It turned out to matter more than I expected, and it is the reason this report can say precisely why certain results are unavailable, not just that they are."
+ },
+ {
+  "paragraph": "5.5-1",
+  "paraId": "467789D0",
+  "sentence": 1,
+  "flagged": false,
+  "original": "I record the limitations of the current software implementation in full in Section 4.9 and do not repeat them here."
+ },
+ {
+  "paragraph": "5.5-1",
+  "paraId": "467789D0",
+  "sentence": 2,
+  "flagged": false,
+  "original": "Beyond those, three limitations belong to the study as a whole, as opposed to the artefact it produced."
+ },
+ {
+  "paragraph": "5.5-1",
+  "paraId": "467789D0",
+  "sentence": 3,
+  "flagged": false,
+  "original": "First, no quantitative result in this report is based on a dataset larger than one confirmed case."
+ },
+ {
+  "paragraph": "5.5-1",
+  "paraId": "467789D0",
+  "sentence": 4,
+  "flagged": false,
+  "original": "Every number that I could have reported against a pre-registered threshold is recorded as pending."
+ },
+ {
+  "paragraph": "5.5-1",
+  "paraId": "467789D0",
+  "sentence": 5,
+  "flagged": false,
+  "original": "A future iteration that completes the data collection may find results that differ a lot, in either direction, from what a reader might guess from the system's design alone."
+ },
+ {
+  "paragraph": "5.5-1",
+  "paraId": "467789D0",
+  "sentence": 6,
+  "flagged": false,
+  "original": "Second, the qualitative RQ4 strand was not conducted at all."
+ },
+ {
+  "paragraph": "5.5-1",
+  "paraId": "467789D0",
+  "sentence": 7,
+  "flagged": false,
+  "original": "So this report has no empirical evidence of any kind about how a working pharmacist experiences the system's explanations, or whether those explanations affect trust in the way Tonekaboni et al."
+ },
+ {
+  "paragraph": "5.5-1",
+  "paraId": "467789D0",
+  "sentence": 8,
+  "flagged": false,
+  "original": "(2019) and the wider clinical explainability literature in Section 2.5 suggest they might."
+ },
+ {
+  "paragraph": "5.5-1",
+  "paraId": "467789D0",
+  "sentence": 9,
+  "flagged": false,
+  "original": "Third, every test prescription used in this project either was written by a doctor with dummy hospital and patient names, or was downloaded from the internet without personal information."
+ },
+ {
+  "paragraph": "5.5-1",
+  "paraId": "467789D0",
+  "sentence": 10,
+  "flagged": false,
+  "original": "How the system behaves on the much more varied handwriting, abbreviations and clinical phrasing of genuine prescriptions from routine practice has not been tested."
+ },
+ {
+  "paragraph": "5.6-1",
+  "paraId": "508F43CB",
+  "sentence": 1,
+  "flagged": false,
+  "original": "For any continuation of this project, the highest-priority recommendation is to complete the evaluation dataset before drawing any further conclusion about the system's real-world performance."
+ },
+ {
+  "paragraph": "5.6-1",
+  "paraId": "508F43CB",
+  "sentence": 2,
+  "flagged": false,
+  "original": "A well-built application whose claims rest on one data point is not yet a validated one, however carefully the application itself was built."
+ },
+ {
+  "paragraph": "5.6-1",
+  "paraId": "508F43CB",
+  "sentence": 3,
+  "flagged": false,
+  "original": "Next, redirect the RQ1 and RQ2 measurement approach as set out in Section 5.3."
+ },
+ {
+  "paragraph": "5.6-1",
+  "paraId": "508F43CB",
+  "sentence": 4,
+  "flagged": false,
+  "original": "Do not keep running the currently simulated and self-referential harnesses at a larger scale."
+ },
+ {
+  "paragraph": "5.6-1",
+  "paraId": "508F43CB",
+  "sentence": 5,
+  "flagged": false,
+  "original": "That would put more data-collection effort into a measurement that cannot answer its question whatever the sample size."
+ },
+ {
+  "paragraph": "5.6-1",
+  "paraId": "508F43CB",
+  "sentence": 6,
+  "flagged": false,
+  "original": "Ethics approval for the RQ4 pharmacist panel should be started as early as the institution allows, since its lead time does not depend on any other work on the project."
+ },
+ {
+  "paragraph": "5.6-1",
+  "paraId": "508F43CB",
+  "sentence": 7,
+  "flagged": false,
+  "original": "Finally, for anyone who extends this codebase later: the rule I followed, never to put an estimate in place of a metric that has no real data behind it, is worth keeping as standing practice well beyond this report."
+ },
+ {
+  "paragraph": "5.6-1",
+  "paraId": "508F43CB",
+  "sentence": 8,
+  "flagged": true,
+  "original": "It is the one methodological commitment that let this chapter be written honestly in the first place."
+ }
+]

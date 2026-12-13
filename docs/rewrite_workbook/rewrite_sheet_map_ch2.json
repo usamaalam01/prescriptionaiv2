@@ -1,0 +1,1283 @@
+[
+ {
+  "paragraph": "2.1-1",
+  "paraId": "71B942C7",
+  "sentence": 1,
+  "flagged": false,
+  "original": "This chapter looks at the work this project builds on."
+ },
+ {
+  "paragraph": "2.1-1",
+  "paraId": "71B942C7",
+  "sentence": 2,
+  "flagged": false,
+  "original": "I organised it around five technical strands that the system combines: prescription reading, therapeutic equivalence, explainable AI, evidence grounding and human-in-the-loop design."
+ },
+ {
+  "paragraph": "2.1-1",
+  "paraId": "71B942C7",
+  "sentence": 3,
+  "flagged": true,
+  "original": "At the end I describe the gap that led me to build this project."
+ },
+ {
+  "paragraph": "2.1-1",
+  "paraId": "71B942C7",
+  "sentence": 4,
+  "flagged": true,
+  "original": "I did not try to survey each field fully."
+ },
+ {
+  "paragraph": "2.1-1",
+  "paraId": "71B942C7",
+  "sentence": 5,
+  "flagged": true,
+  "original": "The goal is to show what is settled, what is still argued about, and where this project fits."
+ },
+ {
+  "paragraph": "2.2-1",
+  "paraId": "1F1AE326",
+  "sentence": 1,
+  "flagged": true,
+  "original": "I searched three databases: Google Scholar, IEEE Xplore and PubMed."
+ },
+ {
+  "paragraph": "2.2-1",
+  "paraId": "1F1AE326",
+  "sentence": 2,
+  "flagged": true,
+  "original": "My search terms paired clinical language with technical language, not either one alone."
+ },
+ {
+  "paragraph": "2.2-1",
+  "paraId": "1F1AE326",
+  "sentence": 3,
+  "flagged": true,
+  "original": "For example, I searched handwritten prescription recognition together with medication error OCR, and clinical decision support and trust together with human-in-the-loop machine learning."
+ },
+ {
+  "paragraph": "2.2-1",
+  "paraId": "1F1AE326",
+  "sentence": 4,
+  "flagged": true,
+  "original": "I also searched generic substitution, therapeutic equivalence, explainable AI in healthcare, and retrieval-augmented generation in clinical settings."
+ },
+ {
+  "paragraph": "2.2-2",
+  "paraId": "6588F9CD",
+  "sentence": 1,
+  "flagged": true,
+  "original": "I looked mostly at the last fifteen years or so, but this was not a strict rule."
+ },
+ {
+  "paragraph": "2.2-2",
+  "paraId": "6588F9CD",
+  "sentence": 2,
+  "flagged": true,
+  "original": "A few older papers stayed because they are still the basic account of their topic."
+ },
+ {
+  "paragraph": "2.2-2",
+  "paraId": "6588F9CD",
+  "sentence": 3,
+  "flagged": true,
+  "original": "Early work on how medication errors originate is the clearest example."
+ },
+ {
+  "paragraph": "2.2-2",
+  "paraId": "6588F9CD",
+  "sentence": 4,
+  "flagged": true,
+  "original": "I treated regulatory and standards material differently."
+ },
+ {
+  "paragraph": "2.2-2",
+  "paraId": "6588F9CD",
+  "sentence": 5,
+  "flagged": true,
+  "original": "It counts as primary source material here, not secondary literature, because the equivalence decisions this project depends on are regulatory documents, not empirical findings."
+ },
+ {
+  "paragraph": "2.2-2",
+  "paraId": "6588F9CD",
+  "sentence": 6,
+  "flagged": true,
+  "original": "A source went into the five strands below only after two checks: first a title-and-abstract check, then a full-text read to confirm it was relevant."
+ },
+ {
+  "paragraph": "2.3-1",
+  "paraId": "1301A254",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Reading printed text is no longer a research problem in practice."
+ },
+ {
+  "paragraph": "2.3-1",
+  "paraId": "1301A254",
+  "sentence": 2,
+  "flagged": true,
+  "original": "Commercial OCR systems often reach over 99% character accuracy when the document is clean and typed."
+ },
+ {
+  "paragraph": "2.3-1",
+  "paraId": "1301A254",
+  "sentence": 3,
+  "flagged": true,
+  "original": "Handwriting is much harder, and medical handwriting is harder still."
+ },
+ {
+  "paragraph": "2.3-1",
+  "paraId": "1301A254",
+  "sentence": 4,
+  "flagged": true,
+  "original": "Prescriptions are written fast, and they often use abbreviations and Latin-derived notation."
+ },
+ {
+  "paragraph": "2.3-1",
+  "paraId": "1301A254",
+  "sentence": 5,
+  "flagged": true,
+  "original": "They are written under real time pressure in a clinic, not in the controlled conditions where most handwriting datasets were collected."
+ },
+ {
+  "paragraph": "2.3-2",
+  "paraId": "40BD38E6",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Research here has gone through several phases."
+ },
+ {
+  "paragraph": "2.3-2",
+  "paraId": "40BD38E6",
+  "sentence": 2,
+  "flagged": false,
+  "original": "Early methods used hand-built features, such as stroke direction, loop counting and character segmentation rules, with classical statistical classifiers."
+ },
+ {
+  "paragraph": "2.3-2",
+  "paraId": "40BD38E6",
+  "sentence": 3,
+  "flagged": true,
+  "original": "Later work used convolutional and recurrent neural networks."
+ },
+ {
+  "paragraph": "2.3-2",
+  "paraId": "40BD38E6",
+  "sentence": 4,
+  "flagged": true,
+  "original": "These treat a line of handwriting as a sequence to decode, not as separate letters classified one by one (Graves et al., 2009)."
+ },
+ {
+  "paragraph": "2.3-2",
+  "paraId": "40BD38E6",
+  "sentence": 5,
+  "flagged": true,
+  "original": "More recent work uses transformer models pretrained on large amounts of handwritten text, and these improved general handwriting recognition a lot."
+ },
+ {
+  "paragraph": "2.3-2",
+  "paraId": "40BD38E6",
+  "sentence": 6,
+  "flagged": true,
+  "original": "TrOCR is a good example: it pairs a vision transformer encoder with a text transformer decoder and trains both together on large synthetic and real handwriting data."
+ },
+ {
+  "paragraph": "2.3-2",
+  "paraId": "40BD38E6",
+  "sentence": 7,
+  "flagged": false,
+  "original": "It is one of the engines in my own OCR pipeline (Li et al., 2023)."
+ },
+ {
+  "paragraph": "2.3-3",
+  "paraId": "363C94DD",
+  "sentence": 1,
+  "flagged": true,
+  "original": "For medical and pharmaceutical handwriting, the literature is thinner and the reported accuracy is lower."
+ },
+ {
+  "paragraph": "2.3-3",
+  "paraId": "363C94DD",
+  "sentence": 2,
+  "flagged": false,
+  "original": "Studies on reading handwritten prescriptions and clinicians' cursive notes report much lower accuracy than general handwriting benchmarks suggest."
+ },
+ {
+  "paragraph": "2.3-3",
+  "paraId": "363C94DD",
+  "sentence": 3,
+  "flagged": true,
+  "original": "The reason is that medicine names are a closed but very large vocabulary of unfamiliar words, and many differ from each other by one syllable or one letter (Jain et al., 2021; Tabassum et al., 2021)."
+ },
+ {
+  "paragraph": "2.3-3",
+  "paraId": "363C94DD",
+  "sentence": 4,
+  "flagged": true,
+  "original": "This is the look-alike, sound-alike problem from Chapter 1, and it combines badly with normal OCR errors."
+ },
+ {
+  "paragraph": "2.3-3",
+  "paraId": "363C94DD",
+  "sentence": 5,
+  "flagged": true,
+  "original": "An engine that is very accurate on English prose can still pick the wrong drug from a look-alike pair, because a general language model has nothing that penalises that kind of mistake."
+ },
+ {
+  "paragraph": "2.3-4",
+  "paraId": "4D27BCCC",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Two points from this literature shaped my project."
+ },
+ {
+  "paragraph": "2.3-4",
+  "paraId": "4D27BCCC",
+  "sentence": 2,
+  "flagged": true,
+  "original": "First, no single engine works well on all handwriting."
+ },
+ {
+  "paragraph": "2.3-4",
+  "paraId": "4D27BCCC",
+  "sentence": 3,
+  "flagged": true,
+  "original": "Reported accuracy changes with writing quality, image capture conditions and domain."
+ },
+ {
+  "paragraph": "2.3-4",
+  "paraId": "4D27BCCC",
+  "sentence": 4,
+  "flagged": true,
+  "original": "This is the practical reason I built the system around more than one OCR engine, and did not commit to whichever engine tests best on one benchmark."
+ },
+ {
+  "paragraph": "2.3-4",
+  "paraId": "4D27BCCC",
+  "sentence": 5,
+  "flagged": true,
+  "original": "Second, the standard OCR metrics, word error rate and character error rate, measure how faithfully characters were copied."
+ },
+ {
+  "paragraph": "2.3-4",
+  "paraId": "4D27BCCC",
+  "sentence": 6,
+  "flagged": true,
+  "original": "A transcription can score well on both and still name the wrong medicine."
+ },
+ {
+  "paragraph": "2.3-4",
+  "paraId": "4D27BCCC",
+  "sentence": 7,
+  "flagged": false,
+  "original": "Swapping one character between two look-alike drug names costs almost nothing on a character metric, but it can be clinically disastrous."
+ },
+ {
+  "paragraph": "2.3-4",
+  "paraId": "4D27BCCC",
+  "sentence": 8,
+  "flagged": false,
+  "original": "Metrics made for general text do not capture what matters in this domain."
+ },
+ {
+  "paragraph": "2.3-5",
+  "paraId": "0882C823",
+  "sentence": 1,
+  "flagged": false,
+  "original": "Both points lead to the same design conclusion."
+ },
+ {
+  "paragraph": "2.3-5",
+  "paraId": "0882C823",
+  "sentence": 2,
+  "flagged": false,
+  "original": "A National Library of Medicine workshop on clinical natural-language processing listed accuracy limits of exactly this kind as a lasting barrier to using automated text extraction in clinical workflows without a human check (Friedman et al., 2013)."
+ },
+ {
+  "paragraph": "2.3-5",
+  "paraId": "0882C823",
+  "sentence": 3,
+  "flagged": false,
+  "original": "Together with the human-in-the-loop literature in Section 2.7, this led me to treat OCR output in a clinical setting as a proposal that a human confirms before anything is done with it."
+ },
+ {
+  "paragraph": "2.3-5",
+  "paraId": "0882C823",
+  "sentence": 4,
+  "flagged": false,
+  "original": "It should not be treated as a finished transcription that is acted on directly."
+ },
+ {
+  "paragraph": "2.3-5",
+  "paraId": "0882C823",
+  "sentence": 5,
+  "flagged": false,
+  "original": "This is why I used several OCR engines and, more importantly, why I added the mandatory verification step described in Chapter 3."
+ },
+ {
+  "paragraph": "2.4-1",
+  "paraId": "0EFBBA0E",
+  "sentence": 1,
+  "flagged": false,
+  "original": "Therapeutic equivalence has a specific regulatory meaning, and it is easy to confuse it with looser ideas of similarity."
+ },
+ {
+  "paragraph": "2.4-1",
+  "paraId": "0EFBBA0E",
+  "sentence": 2,
+  "flagged": false,
+  "original": "In the United States framework, products are therapeutically equivalent when they are pharmaceutically equivalent, meaning the same active ingredient, dosage form, route and strength, and can be expected to give the same clinical effect and safety profile when given to patients under the conditions in the labelling."
+ },
+ {
+  "paragraph": "2.4-1",
+  "paraId": "0EFBBA0E",
+  "sentence": 3,
+  "flagged": false,
+  "original": "The regulator publishes this decision in the Orange Book, formally the Approved Drug Products with Therapeutic Equivalence Evaluations."
+ },
+ {
+  "paragraph": "2.4-1",
+  "paraId": "0EFBBA0E",
+  "sentence": 4,
+  "flagged": false,
+  "original": "It gives each marketed product a two-character equivalence code (U.S."
+ },
+ {
+  "paragraph": "2.4-1",
+  "paraId": "0EFBBA0E",
+  "sentence": 5,
+  "flagged": false,
+  "original": "Food and Drug Administration, 2024)."
+ },
+ {
+  "paragraph": "2.4-2",
+  "paraId": "6A1D5724",
+  "sentence": 1,
+  "flagged": false,
+  "original": "This matters for system design, and it is easy to get wrong."
+ },
+ {
+  "paragraph": "2.4-2",
+  "paraId": "6A1D5724",
+  "sentence": 2,
+  "flagged": false,
+  "original": "Equivalence is decided by a regulator, as the result of an administrative and sometimes experimental process such as bioequivalence testing."
+ },
+ {
+  "paragraph": "2.4-2",
+  "paraId": "6A1D5724",
+  "sentence": 3,
+  "flagged": false,
+  "original": "You cannot read it off a molecule's structure, however similar two compounds look on paper."
+ },
+ {
+  "paragraph": "2.4-2",
+  "paraId": "6A1D5724",
+  "sentence": 4,
+  "flagged": false,
+  "original": "Two molecules can be structurally close and still not be interchangeable in the clinic."
+ },
+ {
+  "paragraph": "2.4-2",
+  "paraId": "6A1D5724",
+  "sentence": 5,
+  "flagged": false,
+  "original": "Also, the regulator may rate products as equivalent even when their excipients or manufacturing differ, because those differences were judged not to affect clinical performance."
+ },
+ {
+  "paragraph": "2.4-2",
+  "paraId": "6A1D5724",
+  "sentence": 6,
+  "flagged": true,
+  "original": "A system that inferred equivalence only from structural similarity, with no regulatory decision behind it, would be making a clinical claim it has no authority to make."
+ },
+ {
+  "paragraph": "2.4-3",
+  "paraId": "02A4F8CB",
+  "sentence": 1,
+  "flagged": true,
+  "original": "The coding scheme also has internal distinctions that must be respected."
+ },
+ {
+  "paragraph": "2.4-3",
+  "paraId": "02A4F8CB",
+  "sentence": 2,
+  "flagged": true,
+  "original": "Codes starting with \"A\" mean the regulator considers the product therapeutically equivalent to a chosen reference product."
+ },
+ {
+  "paragraph": "2.4-3",
+  "paraId": "02A4F8CB",
+  "sentence": 3,
+  "flagged": true,
+  "original": "These A codes are split further (for example AB1, AB2, AB3) when more than one reference standard exists for the same active ingredient and strength."
+ },
+ {
+  "paragraph": "2.4-3",
+  "paraId": "02A4F8CB",
+  "sentence": 4,
+  "flagged": true,
+  "original": "Products rated against different reference standards within this scheme are not automatically interchangeable with each other, only with their own reference."
+ },
+ {
+  "paragraph": "2.4-3",
+  "paraId": "02A4F8CB",
+  "sentence": 5,
+  "flagged": true,
+  "original": "If you treat the whole top-level letter as interchangeable and ignore the sub-codes, you overstate what the regulator actually decided."
+ },
+ {
+  "paragraph": "2.4-3",
+  "paraId": "02A4F8CB",
+  "sentence": 6,
+  "flagged": true,
+  "original": "A system built on this data has to keep that distinction rather than flatten it for convenience."
+ },
+ {
+  "paragraph": "2.4-4",
+  "paraId": "0DE928C4",
+  "sentence": 1,
+  "flagged": true,
+  "original": "The wider literature on generic substitution looks at its economic benefits and its clinical safety."
+ },
+ {
+  "paragraph": "2.4-4",
+  "paraId": "0DE928C4",
+  "sentence": 2,
+  "flagged": true,
+  "original": "Substitution lowers cost for patients and health systems, with no loss of clinical effect in the great majority of cases."
+ },
+ {
+  "paragraph": "2.4-4",
+  "paraId": "0DE928C4",
+  "sentence": 3,
+  "flagged": true,
+  "original": "A large systematic review of cardiovascular generic-brand equivalence studies found little evidence that brand products are better in most of the drug classes examined, including narrow-therapeutic-index drugs such as warfarin."
+ },
+ {
+  "paragraph": "2.4-4",
+  "paraId": "0DE928C4",
+  "sentence": 4,
+  "flagged": true,
+  "original": "But the review itself points to narrow-therapeutic-index medicines, where the gap between an effective dose and a harmful one is small, as the group that needs the closest individual attention even when the overall evidence is reassuring (Kesselheim et al., 2008)."
+ },
+ {
+  "paragraph": "2.4-4",
+  "paraId": "0DE928C4",
+  "sentence": 5,
+  "flagged": true,
+  "original": "A survey of pharmacists on narrow-therapeutic-index substitution confirms that this caution continues in practice."
+ },
+ {
+  "paragraph": "2.4-4",
+  "paraId": "0DE928C4",
+  "sentence": 6,
+  "flagged": true,
+  "original": "Many pharmacists say they do extra checks before substituting these drugs, even when regulatory equivalence is established (Sarpatwari et al., 2018)."
+ },
+ {
+  "paragraph": "2.4-4",
+  "paraId": "0DE928C4",
+  "sentence": 7,
+  "flagged": true,
+  "original": "Work on patient and prescriber attitudes finds that both groups still distrust generic substitution, even where the clinical evidence does not support that distrust."
+ },
+ {
+  "paragraph": "2.4-4",
+  "paraId": "0DE928C4",
+  "sentence": 8,
+  "flagged": true,
+  "original": "This is one more reason an automated recommendation has to show its evidence, not just state an outcome (Colgan et al., 2015)."
+ },
+ {
+  "paragraph": "2.4-4",
+  "paraId": "0DE928C4",
+  "sentence": 9,
+  "flagged": true,
+  "original": "Taken together, this work says substitution is good overall but not right in every single case."
+ },
+ {
+  "paragraph": "2.4-4",
+  "paraId": "0DE928C4",
+  "sentence": 10,
+  "flagged": true,
+  "original": "So the final decision belongs to the professional, not to an automatic rule, which is exactly what the scope in Chapter 1 insists on."
+ },
+ {
+  "paragraph": "2.4-5",
+  "paraId": "44CD9057",
+  "sentence": 1,
+  "flagged": true,
+  "original": "From this literature I drew a clear conclusion."
+ },
+ {
+  "paragraph": "2.4-5",
+  "paraId": "44CD9057",
+  "sentence": 2,
+  "flagged": true,
+  "original": "A regulatory equivalence rating leads."
+ },
+ {
+  "paragraph": "2.4-5",
+  "paraId": "44CD9057",
+  "sentence": 3,
+  "flagged": true,
+  "original": "Chemical structural similarity, where it appears at all, plays a supporting role underneath it."
+ },
+ {
+  "paragraph": "2.4-5",
+  "paraId": "44CD9057",
+  "sentence": 4,
+  "flagged": true,
+  "original": "Neither is shown to the pharmacist as an instruction to act on."
+ },
+ {
+  "paragraph": "2.4-5",
+  "paraId": "44CD9057",
+  "sentence": 5,
+  "flagged": true,
+  "original": "Section 4.3 records where the current implementation does not yet hold that line as cleanly as I intended."
+ },
+ {
+  "paragraph": "2.5-1",
+  "paraId": "05C4D8E1",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Interpretability of machine learning models has become a large research field in the last ten years."
+ },
+ {
+  "paragraph": "2.5-1",
+  "paraId": "05C4D8E1",
+  "sentence": 2,
+  "flagged": true,
+  "original": "One reason is that opaque models are hard to deploy responsibly in regulated and safety-critical areas, and medicine is a prominent one."
+ },
+ {
+  "paragraph": "2.5-2",
+  "paraId": "6BC0F173",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Two model-agnostic tools dominate this space."
+ },
+ {
+  "paragraph": "2.5-2",
+  "paraId": "6BC0F173",
+  "sentence": 2,
+  "flagged": true,
+  "original": "LIME fits a simple surrogate model, usually a sparse linear one, around a single prediction and reads off which inputs moved that prediction the most."
+ },
+ {
+  "paragraph": "2.5-2",
+  "paraId": "6BC0F173",
+  "sentence": 3,
+  "flagged": true,
+  "original": "The surrogate only has to behave like the real model close to that prediction, not everywhere (Ribeiro et al., 2016)."
+ },
+ {
+  "paragraph": "2.5-2",
+  "paraId": "6BC0F173",
+  "sentence": 4,
+  "flagged": true,
+  "original": "SHAP takes a different route, and it borrows from cooperative game theory and treats each feature as a player sharing credit for a prediction."
+ },
+ {
+  "paragraph": "2.5-2",
+  "paraId": "6BC0F173",
+  "sentence": 5,
+  "flagged": true,
+  "original": "This gives it consistency and local-accuracy guarantees that LIME's purely local fit cannot promise (Lundberg & Lee, 2017)."
+ },
+ {
+  "paragraph": "2.5-2",
+  "paraId": "6BC0F173",
+  "sentence": 6,
+  "flagged": true,
+  "original": "Both tools return the same kind of thing: a breakdown of which inputs contributed how much to one prediction, not a general statement about how the model behaves overall."
+ },
+ {
+  "paragraph": "2.5-3",
+  "paraId": "63FBAE14",
+  "sentence": 1,
+  "flagged": true,
+  "original": "The clinical literature on explainability is more mixed than the technical literature that produced these tools."
+ },
+ {
+  "paragraph": "2.5-3",
+  "paraId": "63FBAE14",
+  "sentence": 2,
+  "flagged": true,
+  "original": "Some authors argue that explanation really does improve appropriate reliance on a system."
+ },
+ {
+  "paragraph": "2.5-3",
+  "paraId": "63FBAE14",
+  "sentence": 3,
+  "flagged": true,
+  "original": "It helps practitioners see when to accept a recommendation and when to question it (Tonekaboni et al., 2019)."
+ },
+ {
+  "paragraph": "2.5-3",
+  "paraId": "63FBAE14",
+  "sentence": 4,
+  "flagged": true,
+  "original": "Others warn that explanations can create unwarranted confidence rather than well-calibrated trust."
+ },
+ {
+  "paragraph": "2.5-3",
+  "paraId": "63FBAE14",
+  "sentence": 5,
+  "flagged": true,
+  "original": "A plausible explanation can convince a clinician even when the prediction is wrong, because it addresses the feeling of having understood the reasoning, not whether the reasoning is correct."
+ },
+ {
+  "paragraph": "2.5-3",
+  "paraId": "63FBAE14",
+  "sentence": 6,
+  "flagged": true,
+  "original": "Rudin (2019) draws a sharper line than most."
+ },
+ {
+  "paragraph": "2.5-3",
+  "paraId": "63FBAE14",
+  "sentence": 7,
+  "flagged": true,
+  "original": "If a model is interpretable by construction, its explanation is an exact account of its own computation."
+ },
+ {
+  "paragraph": "2.5-3",
+  "paraId": "63FBAE14",
+  "sentence": 8,
+  "flagged": true,
+  "original": "If a complex model is paired with a post-hoc explainer, the explanation is only an approximation of a process the explainer never ran."
+ },
+ {
+  "paragraph": "2.5-3",
+  "paraId": "63FBAE14",
+  "sentence": 9,
+  "flagged": true,
+  "original": "Her argument is that wherever a model of good accuracy can be built the first way, high-stakes decisions should use it, because an approximate after-the-fact explanation can be wrong about the real mechanism without anyone noticing."
+ },
+ {
+  "paragraph": "2.5-4",
+  "paraId": "49522548",
+  "sentence": 1,
+  "flagged": true,
+  "original": "My scoring model is additive and transparent by construction."
+ },
+ {
+  "paragraph": "2.5-4",
+  "paraId": "49522548",
+  "sentence": 2,
+  "flagged": true,
+  "original": "The final relevance score is a weighted sum of nine separately scored components."
+ },
+ {
+  "paragraph": "2.5-4",
+  "paraId": "49522548",
+  "sentence": 3,
+  "flagged": true,
+  "original": "How much each component adds to the total is an exact arithmetic fact about how the score was computed rather than an approximation."
+ },
+ {
+  "paragraph": "2.5-4",
+  "paraId": "49522548",
+  "sentence": 4,
+  "flagged": true,
+  "original": "This puts the design closer to Rudin's interpretable-by-design position than to the post-hoc position."
+ },
+ {
+  "paragraph": "2.5-4",
+  "paraId": "49522548",
+  "sentence": 5,
+  "flagged": true,
+  "original": "I also apply SHAP and LIME over the additive model, as Chapter 3 describes."
+ },
+ {
+  "paragraph": "2.5-4",
+  "paraId": "49522548",
+  "sentence": 6,
+  "flagged": true,
+  "original": "Their purpose is narrower than usual."
+ },
+ {
+  "paragraph": "2.5-4",
+  "paraId": "49522548",
+  "sentence": 7,
+  "flagged": true,
+  "original": "Because the score is already linear and additive, the exact contribution of each feature is known analytically."
+ },
+ {
+  "paragraph": "2.5-4",
+  "paraId": "49522548",
+  "sentence": 8,
+  "flagged": false,
+  "original": "So each library's output can be checked against a known-correct value as a verification step, and is not the only account of an otherwise opaque calculation."
+ },
+ {
+  "paragraph": "2.6-1",
+  "paraId": "49F8C7B6",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Fluent and accurate are not the same thing."
+ },
+ {
+  "paragraph": "2.6-1",
+  "paraId": "49F8C7B6",
+  "sentence": 2,
+  "flagged": true,
+  "original": "A large language model can write confident, well-formed text that no real source supports."
+ },
+ {
+  "paragraph": "2.6-1",
+  "paraId": "49F8C7B6",
+  "sentence": 3,
+  "flagged": true,
+  "original": "This failure is usually called hallucination."
+ },
+ {
+  "paragraph": "2.6-1",
+  "paraId": "49F8C7B6",
+  "sentence": 4,
+  "flagged": true,
+  "original": "In medicine this is not just an academic point."
+ },
+ {
+  "paragraph": "2.6-1",
+  "paraId": "49F8C7B6",
+  "sentence": 5,
+  "flagged": false,
+  "original": "An unsupported but fluent claim about a drug's safety could be exactly what a pharmacist acts on before noticing that nothing backs it."
+ },
+ {
+  "paragraph": "2.6-1",
+  "paraId": "49F8C7B6",
+  "sentence": 6,
+  "flagged": false,
+  "original": "Retrieval-augmented generation is one answer."
+ },
+ {
+  "paragraph": "2.6-1",
+  "paraId": "49F8C7B6",
+  "sentence": 7,
+  "flagged": false,
+  "original": "You first pull the relevant passages from a trusted corpus, and then generate text that depends on those passages."
+ },
+ {
+  "paragraph": "2.6-1",
+  "paraId": "49F8C7B6",
+  "sentence": 8,
+  "flagged": true,
+  "original": "Whatever comes out can then in principle be traced back to a source you can check (Lewis et al., 2020)."
+ },
+ {
+  "paragraph": "2.6-2",
+  "paraId": "68125B38",
+  "sentence": 1,
+  "flagged": false,
+  "original": "In clinical applications the retrieval corpus is usually authoritative reference material."
+ },
+ {
+  "paragraph": "2.6-2",
+  "paraId": "68125B38",
+  "sentence": 2,
+  "flagged": false,
+  "original": "Approved product labelling is the obvious choice, because it is reviewed by the regulator and it is the material a pharmacist would otherwise have to read directly."
+ },
+ {
+  "paragraph": "2.6-2",
+  "paraId": "68125B38",
+  "sentence": 3,
+  "flagged": false,
+  "original": "When such systems are evaluated, retrieval quality (did the system find the right passages) is separated from generation quality (does the generated text correctly represent what those passages say)."
+ },
+ {
+  "paragraph": "2.6-2",
+  "paraId": "68125B38",
+  "sentence": 4,
+  "flagged": false,
+  "original": "A growing part of the recent literature asks specifically whether generated statements are actually supported by the retrieved passages, not just whether they read fluently (Es et al., 2024)."
+ },
+ {
+  "paragraph": "2.6-3",
+  "paraId": "234265D6",
+  "sentence": 1,
+  "flagged": false,
+  "original": "The retrieval half of this architecture does not have to be learned."
+ },
+ {
+  "paragraph": "2.6-3",
+  "paraId": "234265D6",
+  "sentence": 2,
+  "flagged": false,
+  "original": "The main approach in recent literature is dense retrieval."
+ },
+ {
+  "paragraph": "2.6-3",
+  "paraId": "234265D6",
+  "sentence": 3,
+  "flagged": false,
+  "original": "Query and documents are embedded into one vector space and matched by nearest-neighbour search."
+ },
+ {
+  "paragraph": "2.6-3",
+  "paraId": "234265D6",
+  "sentence": 4,
+  "flagged": false,
+  "original": "The original retrieval-augmented generation work uses this mechanism."
+ },
+ {
+  "paragraph": "2.6-3",
+  "paraId": "234265D6",
+  "sentence": 5,
+  "flagged": false,
+  "original": "Next to it is a long-established family of lexical methods, including term-frequency weighting and its probabilistic refinements."
+ },
+ {
+  "paragraph": "2.6-3",
+  "paraId": "234265D6",
+  "sentence": 6,
+  "flagged": false,
+  "original": "They match a query to a document on shared vocabulary and weight terms by how well they discriminate across the corpus."
+ },
+ {
+  "paragraph": "2.6-3",
+  "paraId": "234265D6",
+  "sentence": 7,
+  "flagged": false,
+  "original": "Lexical methods are often treated as the baseline that dense retrieval improves on, and on open-domain benchmarks they often are."
+ },
+ {
+  "paragraph": "2.6-3",
+  "paraId": "234265D6",
+  "sentence": 8,
+  "flagged": false,
+  "original": "But their advantages are real in a setting like mine, and they need no embedding model, no index-building step and no accelerator at query time."
+ },
+ {
+  "paragraph": "2.6-3",
+  "paraId": "234265D6",
+  "sentence": 9,
+  "flagged": false,
+  "original": "They behave deterministically."
+ },
+ {
+  "paragraph": "2.6-3",
+  "paraId": "234265D6",
+  "sentence": 10,
+  "flagged": false,
+  "original": "And for a clinical tool, the reason a passage was retrieved can be explained to a pharmacist in terms of the words it shares with the query, which a dense retrieval score cannot easily do."
+ },
+ {
+  "paragraph": "2.6-3",
+  "paraId": "234265D6",
+  "sentence": 11,
+  "flagged": false,
+  "original": "When the corpus is a controlled technical vocabulary, like approved drug labelling, with medicine names and clinical terms in consistent forms, the vocabulary mismatch problem that motivates dense retrieval is also smaller than in open-domain question answering."
+ },
+ {
+  "paragraph": "2.6-3",
+  "paraId": "234265D6",
+  "sentence": 12,
+  "flagged": true,
+  "original": "For these reasons the production retrieval path in this project uses a lexical approach."
+ },
+ {
+  "paragraph": "2.6-3",
+  "paraId": "234265D6",
+  "sentence": 13,
+  "flagged": true,
+  "original": "I also built a dense retriever next to it and evaluated it separately under RQ3."
+ },
+ {
+  "paragraph": "2.6-3",
+  "paraId": "234265D6",
+  "sentence": 14,
+  "flagged": true,
+  "original": "Chapter 3 describes both."
+ },
+ {
+  "paragraph": "2.6-4",
+  "paraId": "45498B33",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Semantic similarity metrics based on contextual embeddings, BERTScore among them, are often used to compare generated text with a reference text."
+ },
+ {
+  "paragraph": "2.6-4",
+  "paraId": "45498B33",
+  "sentence": 2,
+  "flagged": true,
+  "original": "They compare the embeddings, not the surface word overlap (Zhang et al., 2020)."
+ },
+ {
+  "paragraph": "2.6-4",
+  "paraId": "45498B33",
+  "sentence": 3,
+  "flagged": true,
+  "original": "But semantic similarity is not the same as factual correctness, and the literature is clear on this."
+ },
+ {
+  "paragraph": "2.6-4",
+  "paraId": "45498B33",
+  "sentence": 4,
+  "flagged": true,
+  "original": "A generated sentence can sit close to a reference sentence in embedding space and still say something false, if the two share enough vocabulary and topic without agreeing on the actual claim."
+ },
+ {
+  "paragraph": "2.6-4",
+  "paraId": "45498B33",
+  "sentence": 5,
+  "flagged": true,
+  "original": "This matters for my own evaluation design."
+ },
+ {
+  "paragraph": "2.6-4",
+  "paraId": "45498B33",
+  "sentence": 6,
+  "flagged": true,
+  "original": "If a semantic-similarity score is computed against the same text that the system's explanation was built from, it may measure overlap rather than correctness."
+ },
+ {
+  "paragraph": "2.6-4",
+  "paraId": "45498B33",
+  "sentence": 7,
+  "flagged": true,
+  "original": "This is a circularity problem, and Chapter 3 names it as a limit on how one of my metrics should be read."
+ },
+ {
+  "paragraph": "2.7-1",
+  "paraId": "6195883A",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Clinical decision support systems have a long history in health informatics."
+ },
+ {
+  "paragraph": "2.7-1",
+  "paraId": "6195883A",
+  "sentence": 2,
+  "flagged": true,
+  "original": "Their evaluation literature has one lesson that keeps coming back: technical accuracy alone does not guarantee adoption or clinical benefit."
+ },
+ {
+  "paragraph": "2.7-1",
+  "paraId": "6195883A",
+  "sentence": 3,
+  "flagged": true,
+  "original": "Systems fail in practice when they interrupt a busy workflow, when they produce too many low-value alerts, or when practitioners cannot see why a recommendation was made and so cannot judge whether to trust it (Bates et al., 2003)."
+ },
+ {
+  "paragraph": "2.7-2",
+  "paraId": "40980378",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Parasuraman and Manzey (2010) describe a risk that appears in safety-critical automated systems generally, not just in healthcare."
+ },
+ {
+  "paragraph": "2.7-2",
+  "paraId": "40980378",
+  "sentence": 2,
+  "flagged": true,
+  "original": "The operator leans on the automation's output more than is justified and uses less of their own independent judgement than they would without it."
+ },
+ {
+  "paragraph": "2.7-2",
+  "paraId": "40980378",
+  "sentence": 3,
+  "flagged": true,
+  "original": "This is called automation bias."
+ },
+ {
+  "paragraph": "2.7-2",
+  "paraId": "40980378",
+  "sentence": 4,
+  "flagged": true,
+  "original": "Alert fatigue is a related risk, documented separately for clinical alerting systems."
+ },
+ {
+  "paragraph": "2.7-2",
+  "paraId": "40980378",
+  "sentence": 5,
+  "flagged": true,
+  "original": "When there are too many low-value notifications, a practitioner starts dismissing important ones along with the unimportant majority (Ancker et al., 2017)."
+ },
+ {
+  "paragraph": "2.7-2",
+  "paraId": "40980378",
+  "sentence": 6,
+  "flagged": true,
+  "original": "Both findings argue for systems that present evidence for a professional's own consideration, and do not give orders that the professional is expected to follow."
+ },
+ {
+  "paragraph": "2.7-3",
+  "paraId": "22C9E9BD",
+  "sentence": 1,
+  "flagged": true,
+  "original": "Human-in-the-loop design responds to these findings by placing a mandatory human decision point in the processing chain."
+ },
+ {
+  "paragraph": "2.7-3",
+  "paraId": "22C9E9BD",
+  "sentence": 2,
+  "flagged": true,
+  "original": "But the literature is clear that where you place that point matters as much as whether it exists."
+ },
+ {
+  "paragraph": "2.7-3",
+  "paraId": "22C9E9BD",
+  "sentence": 3,
+  "flagged": true,
+  "original": "A confirmation step placed after the system has already produced and shown its output invites what is sometimes called rubber-stamping."
+ },
+ {
+  "paragraph": "2.7-3",
+  "paraId": "22C9E9BD",
+  "sentence": 4,
+  "flagged": true,
+  "original": "The human nominally reviews the output, but they have already been anchored by seeing it, and they tend to confirm it and do not re-derive the answer on their own."
+ },
+ {
+  "paragraph": "2.7-3",
+  "paraId": "22C9E9BD",
+  "sentence": 5,
+  "flagged": false,
+  "original": "A confirmation step placed before any consequential processing forces the human's own judgement to shape everything that follows, instead of just approving a conclusion the system has already reached."
+ },
+ {
+  "paragraph": "2.7-3",
+  "paraId": "22C9E9BD",
+  "sentence": 6,
+  "flagged": false,
+  "original": "I took the second position."
+ },
+ {
+  "paragraph": "2.7-3",
+  "paraId": "22C9E9BD",
+  "sentence": 7,
+  "flagged": false,
+  "original": "No recommendation is generated until the pharmacist has confirmed the extracted prescription fields."
+ },
+ {
+  "paragraph": "2.7-3",
+  "paraId": "22C9E9BD",
+  "sentence": 8,
+  "flagged": false,
+  "original": "Section 3.3.2 describes this design decision in full."
+ },
+ {
+  "paragraph": "2.8-1",
+  "paraId": "49D73EF6",
+  "sentence": 1,
+  "flagged": false,
+  "original": "Each of the five strands above is reasonably well developed on its own."
+ },
+ {
+  "paragraph": "2.8-1",
+  "paraId": "49D73EF6",
+  "sentence": 2,
+  "flagged": false,
+  "original": "Pairs of them also appear together in the literature, for example OCR combined with downstream NLP, or explainability combined with retrieval-augmented generation."
+ },
+ {
+  "paragraph": "2.8-1",
+  "paraId": "49D73EF6",
+  "sentence": 3,
+  "flagged": false,
+  "original": "In my own search I did not find any tool that reads a handwritten prescription and then suggests authentic alternatives based on the salt formulation."
+ },
+ {
+  "paragraph": "2.8-1",
+  "paraId": "49D73EF6",
+  "sentence": 4,
+  "flagged": false,
+  "original": "What is not well covered is putting all of them in one workflow with the properties this project aims for together:"
+ },
+ {
+  "paragraph": "2.8-2",
+  "paraId": "61974A77",
+  "sentence": 1,
+  "flagged": false,
+  "original": "1."
+ },
+ {
+  "paragraph": "2.8-2",
+  "paraId": "61974A77",
+  "sentence": 2,
+  "flagged": false,
+  "original": "Prescription image to substitution recommendation as one pipeline."
+ },
+ {
+  "paragraph": "2.8-2",
+  "paraId": "61974A77",
+  "sentence": 3,
+  "flagged": false,
+  "original": "Work on prescription OCR usually stops at transcription."
+ },
+ {
+  "paragraph": "2.8-2",
+  "paraId": "61974A77",
+  "sentence": 4,
+  "flagged": false,
+  "original": "Work on medicine substitution usually assumes the input is already structured and correct."
+ },
+ {
+  "paragraph": "2.8-2",
+  "paraId": "61974A77",
+  "sentence": 5,
+  "flagged": false,
+  "original": "The join between the two, where a real system must cope with OCR output that may itself be wrong, is covered thinly."
+ },
+ {
+  "paragraph": "2.8-3",
+  "paraId": "0410B50A",
+  "sentence": 1,
+  "flagged": false,
+  "original": "2."
+ },
+ {
+  "paragraph": "2.8-3",
+  "paraId": "0410B50A",
+  "sentence": 2,
+  "flagged": true,
+  "original": "Regulatory equivalence as the main substitution signal, not an afterthought."
+ },
+ {
+  "paragraph": "2.8-3",
+  "paraId": "0410B50A",
+  "sentence": 3,
+  "flagged": true,
+  "original": "Systems in the wider literature that propose medicine alternatives often use similarity heuristics, usually chemical or textual, as their only signal."
+ },
+ {
+  "paragraph": "2.8-3",
+  "paraId": "0410B50A",
+  "sentence": 4,
+  "flagged": false,
+  "original": "Basing recommendations on published regulatory decisions, with the sub-code distinctions respected correctly, is much less common."
+ },
+ {
+  "paragraph": "2.8-4",
+  "paraId": "0FFDF323",
+  "sentence": 1,
+  "flagged": false,
+  "original": "3."
+ },
+ {
+  "paragraph": "2.8-4",
+  "paraId": "0FFDF323",
+  "sentence": 2,
+  "flagged": true,
+  "original": "Explanation combined with evidence grounding, not either one alone."
+ },
+ {
+  "paragraph": "2.8-4",
+  "paraId": "0FFDF323",
+  "sentence": 3,
+  "flagged": true,
+  "original": "Feature attribution explains how a model weighted its inputs."
+ },
+ {
+  "paragraph": "2.8-4",
+  "paraId": "0FFDF323",
+  "sentence": 4,
+  "flagged": true,
+  "original": "Retrieved label text explains what an authoritative source actually says."
+ },
+ {
+  "paragraph": "2.8-4",
+  "paraId": "0FFDF323",
+  "sentence": 5,
+  "flagged": true,
+  "original": "These answer two different questions."
+ },
+ {
+  "paragraph": "2.8-4",
+  "paraId": "0FFDF323",
+  "sentence": 6,
+  "flagged": true,
+  "original": "A user may want to ask either \"why did the model think this\" or \"what does the evidence actually say\"."
+ },
+ {
+  "paragraph": "2.8-4",
+  "paraId": "0FFDF323",
+  "sentence": 7,
+  "flagged": true,
+  "original": "Presenting both together is uncommon in the systems described in the literature."
+ },
+ {
+  "paragraph": "2.8-5",
+  "paraId": "1C654987",
+  "sentence": 1,
+  "flagged": false,
+  "original": "4."
+ },
+ {
+  "paragraph": "2.8-5",
+  "paraId": "1C654987",
+  "sentence": 2,
+  "flagged": true,
+  "original": "Verification as a hard, structural gate, not an optional overlay."
+ },
+ {
+  "paragraph": "2.8-5",
+  "paraId": "1C654987",
+  "sentence": 3,
+  "flagged": true,
+  "original": "Many clinical decision support systems offer human review as something the user can use or skip."
+ },
+ {
+  "paragraph": "2.8-5",
+  "paraId": "1C654987",
+  "sentence": 4,
+  "flagged": true,
+  "original": "Making confirmation a precondition for any later processing, so the system is structurally unable to continue without it, is a stronger architectural commitment than most published systems make."
+ },
+ {
+  "paragraph": "2.8-6",
+  "paraId": "74C28247",
+  "sentence": 1,
+  "flagged": false,
+  "original": "5."
+ },
+ {
+  "paragraph": "2.8-6",
+  "paraId": "74C28247",
+  "sentence": 2,
+  "flagged": true,
+  "original": "Integrity in how results are reported."
+ },
+ {
+  "paragraph": "2.8-6",
+  "paraId": "74C28247",
+  "sentence": 3,
+  "flagged": true,
+  "original": "Evaluation sections in applied AI work do not always separate clearly a metric computed on real data from a figure produced by simulation for illustration."
+ },
+ {
+  "paragraph": "2.8-6",
+  "paraId": "74C28247",
+  "sentence": 4,
+  "flagged": true,
+  "original": "Making this distinction a first-class, enforced property of the system itself, not just a disclosure in a methods section, is unusual."
+ },
+ {
+  "paragraph": "2.8-7",
+  "paraId": "650CCD82",
+  "sentence": 1,
+  "flagged": true,
+  "original": "This project addresses that gap."
+ },
+ {
+  "paragraph": "2.8-7",
+  "paraId": "650CCD82",
+  "sentence": 2,
+  "flagged": true,
+  "original": "I built and evaluated a prototype that has all five properties."
+ },
+ {
+  "paragraph": "2.8-7",
+  "paraId": "650CCD82",
+  "sentence": 3,
+  "flagged": true,
+  "original": "In line with the fifth point, Chapter 4 reports where that worked within the time available and where it did not."
+ }
+]
